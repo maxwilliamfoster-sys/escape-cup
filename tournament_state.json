@@ -5921,10 +5921,94 @@
    "m": 2,
    "a": "it",
    "b": "id"
+  },
+  {
+   "edition": 6,
+   "winner": "BHA",
+   "seed": 156170504000,
+   "theme": "league",
+   "due": "2026-11-29T16:30:00+00:00",
+   "buffer_id": "6b0b66b8c2c05b6cf4af86fe",
+   "status": "scheduled",
+   "file": "el01_md04_bhatot_156170504000.mp4",
+   "length": 24.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "d168cfd21af51a6c00c2cda6df8e9fd4bcaca0ac8a7ee632488f317db3f81478",
+    "checked_at": "2026-11-28T23:40:36+00:00"
+   },
+   "series": "league",
+   "season": 1,
+   "md": 4,
+   "a": "BHA",
+   "b": "TOT",
+   "results": [
+    [
+     "BHA",
+     "TOT",
+     3,
+     2
+    ],
+    [
+     "NEW",
+     "BOU",
+     3,
+     2
+    ],
+    [
+     "ARS",
+     "EVE",
+     2,
+     3
+    ],
+    [
+     "IPS",
+     "FUL",
+     3,
+     2
+    ],
+    [
+     "CHE",
+     "COV",
+     1,
+     3
+    ],
+    [
+     "HUL",
+     "LEE",
+     2,
+     3
+    ],
+    [
+     "MCI",
+     "LIV",
+     3,
+     2
+    ],
+    [
+     "NFO",
+     "BRE",
+     3,
+     2
+    ],
+    [
+     "SUN",
+     "AVL",
+     3,
+     2
+    ],
+    [
+     "CRY",
+     "MUN",
+     2,
+     3
+    ]
+   ],
+   "champion": null
   }
  ],
  "recent_captions": [
-  "Canada 🇨🇦 vs Morocco 🇲🇦 - which country escapes the rings first?\nRound of 32 of Escape Cup 5 🏆\nNigeria vs Mexico is next - who are you backing? 👇\n#ballescape #physicssimulation #oddlysatisfying #canada #morocco",
   "Nigeria 🇳🇬 vs Mexico 🇲🇽: 12 rings, one way out. Physics simulation\nRound of 32 · Escape Cup 5\nComing next: Uruguay vs Turkey. Who takes it? 👇\n#ballescape #physicssimulation #oddlysatisfying #nigeria #mexico",
   "Uruguay 🇺🇾 vs Turkey 🇹🇷 - which country escapes the rings first?\nRound of 32 · Escape Cup 5\nSouth Korea vs Senegal is next - who are you backing? 👇\n#ballescape #physicssimulation #oddlysatisfying #uruguay #turkey",
   "South Korea 🇰🇷 or Senegal 🇸🇳? Physics decides which country breaks out first\nRound of 16 · Escape Cup 5\nNext up: Vietnam vs Spain - who's your pick? 👇\n#ballescape #physicssimulation #satisfying #southkorea #senegal",
@@ -5963,7 +6047,8 @@
   "Tottenham vs Bournemouth · Escape League matchday 2\nEscape League season 1 · matchday 2 of 10 · table at the end\nWhere's your club in the table? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #bournemouth",
   "Ball escape simulation: Belgium 🇧🇪 vs Colombia 🇨🇴\nRound of 16 · Escape Cup 6\nNext up: Italy vs Indonesia - who's your pick? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #belgium #colombia",
   "Escape League: Tottenham vs Newcastle, who scores 3 first?\nEscape League season 1 · matchday 3 of 10 · table at the end\nComing next: Brighton vs Tottenham. Who takes it? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #newcastle",
-  "Italy 🇮🇹 vs Indonesia 🇮🇩: 12 rings, one way out. Physics simulation\nRound of 16 of Escape Cup 6 🏆\nNext up: Canada vs Germany - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #italy #indonesia"
+  "Italy 🇮🇹 vs Indonesia 🇮🇩: 12 rings, one way out. Physics simulation\nRound of 16 of Escape Cup 6 🏆\nNext up: Canada vs Germany - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #italy #indonesia",
+  "Brighton v Tottenham: first to 3 goals in the Escape League\nEscape League season 1 · matchday 4 of 10 · table at the end\nNext up: Everton vs Ipswich - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #simulation #brighton #tottenham"
  ],
  "seen_errors": [],
  "excluded_seeds": {}

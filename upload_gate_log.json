@@ -6637,6 +6637,41 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-11-28T23:40:36+00:00",
+   "platform": "tiktok",
+   "file": "el01_md04_bhatot_156170504000.mp4",
+   "sha256": "d168cfd21af51a6c00c2cda6df8e9fd4bcaca0ac8a7ee632488f317db3f81478",
+   "head": "Brighton v Tottenham: first to 3 goals in the Escape League",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.542,
+   "report": {
+    "seconds": 24.1,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 4236,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
