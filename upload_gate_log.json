@@ -6563,6 +6563,80 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-11-28T17:31:36+00:00",
+   "platform": "tiktok",
+   "file": "el01_md03_totnew_184411155002.mp4",
+   "sha256": "a696c4c2b60ed1dc9778821961a324a1ffa780944543a6c3f800b7c6b7de6575",
+   "head": "Escape League: Tottenham vs Newcastle, who scores 3 first?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.855,
+   "report": {
+    "seconds": 20.47,
+    "lufs": -15.8,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4258,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-11-28T17:33:19+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r1_m02_21392079068.mp4",
+   "sha256": "68d9c4495d9053cab167be70807bf720cfa57aba895fac0695c1df51ec491b99",
+   "head": "Italy 🇮🇹 vs Indonesia 🇮🇩: 12 rings, one way out. Physics simulation",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.814,
+   "report": {
+    "seconds": 26.83,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 4200,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
