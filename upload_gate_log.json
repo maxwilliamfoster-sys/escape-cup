@@ -6672,6 +6672,80 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-11-29T17:50:05+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r1_m03_125210650000.mp4",
+   "sha256": "269018bff5e26ec368ef18b83eece09180fdea7839ffe0759dc62ae746f0b181",
+   "head": "Canada 🇨🇦 or Germany 🇩🇪? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.827,
+   "report": {
+    "seconds": 28.57,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4212,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-11-29T17:52:08+00:00",
+   "platform": "tiktok",
+   "file": "el01_md05_eveips_33693990002.mp4",
+   "sha256": "f20efff823b91ccf9ef8bf0ca6d933dc3f951357378f6bd6a9c3b63d210423dc",
+   "head": "Everton v Ipswich: first to 3 goals in the Escape League",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.814,
+   "report": {
+    "seconds": 20.52,
+    "lufs": -15.8,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 4243,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
