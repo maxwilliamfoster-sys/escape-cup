@@ -6888,6 +6888,41 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-01T16:03:30+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r1_m06_7877594170.mp4",
+   "sha256": "78674042d6daca2e09110abc750b99782b2d7b03eff0a716779675097b06a9d9",
+   "head": "Ball escape simulation: Brazil 🇧🇷 vs Ukraine 🇺🇦",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.732,
+   "report": {
+    "seconds": 16.82,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4218,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }

@@ -205,11 +205,11 @@
    {
     "a": "br",
     "b": "ua",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "ua",
+    "seed": 7877594170,
+    "melody": "forest",
+    "posted": "2026-12-02T09:00:00+00:00",
+    "buffer_id": "6b0ef01f7123d0e666a886dc"
    },
    {
     "a": "ph",
@@ -250,7 +250,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "ua",
     "b": null,
     "winner": null,
     "seed": null,
@@ -297,7 +297,7 @@
   "fr": 1,
   "ph": 1
  },
- "posts": 177,
+ "posts": 178,
  "log": [
   {
    "edition": 1,
@@ -6151,7 +6151,7 @@
    "theme": "league",
    "due": "2026-12-01T09:00:00+00:00",
    "buffer_id": "6b0df98072c127ea56f6a2e3",
-   "status": "scheduled",
+   "status": "published",
    "file": "el01_md06_mcitot_26415950001.mp4",
    "length": 22.3,
    "loop": {},
@@ -6227,7 +6227,8 @@
      3
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7714258153503853863"
   },
   {
    "edition": 6,
@@ -6236,7 +6237,7 @@
    "theme": "sunset",
    "due": "2026-12-01T12:30:00+00:00",
    "buffer_id": "6b0df9f8cc1c975dc363e698",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec06_r1_m05_98315810081.mp4",
    "length": 21.1,
    "loop": {
@@ -6250,7 +6251,8 @@
    "r": 1,
    "m": 5,
    "a": "hr",
-   "b": "nl"
+   "b": "nl",
+   "link": "https://tiktok.com/@5lmvill/video/7714312136889142567"
   },
   {
    "edition": 6,
@@ -6336,10 +6338,32 @@
     ]
    ],
    "champion": null
+  },
+  {
+   "edition": 6,
+   "winner": "ua",
+   "seed": 7877594170,
+   "theme": "forest",
+   "due": "2026-12-02T09:00:00+00:00",
+   "buffer_id": "6b0ef01f7123d0e666a886dc",
+   "status": "scheduled",
+   "file": "ec06_r1_m06_7877594170.mp4",
+   "length": 16.8,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "78674042d6daca2e09110abc750b99782b2d7b03eff0a716779675097b06a9d9",
+    "checked_at": "2026-12-01T16:03:30+00:00"
+   },
+   "r": 1,
+   "m": 6,
+   "a": "br",
+   "b": "ua"
   }
  ],
  "recent_captions": [
-  "Germany 🇩🇪 vs Netherlands 🇳🇱 - which country escapes the rings first?\nEscape Cup 5, Round of 16\nComing next: Scotland vs Portugal. Who takes it? 👇\n#ballescape #physicssimulation #satisfying #germany #netherlands",
   "Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Portugal 🇵🇹 in the escape rings. Who gets out first?\nEscape Cup 5, Round of 16\nEngland vs Morocco is next - who are you backing? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #portugal",
   "England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Morocco 🇲🇦 - which country escapes the rings first?\nRound of 16 · Escape Cup 5\nNigeria vs Uruguay is next - who are you backing? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #morocco",
   "Nigeria 🇳🇬 vs Uruguay 🇺🇾: 12 rings, one way out. Physics simulation\nRound of 16 of Escape Cup 5 🏆\nNext up: Senegal vs Vietnam - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #nigeria #uruguay",
@@ -6378,7 +6402,8 @@
   "Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or Argentina 🇦🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nNext up: Croatia vs Netherlands - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #argentina",
   "Man City vs Tottenham · Escape League matchday 6\nEscape League season 1 · matchday 6 of 10 · table at the end\nComing next: Tottenham vs Sunderland. Who takes it? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #oddlysatisfying #mancity #tottenham",
   "Country ball escape - Croatia 🇭🇷 vs Netherlands 🇳🇱\nEscape Cup 6, Round of 16\nComing next: Brazil vs Ukraine. Who takes it? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #croatia #netherlands",
-  "Escape League: Tottenham vs Sunderland, who scores 3 first?\nEscape League season 1 · matchday 7 of 10 · table at the end\nNext up: Man Utd vs Tottenham - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #sunderland"
+  "Escape League: Tottenham vs Sunderland, who scores 3 first?\nEscape League season 1 · matchday 7 of 10 · table at the end\nNext up: Man Utd vs Tottenham - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #sunderland",
+  "Ball escape simulation: Brazil 🇧🇷 vs Ukraine 🇺🇦\nEscape Cup 6, Round of 16\nPhilippines vs South Korea is next - who are you backing? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #ukraine"
  ],
  "seen_errors": [],
  "excluded_seeds": {
