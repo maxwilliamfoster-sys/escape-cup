@@ -6923,6 +6923,78 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-02T15:07:53+00:00",
+   "platform": "tiktok",
+   "file": "el01_md08_muntot_252228888000.mp4",
+   "sha256": "a22147fab442c6b759467781bfecc92b4069b297b8a5d51cf4e7795afbcb2183",
+   "head": "Man Utd vs Tottenham · Escape League matchday 8",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.945,
+   "report": {
+    "seconds": 24.43,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4235,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-02T15:10:40+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r1_m07_182306203059.mp4",
+   "sha256": "10cd486078f6c2d87b7aa74f492fe55b422cddd2d1173c5fbd263d6844597fe6",
+   "head": "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.791,
+   "report": {
+    "seconds": 20.47,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4218,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
