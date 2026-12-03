@@ -225,11 +225,11 @@
    {
     "a": "au",
     "b": "co",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "co",
+    "seed": 143254197091,
+    "melody": "ember",
+    "posted": "2026-12-04T12:30:00+00:00",
+    "buffer_id": "6b11a553a85095147ed74697"
    },
    {
     "a": "it",
@@ -261,7 +261,7 @@
   ],
   [
    {
-    "a": null,
+    "a": "co",
     "b": null,
     "winner": null,
     "seed": null,
@@ -297,7 +297,7 @@
   "fr": 1,
   "ph": 1
  },
- "posts": 179,
+ "posts": 180,
  "log": [
   {
    "edition": 1,
@@ -6371,7 +6371,7 @@
    "theme": "league",
    "due": "2026-12-02T16:30:00+00:00",
    "buffer_id": "6b1034bf40b7269fdfa80422",
-   "status": "scheduled",
+   "status": "published",
    "file": "el01_md08_muntot_252228888000.mp4",
    "length": 24.4,
    "loop": {},
@@ -6447,7 +6447,8 @@
      2
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7714745047408774433"
   },
   {
    "edition": 6,
@@ -6456,7 +6457,7 @@
    "theme": "candy",
    "due": "2026-12-03T09:00:00+00:00",
    "buffer_id": "6b10354540b7269fdfa84fd6",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec06_r1_m07_182306203059.mp4",
    "length": 20.5,
    "loop": {
@@ -6470,12 +6471,119 @@
    "r": 1,
    "m": 7,
    "a": "ph",
-   "b": "kr"
+   "b": "kr",
+   "link": "https://tiktok.com/@5lmvill/video/7715000467834555681"
+  },
+  {
+   "edition": 6,
+   "winner": "NFO",
+   "seed": 158611921018,
+   "theme": "league",
+   "due": "2026-12-04T09:00:00+00:00",
+   "buffer_id": "6b11a4bfa85095147ed6e6be",
+   "status": "scheduled",
+   "file": "el01_md09_ipsnfo_158611921018.mp4",
+   "length": 22.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "2cb378a88b716e0cfc41acd263dfaa8c83b839c55354db92ffe3230ab703439a",
+    "checked_at": "2026-12-03T17:18:01+00:00"
+   },
+   "series": "league",
+   "season": 1,
+   "md": 9,
+   "a": "IPS",
+   "b": "NFO",
+   "results": [
+    [
+     "IPS",
+     "NFO",
+     2,
+     3
+    ],
+    [
+     "BOU",
+     "HUL",
+     3,
+     2
+    ],
+    [
+     "CHE",
+     "MCI",
+     1,
+     3
+    ],
+    [
+     "BHA",
+     "SUN",
+     3,
+     1
+    ],
+    [
+     "ARS",
+     "CRY",
+     2,
+     3
+    ],
+    [
+     "NEW",
+     "MUN",
+     2,
+     3
+    ],
+    [
+     "EVE",
+     "AVL",
+     2,
+     3
+    ],
+    [
+     "TOT",
+     "BRE",
+     2,
+     3
+    ],
+    [
+     "FUL",
+     "LIV",
+     2,
+     3
+    ],
+    [
+     "COV",
+     "LEE",
+     3,
+     2
+    ]
+   ],
+   "champion": null
+  },
+  {
+   "edition": 6,
+   "winner": "co",
+   "seed": 143254197091,
+   "theme": "ember",
+   "due": "2026-12-04T12:30:00+00:00",
+   "buffer_id": "6b11a553a85095147ed74697",
+   "status": "scheduled",
+   "file": "ec06_r2_m00_143254197091.mp4",
+   "length": 17.9,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "78ca82e9394eb019850daaae4d90be8b40a17e06b2f8ac6a657e5c354c10f4c5",
+    "checked_at": "2026-12-03T17:20:47+00:00"
+   },
+   "r": 2,
+   "m": 0,
+   "a": "au",
+   "b": "co"
   }
  ],
  "recent_captions": [
-  "Nigeria 🇳🇬 vs Uruguay 🇺🇾: 12 rings, one way out. Physics simulation\nRound of 16 of Escape Cup 5 🏆\nNext up: Senegal vs Vietnam - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #nigeria #uruguay",
-  "Country ball escape - Senegal 🇸🇳 vs Vietnam 🇻🇳\nQuarter-final · Escape Cup 5\nEgypt vs Philippines is next - who are you backing? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #senegal #vietnam",
   "Which country escapes first? Egypt 🇪🇬 vs Philippines 🇵🇭 ball escape\nQuarter-final · Escape Cup 5\nComing next: Germany vs Scotland. Who takes it? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #egypt #philippines",
   "Ball escape simulation: Germany 🇩🇪 vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿\nQuarter-final · Escape Cup 5\nEngland vs Nigeria is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #germany #scotland",
   "Which country escapes first? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Nigeria 🇳🇬 ball escape\nQuarter-final · Escape Cup 5\nSenegal vs Philippines is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #england #nigeria",
@@ -6513,7 +6621,9 @@
   "Escape League: Tottenham vs Sunderland, who scores 3 first?\nEscape League season 1 · matchday 7 of 10 · table at the end\nNext up: Man Utd vs Tottenham - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #sunderland",
   "Ball escape simulation: Brazil 🇧🇷 vs Ukraine 🇺🇦\nEscape Cup 6, Round of 16\nPhilippines vs South Korea is next - who are you backing? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #ukraine",
   "Man Utd vs Tottenham · Escape League matchday 8\nEscape League season 1 · matchday 8 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #satisfying #manutd #tottenham",
-  "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nAustralia vs Colombia is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #philippines #southkorea"
+  "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nAustralia vs Colombia is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #philippines #southkorea",
+  "Ipswich v Nott'm Forest: first to 3 goals in the Escape League\nEscape League season 1 · matchday 9 of 10 · table at the end\nNext up: Man Utd vs Brighton - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #ipswich #nottmforest",
+  "Australia 🇦🇺 or Colombia 🇨🇴? Physics decides which country breaks more rings\nQuarter-final of Escape Cup 6 🏆\nComing next: Italy vs Germany. Who takes it? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #australia #colombia"
  ],
  "seen_errors": [],
  "excluded_seeds": {}

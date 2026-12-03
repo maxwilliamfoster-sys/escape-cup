@@ -6995,6 +6995,78 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-03T17:18:01+00:00",
+   "platform": "tiktok",
+   "file": "el01_md09_ipsnfo_158611921018.mp4",
+   "sha256": "2cb378a88b716e0cfc41acd263dfaa8c83b839c55354db92ffe3230ab703439a",
+   "head": "Ipswich v Nott'm Forest: first to 3 goals in the Escape League",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.79,
+   "report": {
+    "seconds": 22.1,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4235,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-03T17:20:47+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r2_m00_143254197091.mp4",
+   "sha256": "78ca82e9394eb019850daaae4d90be8b40a17e06b2f8ac6a657e5c354c10f4c5",
+   "head": "Australia 🇦🇺 or Colombia 🇨🇴? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.851,
+   "report": {
+    "seconds": 17.87,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4211,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
