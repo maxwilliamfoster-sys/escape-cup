@@ -7067,6 +7067,41 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-04T09:41:25+00:00",
+   "platform": "tiktok",
+   "file": "el01_md10_munbha_63947049002.mp4",
+   "sha256": "4cd15b9cef9f69a78a9610e8cadd32b967d0ba12bb360abea7ff172ba28331c0",
+   "head": "Title decider day in the Escape League: Man Utd vs Brighton",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.481,
+   "report": {
+    "seconds": 28.37,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 4233,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }

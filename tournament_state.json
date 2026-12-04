@@ -6481,7 +6481,7 @@
    "theme": "league",
    "due": "2026-12-04T09:00:00+00:00",
    "buffer_id": "6b11a4bfa85095147ed6e6be",
-   "status": "scheduled",
+   "status": "published",
    "file": "el01_md09_ipsnfo_158611921018.mp4",
    "length": 22.1,
    "loop": {},
@@ -6557,7 +6557,8 @@
      2
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7715371406514605345"
   },
   {
    "edition": 6,
@@ -6581,10 +6582,94 @@
    "m": 0,
    "a": "au",
    "b": "co"
+  },
+  {
+   "edition": 6,
+   "winner": "BHA",
+   "seed": 63947049002,
+   "theme": "league",
+   "due": "2026-12-04T16:30:00+00:00",
+   "buffer_id": "6b128b0fd00a50aba98977e1",
+   "status": "scheduled",
+   "file": "el01_md10_munbha_63947049002.mp4",
+   "length": 28.4,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "4cd15b9cef9f69a78a9610e8cadd32b967d0ba12bb360abea7ff172ba28331c0",
+    "checked_at": "2026-12-04T09:41:25+00:00"
+   },
+   "series": "league",
+   "season": 1,
+   "md": 10,
+   "a": "MUN",
+   "b": "BHA",
+   "results": [
+    [
+     "MUN",
+     "BHA",
+     2,
+     3
+    ],
+    [
+     "MCI",
+     "BOU",
+     1,
+     3
+    ],
+    [
+     "NFO",
+     "HUL",
+     2,
+     3
+    ],
+    [
+     "SUN",
+     "CHE",
+     2,
+     3
+    ],
+    [
+     "CRY",
+     "IPS",
+     3,
+     2
+    ],
+    [
+     "AVL",
+     "ARS",
+     2,
+     3
+    ],
+    [
+     "BRE",
+     "NEW",
+     3,
+     2
+    ],
+    [
+     "LIV",
+     "EVE",
+     1,
+     3
+    ],
+    [
+     "LEE",
+     "TOT",
+     3,
+     2
+    ],
+    [
+     "COV",
+     "FUL",
+     3,
+     1
+    ]
+   ],
+   "champion": "IPS"
   }
  ],
  "recent_captions": [
-  "Which country escapes first? Egypt 🇪🇬 vs Philippines 🇵🇭 ball escape\nQuarter-final · Escape Cup 5\nComing next: Germany vs Scotland. Who takes it? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #egypt #philippines",
   "Ball escape simulation: Germany 🇩🇪 vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿\nQuarter-final · Escape Cup 5\nEngland vs Nigeria is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #germany #scotland",
   "Which country escapes first? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Nigeria 🇳🇬 ball escape\nQuarter-final · Escape Cup 5\nSenegal vs Philippines is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #england #nigeria",
   "Senegal 🇸🇳 vs Philippines 🇵🇭 - which country escapes the rings first?\nSemi-final of Escape Cup 5 🏆\nComing next: Germany vs England. Who takes it? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #senegal #philippines",
@@ -6623,7 +6708,8 @@
   "Man Utd vs Tottenham · Escape League matchday 8\nEscape League season 1 · matchday 8 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #satisfying #manutd #tottenham",
   "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nAustralia vs Colombia is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #philippines #southkorea",
   "Ipswich v Nott'm Forest: first to 3 goals in the Escape League\nEscape League season 1 · matchday 9 of 10 · table at the end\nNext up: Man Utd vs Brighton - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #ipswich #nottmforest",
-  "Australia 🇦🇺 or Colombia 🇨🇴? Physics decides which country breaks more rings\nQuarter-final of Escape Cup 6 🏆\nComing next: Italy vs Germany. Who takes it? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #australia #colombia"
+  "Australia 🇦🇺 or Colombia 🇨🇴? Physics decides which country breaks more rings\nQuarter-final of Escape Cup 6 🏆\nComing next: Italy vs Germany. Who takes it? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #australia #colombia",
+  "Title decider day in the Escape League: Man Utd vs Brighton\nMatchday 10 of 10: the season 1 champions are crowned at the end 🏆\nSeason 2 starts next - which club is yours? 👇\n#escapeleague #football #simulation #manutd #brighton"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
