@@ -234,20 +234,20 @@
    {
     "a": "it",
     "b": "de",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "de",
+    "seed": 239748038094,
+    "melody": "neon",
+    "posted": "2026-12-05T09:00:00+00:00",
+    "buffer_id": "6b1327a3eeb274c85c0a4f1f"
    },
    {
     "a": "ar",
     "b": "nl",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "nl",
+    "seed": 93384969112,
+    "melody": "ocean",
+    "posted": "2026-12-05T16:30:00+00:00",
+    "buffer_id": "6b1328c31925655da3c47176"
    },
    {
     "a": "ua",
@@ -262,7 +262,7 @@
   [
    {
     "a": "co",
-    "b": null,
+    "b": "de",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -270,7 +270,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "nl",
     "b": null,
     "winner": null,
     "seed": null,
@@ -297,7 +297,7 @@
   "fr": 1,
   "ph": 1
  },
- "posts": 180,
+ "posts": 182,
  "log": [
   {
    "edition": 1,
@@ -6567,7 +6567,7 @@
    "theme": "ember",
    "due": "2026-12-04T12:30:00+00:00",
    "buffer_id": "6b11a553a85095147ed74697",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec06_r2_m00_143254197091.mp4",
    "length": 17.9,
    "loop": {
@@ -6581,7 +6581,8 @@
    "r": 2,
    "m": 0,
    "a": "au",
-   "b": "co"
+   "b": "co",
+   "link": "https://tiktok.com/@5lmvill/video/7715425516529945895"
   },
   {
    "edition": 6,
@@ -6590,7 +6591,7 @@
    "theme": "league",
    "due": "2026-12-04T16:30:00+00:00",
    "buffer_id": "6b128b0fd00a50aba98977e1",
-   "status": "scheduled",
+   "status": "published",
    "file": "el01_md10_munbha_63947049002.mp4",
    "length": 28.4,
    "loop": {},
@@ -6666,13 +6667,142 @@
      1
     ]
    ],
-   "champion": "IPS"
+   "champion": "IPS",
+   "link": "https://tiktok.com/@5lmvill/video/7715487335877496097"
+  },
+  {
+   "edition": 6,
+   "winner": "de",
+   "seed": 239748038094,
+   "theme": "neon",
+   "due": "2026-12-05T09:00:00+00:00",
+   "buffer_id": "6b1327a3eeb274c85c0a4f1f",
+   "status": "scheduled",
+   "file": "ec06_r2_m01_239748038094.mp4",
+   "length": 21.5,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "48ebdd1910f3e2d6d7ae9a1c59535e6f60cf2005ffd802cbde5e00734ffadc8e",
+    "checked_at": "2026-12-04T20:49:23+00:00"
+   },
+   "r": 2,
+   "m": 1,
+   "a": "it",
+   "b": "de"
+  },
+  {
+   "edition": 6,
+   "winner": "AVL",
+   "seed": 255941392001,
+   "theme": "league",
+   "due": "2026-12-05T12:30:00+00:00",
+   "buffer_id": "6b13282f8375ebce2d8188c6",
+   "status": "scheduled",
+   "file": "el02_md01_newavl_255941392001.mp4",
+   "length": 25.2,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "20c5069cf3f843ad74b4abbc6f080bfa72460b27c47fabfe3b187abb776a04cc",
+    "checked_at": "2026-12-04T20:51:36+00:00"
+   },
+   "series": "league",
+   "season": 2,
+   "md": 1,
+   "a": "NEW",
+   "b": "AVL",
+   "results": [
+    [
+     "NEW",
+     "AVL",
+     2,
+     3
+    ],
+    [
+     "SUN",
+     "LEE",
+     1,
+     3
+    ],
+    [
+     "HUL",
+     "TOT",
+     3,
+     2
+    ],
+    [
+     "EVE",
+     "ARS",
+     2,
+     3
+    ],
+    [
+     "LIV",
+     "BHA",
+     3,
+     2
+    ],
+    [
+     "NFO",
+     "CHE",
+     3,
+     2
+    ],
+    [
+     "MCI",
+     "IPS",
+     3,
+     2
+    ],
+    [
+     "FUL",
+     "COV",
+     2,
+     3
+    ],
+    [
+     "MUN",
+     "BRE",
+     3,
+     1
+    ],
+    [
+     "CRY",
+     "BOU",
+     2,
+     3
+    ]
+   ],
+   "champion": null
+  },
+  {
+   "edition": 6,
+   "winner": "nl",
+   "seed": 93384969112,
+   "theme": "ocean",
+   "due": "2026-12-05T16:30:00+00:00",
+   "buffer_id": "6b1328c31925655da3c47176",
+   "status": "scheduled",
+   "file": "ec06_r2_m02_93384969112.mp4",
+   "length": 26.2,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "35aee3693ff1599fa415acba434519807214c643dc861a4da58230d2ad11d0e4",
+    "checked_at": "2026-12-04T20:54:07+00:00"
+   },
+   "r": 2,
+   "m": 2,
+   "a": "ar",
+   "b": "nl"
   }
  ],
  "recent_captions": [
-  "Ball escape simulation: Germany 🇩🇪 vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿\nQuarter-final · Escape Cup 5\nEngland vs Nigeria is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #germany #scotland",
-  "Which country escapes first? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Nigeria 🇳🇬 ball escape\nQuarter-final · Escape Cup 5\nSenegal vs Philippines is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #england #nigeria",
-  "Senegal 🇸🇳 vs Philippines 🇵🇭 - which country escapes the rings first?\nSemi-final of Escape Cup 5 🏆\nComing next: Germany vs England. Who takes it? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #senegal #philippines",
   "Which country escapes first? Germany 🇩🇪 vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 ball escape\nSemi-final of Escape Cup 5 🏆\nComing next: Philippines vs England. Who takes it? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #germany #england",
   "Escape Cup final: Philippines 🇵🇭 vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿. Physics simulation decides it 🏆\nEscape Cup 5\nEscape Cup 6 starts with a new draw - which country is yours? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #philippines #england",
   "Ball escape simulation: Portugal 🇵🇹 vs Senegal 🇸🇳\nRound of 32 · Escape Cup 6\nComing next: Japan vs Australia. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #portugal #senegal",
@@ -6709,7 +6839,10 @@
   "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nAustralia vs Colombia is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #philippines #southkorea",
   "Ipswich v Nott'm Forest: first to 3 goals in the Escape League\nEscape League season 1 · matchday 9 of 10 · table at the end\nNext up: Man Utd vs Brighton - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #ipswich #nottmforest",
   "Australia 🇦🇺 or Colombia 🇨🇴? Physics decides which country breaks more rings\nQuarter-final of Escape Cup 6 🏆\nComing next: Italy vs Germany. Who takes it? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #australia #colombia",
-  "Title decider day in the Escape League: Man Utd vs Brighton\nMatchday 10 of 10: the season 1 champions are crowned at the end 🏆\nSeason 2 starts next - which club is yours? 👇\n#escapeleague #football #simulation #manutd #brighton"
+  "Title decider day in the Escape League: Man Utd vs Brighton\nMatchday 10 of 10: the season 1 champions are crowned at the end 🏆\nSeason 2 starts next - which club is yours? 👇\n#escapeleague #football #simulation #manutd #brighton",
+  "Italy 🇮🇹 vs Germany 🇩🇪 - which country breaks the most escape rings?\nEscape Cup 6, Quarter-final\nArgentina vs Netherlands is next - who are you backing? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #italy #germany",
+  "Escape League: Newcastle vs Aston Villa, who scores 3 first?\nEscape League season 2 · matchday 1 of 10 · table at the end\nNext up: Arsenal vs Leeds - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #newcastle #astonvilla",
+  "Argentina 🇦🇷 vs Netherlands 🇳🇱 - which country breaks the most escape rings?\nQuarter-final of Escape Cup 6 🏆\nComing next: Ukraine vs Philippines. Who takes it? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #argentina #netherlands"
  ],
  "seen_errors": [],
  "excluded_seeds": {}

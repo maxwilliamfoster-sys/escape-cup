@@ -7102,6 +7102,111 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-04T20:49:23+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r2_m01_239748038094.mp4",
+   "sha256": "48ebdd1910f3e2d6d7ae9a1c59535e6f60cf2005ffd802cbde5e00734ffadc8e",
+   "head": "Italy 🇮🇹 vs Germany 🇩🇪 - which country breaks the most escape rings?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.594,
+   "report": {
+    "seconds": 21.48,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4212,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-04T20:51:36+00:00",
+   "platform": "tiktok",
+   "file": "el02_md01_newavl_255941392001.mp4",
+   "sha256": "20c5069cf3f843ad74b4abbc6f080bfa72460b27c47fabfe3b187abb776a04cc",
+   "head": "Escape League: Newcastle vs Aston Villa, who scores 3 first?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.761,
+   "report": {
+    "seconds": 25.18,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4225,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-04T20:54:07+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r2_m02_93384969112.mp4",
+   "sha256": "35aee3693ff1599fa415acba434519807214c643dc861a4da58230d2ad11d0e4",
+   "head": "Argentina 🇦🇷 vs Netherlands 🇳🇱 - which country breaks the most escape rings?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.825,
+   "report": {
+    "seconds": 26.23,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }
