@@ -40802,6 +40802,19 @@
      "totalTimeWatched": 118.42,
      "averageTimeWatched": 8.28,
      "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.461Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.24,
+     "views": 845,
+     "shares": 0,
+     "reach": 755,
+     "totalTimeWatched": 118.42,
+     "averageTimeWatched": 8.28,
+     "likes": 2
     }
    ]
   },
@@ -41162,6 +41175,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.268Z",
+     "reactions": 8,
+     "comments": 1,
+     "engagementRate": 1.26,
+     "views": 791,
+     "shares": 1,
+     "reach": 711,
+     "totalTimeWatched": 101.33,
+     "averageTimeWatched": 7.5,
+     "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.461Z",
      "reactions": 8,
      "comments": 1,
      "engagementRate": 1.26,
@@ -41540,6 +41566,19 @@
      "totalTimeWatched": 126.75,
      "averageTimeWatched": 7.72,
      "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.461Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.42,
+     "views": 960,
+     "shares": 0,
+     "reach": 840,
+     "totalTimeWatched": 126.75,
+     "averageTimeWatched": 7.72,
+     "likes": 4
     }
    ]
   },
@@ -41887,6 +41926,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.268Z",
+     "reactions": 12,
+     "comments": 1,
+     "engagementRate": 1.1,
+     "views": 1179,
+     "shares": 0,
+     "reach": 1080,
+     "totalTimeWatched": 175.67,
+     "averageTimeWatched": 8.62,
+     "likes": 12
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.461Z",
      "reactions": 12,
      "comments": 1,
      "engagementRate": 1.1,
@@ -42252,6 +42304,19 @@
      "totalTimeWatched": 149.33,
      "averageTimeWatched": 7.49,
      "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 8,
+     "comments": 0,
+     "engagementRate": 0.69,
+     "views": 1154,
+     "shares": 0,
+     "reach": 1046,
+     "totalTimeWatched": 149.33,
+     "averageTimeWatched": 7.49,
+     "likes": 8
     }
    ]
   },
@@ -42608,6 +42673,19 @@
      "totalTimeWatched": 150.43,
      "averageTimeWatched": 6.5,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.07,
+     "views": 1359,
+     "shares": 0,
+     "reach": 1275,
+     "totalTimeWatched": 150.43,
+     "averageTimeWatched": 6.5,
+     "likes": 1
     }
    ]
   },
@@ -42951,6 +43029,19 @@
      "totalTimeWatched": 117.42,
      "averageTimeWatched": 7.36,
      "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 8,
+     "comments": 0,
+     "engagementRate": 0.87,
+     "views": 915,
+     "shares": 0,
+     "reach": 850,
+     "totalTimeWatched": 117.42,
+     "averageTimeWatched": 7.36,
+     "likes": 8
     }
    ]
   },
@@ -43285,6 +43376,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.28,
+     "views": 1058,
+     "shares": 0,
+     "reach": 931,
+     "totalTimeWatched": 134.97,
+     "averageTimeWatched": 7.44,
+     "likes": 3
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
      "reactions": 3,
      "comments": 0,
      "engagementRate": 0.28,
@@ -43637,6 +43741,19 @@
      "totalTimeWatched": 527.37,
      "averageTimeWatched": 8.67,
      "likes": 7
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 7,
+     "comments": 3,
+     "engagementRate": 0.28,
+     "views": 3557,
+     "shares": 0,
+     "reach": 3289,
+     "totalTimeWatched": 527.37,
+     "averageTimeWatched": 8.67,
+     "likes": 7
     }
    ]
   },
@@ -43971,6 +44088,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 9,
+     "comments": 2,
+     "engagementRate": 1.2,
+     "views": 1003,
+     "shares": 1,
+     "reach": 931,
+     "totalTimeWatched": 171.8,
+     "averageTimeWatched": 10.01,
+     "likes": 9
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
      "reactions": 9,
      "comments": 2,
      "engagementRate": 1.2,
@@ -44323,6 +44453,19 @@
      "totalTimeWatched": 118.65,
      "averageTimeWatched": 8.83,
      "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 6,
+     "comments": 1,
+     "engagementRate": 0.88,
+     "views": 794,
+     "shares": 0,
+     "reach": 711,
+     "totalTimeWatched": 118.65,
+     "averageTimeWatched": 8.83,
+     "likes": 6
     }
    ]
   },
@@ -44644,6 +44787,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.48,
+     "views": 1241,
+     "shares": 0,
+     "reach": 1092,
+     "totalTimeWatched": 174.85,
+     "averageTimeWatched": 8.3,
+     "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
      "reactions": 6,
      "comments": 0,
      "engagementRate": 0.48,
@@ -44983,6 +45139,19 @@
      "totalTimeWatched": 135.53,
      "averageTimeWatched": 9.1,
      "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 5,
+     "comments": 1,
+     "engagementRate": 0.69,
+     "views": 864,
+     "shares": 0,
+     "reach": 779,
+     "totalTimeWatched": 135.53,
+     "averageTimeWatched": 9.1,
+     "likes": 5
     }
    ]
   },
@@ -45291,6 +45460,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 9,
+     "comments": 1,
+     "engagementRate": 0.95,
+     "views": 1162,
+     "shares": 1,
+     "reach": 1048,
+     "totalTimeWatched": 140.75,
+     "averageTimeWatched": 7.13,
+     "likes": 9
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
      "reactions": 9,
      "comments": 1,
      "engagementRate": 0.95,
@@ -45617,6 +45799,19 @@
      "totalTimeWatched": 112.57,
      "averageTimeWatched": 7.12,
      "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.43,
+     "views": 931,
+     "shares": 0,
+     "reach": 858,
+     "totalTimeWatched": 112.57,
+     "averageTimeWatched": 7.12,
+     "likes": 4
     }
    ]
   },
@@ -45921,6 +46116,19 @@
      "totalTimeWatched": 96.23,
      "averageTimeWatched": 6.16,
      "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.44,
+     "views": 899,
+     "shares": 0,
+     "reach": 794,
+     "totalTimeWatched": 96.23,
+     "averageTimeWatched": 6.16,
+     "likes": 4
     }
    ]
   },
@@ -46216,6 +46424,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 7,
+     "comments": 0,
+     "engagementRate": 0.58,
+     "views": 1892,
+     "shares": 4,
+     "reach": 1734,
+     "totalTimeWatched": 225.63,
+     "averageTimeWatched": 6.88,
+     "likes": 7
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
      "reactions": 7,
      "comments": 0,
      "engagementRate": 0.58,
@@ -46529,6 +46750,19 @@
      "totalTimeWatched": 79.07,
      "averageTimeWatched": 5.28,
      "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 6,
+     "comments": 1,
+     "engagementRate": 0.8,
+     "views": 878,
+     "shares": 0,
+     "reach": 763,
+     "totalTimeWatched": 79.07,
+     "averageTimeWatched": 5.28,
+     "likes": 6
     }
    ]
   },
@@ -46828,6 +47062,19 @@
      "comments": 0,
      "engagementRate": 0.44,
      "views": 1128,
+     "shares": 1,
+     "reach": 1018,
+     "totalTimeWatched": 144.78,
+     "averageTimeWatched": 7.3,
+     "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.460Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.44,
+     "views": 1130,
      "shares": 1,
      "reach": 1018,
      "totalTimeWatched": 144.78,
@@ -47137,6 +47384,19 @@
      "totalTimeWatched": 80.28,
      "averageTimeWatched": 5.67,
      "likes": 7
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 7,
+     "comments": 1,
+     "engagementRate": 0.96,
+     "views": 834,
+     "shares": 0,
+     "reach": 737,
+     "totalTimeWatched": 80.28,
+     "averageTimeWatched": 5.67,
+     "likes": 7
     }
    ]
   },
@@ -47419,6 +47679,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 19,
+     "comments": 2,
+     "engagementRate": 1.18,
+     "views": 4071,
+     "shares": 27,
+     "reach": 3870,
+     "totalTimeWatched": 564.83,
+     "averageTimeWatched": 8.05,
+     "likes": 19
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
      "reactions": 19,
      "comments": 2,
      "engagementRate": 1.18,
@@ -47719,6 +47992,19 @@
      "totalTimeWatched": 173.25,
      "averageTimeWatched": 7.41,
      "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.3,
+     "views": 1347,
+     "shares": 0,
+     "reach": 1251,
+     "totalTimeWatched": 173.25,
+     "averageTimeWatched": 7.41,
+     "likes": 4
     }
    ]
   },
@@ -48009,6 +48295,19 @@
      "reach": 4538,
      "totalTimeWatched": 864.02,
      "averageTimeWatched": 10.4,
+     "likes": 49
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 49,
+     "comments": 1,
+     "engagementRate": 1.05,
+     "views": 4839,
+     "shares": 1,
+     "reach": 4549,
+     "totalTimeWatched": 866.07,
+     "averageTimeWatched": 10.41,
      "likes": 49
     }
    ]
@@ -48301,6 +48600,19 @@
      "totalTimeWatched": 148.18,
      "averageTimeWatched": 8.73,
      "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 6,
+     "comments": 2,
+     "engagementRate": 0.82,
+     "views": 980,
+     "shares": 0,
+     "reach": 880,
+     "totalTimeWatched": 148.18,
+     "averageTimeWatched": 8.72,
+     "likes": 6
     }
    ]
   },
@@ -48570,6 +48882,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 0.53,
+     "views": 945,
+     "shares": 0,
+     "reach": 860,
+     "totalTimeWatched": 120.17,
+     "averageTimeWatched": 7.44,
+     "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
      "reactions": 5,
      "comments": 0,
      "engagementRate": 0.53,
@@ -48857,6 +49182,19 @@
      "totalTimeWatched": 491.7,
      "averageTimeWatched": 6.16,
      "likes": 10
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 10,
+     "comments": 0,
+     "engagementRate": 0.22,
+     "views": 4647,
+     "shares": 0,
+     "reach": 4434,
+     "totalTimeWatched": 491.7,
+     "averageTimeWatched": 6.16,
+     "likes": 10
     }
    ]
   },
@@ -49135,6 +49473,19 @@
      "totalTimeWatched": 122.27,
      "averageTimeWatched": 6.61,
      "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 5,
+     "comments": 1,
+     "engagementRate": 0.55,
+     "views": 1091,
+     "shares": 0,
+     "reach": 982,
+     "totalTimeWatched": 122.27,
+     "averageTimeWatched": 6.61,
+     "likes": 5
     }
    ]
   },
@@ -49391,6 +49742,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 9,
+     "comments": 1,
+     "engagementRate": 0.61,
+     "views": 1643,
+     "shares": 0,
+     "reach": 1525,
+     "totalTimeWatched": 212.48,
+     "averageTimeWatched": 7.51,
+     "likes": 9
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
      "reactions": 9,
      "comments": 1,
      "engagementRate": 0.61,
@@ -49665,6 +50029,19 @@
      "totalTimeWatched": 98.53,
      "averageTimeWatched": 6.15,
      "likes": 0
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 930,
+     "shares": 0,
+     "reach": 852,
+     "totalTimeWatched": 98.53,
+     "averageTimeWatched": 6.14,
+     "likes": 0
     }
    ]
   },
@@ -49930,6 +50307,19 @@
      "totalTimeWatched": 458.05,
      "averageTimeWatched": 5.99,
      "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 4,
+     "comments": 2,
+     "engagementRate": 0.13,
+     "views": 4462,
+     "shares": 0,
+     "reach": 4305,
+     "totalTimeWatched": 458.05,
+     "averageTimeWatched": 5.99,
+     "likes": 4
     }
    ]
   },
@@ -50173,6 +50563,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.58,
+     "views": 1028,
+     "shares": 0,
+     "reach": 917,
+     "totalTimeWatched": 129.3,
+     "averageTimeWatched": 7.31,
+     "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
      "reactions": 6,
      "comments": 0,
      "engagementRate": 0.58,
@@ -50434,6 +50837,19 @@
      "totalTimeWatched": 77.25,
      "averageTimeWatched": 5.16,
      "likes": 3
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.34,
+     "views": 870,
+     "shares": 0,
+     "reach": 782,
+     "totalTimeWatched": 77.25,
+     "averageTimeWatched": 5.16,
+     "likes": 3
     }
    ]
   },
@@ -50686,6 +51102,19 @@
      "totalTimeWatched": 92.78,
      "averageTimeWatched": 5.97,
      "likes": 3
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 3,
+     "comments": 1,
+     "engagementRate": 0.44,
+     "views": 912,
+     "shares": 0,
+     "reach": 853,
+     "totalTimeWatched": 92.78,
+     "averageTimeWatched": 5.97,
+     "likes": 3
     }
    ]
   },
@@ -50916,6 +51345,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 14,
+     "comments": 1,
+     "engagementRate": 1.24,
+     "views": 1214,
+     "shares": 0,
+     "reach": 1109,
+     "totalTimeWatched": 181.8,
+     "averageTimeWatched": 8.73,
+     "likes": 14
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
      "reactions": 14,
      "comments": 1,
      "engagementRate": 1.24,
@@ -51164,6 +51606,19 @@
      "totalTimeWatched": 1579.58,
      "averageTimeWatched": 11.18,
      "likes": 168
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.459Z",
+     "reactions": 168,
+     "comments": 12,
+     "engagementRate": 2.23,
+     "views": 8215,
+     "shares": 3,
+     "reach": 7297,
+     "totalTimeWatched": 1585.22,
+     "averageTimeWatched": 11.18,
+     "likes": 168
     }
    ]
   },
@@ -51403,6 +51858,19 @@
      "totalTimeWatched": 137.8,
      "averageTimeWatched": 6.43,
      "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 0.4,
+     "views": 1245,
+     "shares": 0,
+     "reach": 1165,
+     "totalTimeWatched": 137.8,
+     "averageTimeWatched": 6.43,
+     "likes": 5
     }
    ]
   },
@@ -51620,6 +52088,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.267Z",
+     "reactions": 15,
+     "comments": 0,
+     "engagementRate": 0.89,
+     "views": 1691,
+     "shares": 0,
+     "reach": 1584,
+     "totalTimeWatched": 201.15,
+     "averageTimeWatched": 6.88,
+     "likes": 15
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
      "reactions": 15,
      "comments": 0,
      "engagementRate": 0.89,
@@ -51855,6 +52336,19 @@
      "totalTimeWatched": 48.2,
      "averageTimeWatched": 3.69,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 1,
+     "comments": 1,
+     "engagementRate": 0.26,
+     "views": 755,
+     "shares": 0,
+     "reach": 700,
+     "totalTimeWatched": 48.2,
+     "averageTimeWatched": 3.69,
+     "likes": 1
     }
    ]
   },
@@ -52072,6 +52566,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.266Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.3,
+     "views": 1342,
+     "shares": 0,
+     "reach": 1254,
+     "totalTimeWatched": 133.07,
+     "averageTimeWatched": 5.57,
+     "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
      "reactions": 4,
      "comments": 0,
      "engagementRate": 0.3,
@@ -52307,6 +52814,19 @@
      "totalTimeWatched": 71,
      "averageTimeWatched": 5.23,
      "likes": 0
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 767,
+     "shares": 0,
+     "reach": 726,
+     "totalTimeWatched": 71,
+     "averageTimeWatched": 5.23,
+     "likes": 0
     }
    ]
   },
@@ -52533,6 +53053,19 @@
      "totalTimeWatched": 78.35,
      "averageTimeWatched": 5.74,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 1,
+     "comments": 1,
+     "engagementRate": 0.26,
+     "views": 762,
+     "shares": 0,
+     "reach": 751,
+     "totalTimeWatched": 78.35,
+     "averageTimeWatched": 5.74,
+     "likes": 1
     }
    ]
   },
@@ -52737,6 +53270,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.266Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.18,
+     "views": 2188,
+     "shares": 0,
+     "reach": 2144,
+     "totalTimeWatched": 254.98,
+     "averageTimeWatched": 6.62,
+     "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
      "reactions": 4,
      "comments": 0,
      "engagementRate": 0.18,
@@ -52959,6 +53505,19 @@
      "totalTimeWatched": 86,
      "averageTimeWatched": 6.19,
      "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 0.65,
+     "views": 775,
+     "shares": 0,
+     "reach": 754,
+     "totalTimeWatched": 86,
+     "averageTimeWatched": 6.19,
+     "likes": 5
     }
    ]
   },
@@ -53159,6 +53718,19 @@
      "totalTimeWatched": 60.2,
      "averageTimeWatched": 4.62,
      "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 2,
+     "comments": 4,
+     "engagementRate": 0.84,
+     "views": 717,
+     "shares": 0,
+     "reach": 701,
+     "totalTimeWatched": 60.2,
+     "averageTimeWatched": 4.62,
+     "likes": 2
     }
    ]
   },
@@ -53350,6 +53922,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.266Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 1224,
+     "shares": 0,
+     "reach": 1170,
+     "totalTimeWatched": 134.97,
+     "averageTimeWatched": 6.14,
+     "likes": 0
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
@@ -53559,6 +54144,19 @@
      "totalTimeWatched": 227.97,
      "averageTimeWatched": 7.75,
      "likes": 23
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
+     "reactions": 23,
+     "comments": 4,
+     "engagementRate": 1.69,
+     "views": 1601,
+     "shares": 0,
+     "reach": 1594,
+     "totalTimeWatched": 230.38,
+     "averageTimeWatched": 7.79,
+     "likes": 23
     }
    ]
   },
@@ -53737,6 +54335,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.266Z",
+     "reactions": 26,
+     "comments": 0,
+     "engagementRate": 0.64,
+     "views": 4351,
+     "shares": 2,
+     "reach": 4351,
+     "totalTimeWatched": 674.37,
+     "averageTimeWatched": 8.42,
+     "likes": 26
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.458Z",
      "reactions": 26,
      "comments": 0,
      "engagementRate": 0.64,
@@ -53933,6 +54544,19 @@
      "totalTimeWatched": 72.53,
      "averageTimeWatched": 4.65,
      "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 4,
+     "comments": 1,
+     "engagementRate": 0.59,
+     "views": 854,
+     "shares": 0,
+     "reach": 835,
+     "totalTimeWatched": 72.53,
+     "averageTimeWatched": 4.65,
+     "likes": 4
     }
    ]
   },
@@ -54120,6 +54744,19 @@
      "totalTimeWatched": 68.07,
      "averageTimeWatched": 5.34,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.14,
+     "views": 699,
+     "shares": 0,
+     "reach": 694,
+     "totalTimeWatched": 68.07,
+     "averageTimeWatched": 5.34,
+     "likes": 1
     }
    ]
   },
@@ -54289,6 +54926,19 @@
      "comments": 0,
      "engagementRate": 0.49,
      "views": 818,
+     "shares": 0,
+     "reach": 818,
+     "totalTimeWatched": 79.52,
+     "averageTimeWatched": 5.09,
+     "likes": 4
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.49,
+     "views": 819,
      "shares": 0,
      "reach": 818,
      "totalTimeWatched": 79.52,
@@ -54468,6 +55118,19 @@
      "totalTimeWatched": 246.77,
      "averageTimeWatched": 9.07,
      "likes": 10
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 10,
+     "comments": 4,
+     "engagementRate": 0.94,
+     "views": 1492,
+     "shares": 0,
+     "reach": 1474,
+     "totalTimeWatched": 246.77,
+     "averageTimeWatched": 9.07,
+     "likes": 10
     }
    ]
   },
@@ -54642,6 +55305,19 @@
      "totalTimeWatched": 779.77,
      "averageTimeWatched": 9.92,
      "likes": 50
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 50,
+     "comments": 1,
+     "engagementRate": 1.23,
+     "views": 4223,
+     "shares": 1,
+     "reach": 4218,
+     "totalTimeWatched": 782.72,
+     "averageTimeWatched": 9.93,
+     "likes": 50
     }
    ]
   },
@@ -54794,6 +55470,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.266Z",
+     "reactions": 9,
+     "comments": 0,
+     "engagementRate": 0.53,
+     "views": 1883,
+     "shares": 1,
+     "reach": 1825,
+     "totalTimeWatched": 270.12,
+     "averageTimeWatched": 7.83,
+     "likes": 9
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
      "reactions": 9,
      "comments": 0,
      "engagementRate": 0.53,
@@ -54964,6 +55653,19 @@
      "totalTimeWatched": 624.38,
      "averageTimeWatched": 8.7,
      "likes": 37
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 37,
+     "comments": 0,
+     "engagementRate": 0.97,
+     "views": 3907,
+     "shares": 1,
+     "reach": 3855,
+     "totalTimeWatched": 624.82,
+     "averageTimeWatched": 8.69,
+     "likes": 37
     }
    ]
   },
@@ -55125,6 +55827,19 @@
      "totalTimeWatched": 177.9,
      "averageTimeWatched": 9.67,
      "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 8,
+     "comments": 12,
+     "engagementRate": 2.12,
+     "views": 992,
+     "shares": 1,
+     "reach": 950,
+     "totalTimeWatched": 178.08,
+     "averageTimeWatched": 9.64,
+     "likes": 8
     }
    ]
   },
@@ -55268,6 +55983,19 @@
      "comments": 2,
      "engagementRate": 0.37,
      "views": 807,
+     "shares": 0,
+     "reach": 783,
+     "totalTimeWatched": 93.35,
+     "averageTimeWatched": 6.31,
+     "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 1,
+     "comments": 2,
+     "engagementRate": 0.37,
+     "views": 808,
      "shares": 0,
      "reach": 783,
      "totalTimeWatched": 93.35,
@@ -55421,6 +56149,19 @@
      "totalTimeWatched": 210.33,
      "averageTimeWatched": 6.26,
      "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 6,
+     "comments": 1,
+     "engagementRate": 0.38,
+     "views": 1825,
+     "shares": 0,
+     "reach": 1824,
+     "totalTimeWatched": 210.33,
+     "averageTimeWatched": 6.26,
+     "likes": 6
     }
    ]
   },
@@ -55568,6 +56309,19 @@
      "reach": 690,
      "totalTimeWatched": 83.73,
      "averageTimeWatched": 6.41,
+     "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.29,
+     "views": 691,
+     "shares": 0,
+     "reach": 690,
+     "totalTimeWatched": 83.73,
+     "averageTimeWatched": 6.39,
      "likes": 2
     }
    ]
@@ -55717,6 +56471,19 @@
      "totalTimeWatched": 76.58,
      "averageTimeWatched": 5.79,
      "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
+     "reactions": 5,
+     "comments": 3,
+     "engagementRate": 1.1,
+     "views": 724,
+     "shares": 0,
+     "reach": 699,
+     "totalTimeWatched": 76.58,
+     "averageTimeWatched": 5.79,
+     "likes": 5
     }
    ]
   },
@@ -55843,6 +56610,19 @@
     {
      "at": "2026-12-03T09:26+00:00",
      "metrics_updated": "2026-12-03T02:17:20.266Z",
+     "reactions": 5,
+     "comments": 1,
+     "engagementRate": 0.84,
+     "views": 717,
+     "shares": 0,
+     "reach": 716,
+     "totalTimeWatched": 78.58,
+     "averageTimeWatched": 5.96,
+     "likes": 5
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.457Z",
      "reactions": 5,
      "comments": 1,
      "engagementRate": 0.84,
@@ -55987,6 +56767,19 @@
      "totalTimeWatched": 64.75,
      "averageTimeWatched": 5.3,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 1,
+     "comments": 1,
+     "engagementRate": 0.3,
+     "views": 669,
+     "shares": 0,
+     "reach": 668,
+     "totalTimeWatched": 58.28,
+     "averageTimeWatched": 4.74,
+     "likes": 1
     }
    ]
   },
@@ -56122,6 +56915,19 @@
      "totalTimeWatched": 542.13,
      "averageTimeWatched": 7.86,
      "likes": 12
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 12,
+     "comments": 0,
+     "engagementRate": 0.33,
+     "views": 3682,
+     "shares": 0,
+     "reach": 3682,
+     "totalTimeWatched": 481.33,
+     "averageTimeWatched": 6.98,
+     "likes": 12
     }
    ]
   },
@@ -56244,6 +57050,19 @@
      "totalTimeWatched": 650.18,
      "averageTimeWatched": 9.33,
      "likes": 18
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 18,
+     "comments": 1,
+     "engagementRate": 0.51,
+     "views": 3757,
+     "shares": 0,
+     "reach": 3757,
+     "totalTimeWatched": 583.28,
+     "averageTimeWatched": 8.37,
+     "likes": 18
     }
    ]
   },
@@ -56350,6 +57169,19 @@
      "views": 906,
      "shares": 1,
      "reach": 882,
+     "totalTimeWatched": 141.25,
+     "averageTimeWatched": 8.33,
+     "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 8,
+     "comments": 2,
+     "engagementRate": 1.21,
+     "views": 906,
+     "shares": 1,
+     "reach": 884,
      "totalTimeWatched": 141.25,
      "averageTimeWatched": 8.33,
      "likes": 8
@@ -56462,6 +57294,19 @@
      "totalTimeWatched": 577.7,
      "averageTimeWatched": 8.08,
      "likes": 9
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 9,
+     "comments": 1,
+     "engagementRate": 0.26,
+     "views": 3859,
+     "shares": 0,
+     "reach": 3859,
+     "totalTimeWatched": 577.7,
+     "averageTimeWatched": 8.08,
+     "likes": 9
     }
    ]
   },
@@ -56568,6 +57413,19 @@
      "views": 3762,
      "shares": 0,
      "reach": 3761,
+     "totalTimeWatched": 543.9,
+     "averageTimeWatched": 7.72,
+     "likes": 16
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 16,
+     "comments": 1,
+     "engagementRate": 0.45,
+     "views": 3762,
+     "shares": 0,
+     "reach": 3762,
      "totalTimeWatched": 543.9,
      "averageTimeWatched": 7.72,
      "likes": 16
@@ -56680,6 +57538,19 @@
      "totalTimeWatched": 73.93,
      "averageTimeWatched": 6.05,
      "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.31,
+     "views": 655,
+     "shares": 0,
+     "reach": 655,
+     "totalTimeWatched": 73.93,
+     "averageTimeWatched": 6.05,
+     "likes": 2
     }
    ]
   },
@@ -56786,6 +57657,19 @@
      "views": 1090,
      "shares": 0,
      "reach": 1068,
+     "totalTimeWatched": 140.12,
+     "averageTimeWatched": 7.04,
+     "likes": 3
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.27,
+     "views": 1092,
+     "shares": 0,
+     "reach": 1070,
      "totalTimeWatched": 140.12,
      "averageTimeWatched": 7.04,
      "likes": 3
@@ -56898,6 +57782,19 @@
      "totalTimeWatched": 76.62,
      "averageTimeWatched": 5.89,
      "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.29,
+     "views": 701,
+     "shares": 0,
+     "reach": 684,
+     "totalTimeWatched": 76.63,
+     "averageTimeWatched": 5.88,
+     "likes": 2
     }
    ]
   },
@@ -56994,6 +57891,19 @@
      "totalTimeWatched": 78.8,
      "averageTimeWatched": 6.15,
      "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.29,
+     "views": 699,
+     "shares": 0,
+     "reach": 689,
+     "totalTimeWatched": 78.82,
+     "averageTimeWatched": 6.14,
+     "likes": 2
     }
    ]
   },
@@ -57077,6 +57987,19 @@
      "totalTimeWatched": 386.17,
      "averageTimeWatched": 9.33,
      "likes": 12
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 12,
+     "comments": 2,
+     "engagementRate": 0.63,
+     "views": 2223,
+     "shares": 0,
+     "reach": 2199,
+     "totalTimeWatched": 386.32,
+     "averageTimeWatched": 9.31,
+     "likes": 12
     }
    ]
   },
@@ -57158,6 +58081,19 @@
      "totalTimeWatched": 172.67,
      "averageTimeWatched": 8.62,
      "likes": 7
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 7,
+     "comments": 0,
+     "engagementRate": 0.66,
+     "views": 1061,
+     "shares": 0,
+     "reach": 1047,
+     "totalTimeWatched": 172.72,
+     "averageTimeWatched": 8.61,
+     "likes": 7
     }
    ]
   },
@@ -57228,6 +58164,19 @@
      "totalTimeWatched": 73.05,
      "averageTimeWatched": 6.07,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.15,
+     "views": 668,
+     "shares": 0,
+     "reach": 652,
+     "totalTimeWatched": 73.07,
+     "averageTimeWatched": 6.06,
+     "likes": 1
     }
    ]
   },
@@ -57295,6 +58244,19 @@
      "reach": 1098,
      "totalTimeWatched": 152.7,
      "averageTimeWatched": 7.31,
+     "likes": 11
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 11,
+     "comments": 0,
+     "engagementRate": 0.95,
+     "views": 1158,
+     "shares": 0,
+     "reach": 1104,
+     "totalTimeWatched": 153.62,
+     "averageTimeWatched": 7.33,
      "likes": 11
     }
    ]
@@ -57366,6 +58328,19 @@
      "totalTimeWatched": 234.55,
      "averageTimeWatched": 9.03,
      "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 8,
+     "comments": 0,
+     "engagementRate": 0.56,
+     "views": 1440,
+     "shares": 0,
+     "reach": 1415,
+     "totalTimeWatched": 234.6,
+     "averageTimeWatched": 9.02,
+     "likes": 8
     }
    ]
   },
@@ -57420,6 +58395,19 @@
      "reach": 677,
      "totalTimeWatched": 103,
      "averageTimeWatched": 7.92,
+     "likes": 8
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.456Z",
+     "reactions": 8,
+     "comments": 1,
+     "engagementRate": 1.26,
+     "views": 714,
+     "shares": 0,
+     "reach": 681,
+     "totalTimeWatched": 103.3,
+     "averageTimeWatched": 7.93,
      "likes": 8
     }
    ]
@@ -57478,6 +58466,19 @@
      "totalTimeWatched": 678.12,
      "averageTimeWatched": 9.48,
      "likes": 26
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 26,
+     "comments": 1,
+     "engagementRate": 0.7,
+     "views": 4028,
+     "shares": 1,
+     "reach": 3884,
+     "totalTimeWatched": 681.32,
+     "averageTimeWatched": 9.48,
+     "likes": 26
     }
    ]
   },
@@ -57533,6 +58534,19 @@
      "totalTimeWatched": 168.58,
      "averageTimeWatched": 7.63,
      "likes": 13
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 13,
+     "comments": 0,
+     "engagementRate": 1.31,
+     "views": 1222,
+     "shares": 3,
+     "reach": 1158,
+     "totalTimeWatched": 168.98,
+     "averageTimeWatched": 7.63,
+     "likes": 13
     }
    ]
   },
@@ -57577,6 +58591,19 @@
      "totalTimeWatched": 91.57,
      "averageTimeWatched": 6.99,
      "likes": 1
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.14,
+     "views": 724,
+     "shares": 0,
+     "reach": 704,
+     "totalTimeWatched": 91.68,
+     "averageTimeWatched": 6.98,
+     "likes": 1
     }
    ]
   },
@@ -57618,6 +58645,19 @@
      "reach": 809,
      "totalTimeWatched": 93.35,
      "averageTimeWatched": 6.11,
+     "likes": 2
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.24,
+     "views": 851,
+     "shares": 0,
+     "reach": 819,
+     "totalTimeWatched": 93.37,
+     "averageTimeWatched": 6.1,
      "likes": 2
     }
    ]
@@ -57663,6 +58703,19 @@
      "totalTimeWatched": 290.18,
      "averageTimeWatched": 7.96,
      "likes": 6
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 6,
+     "comments": 2,
+     "engagementRate": 0.39,
+     "views": 2045,
+     "shares": 0,
+     "reach": 1944,
+     "totalTimeWatched": 291.88,
+     "averageTimeWatched": 7.98,
+     "likes": 6
     }
    ]
   },
@@ -57704,6 +58757,19 @@
      "reach": 663,
      "totalTimeWatched": 90.17,
      "averageTimeWatched": 6.98,
+     "likes": 7
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 7,
+     "comments": 1,
+     "engagementRate": 1.1,
+     "views": 727,
+     "shares": 0,
+     "reach": 679,
+     "totalTimeWatched": 90.72,
+     "averageTimeWatched": 6.99,
      "likes": 7
     }
    ]
@@ -57749,6 +58815,19 @@
      "totalTimeWatched": 720.13,
      "averageTimeWatched": 9.92,
      "likes": 26
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 26,
+     "comments": 0,
+     "engagementRate": 0.65,
+     "views": 4144,
+     "shares": 1,
+     "reach": 4017,
+     "totalTimeWatched": 721.17,
+     "averageTimeWatched": 9.91,
+     "likes": 26
     }
    ]
   },
@@ -57778,6 +58857,19 @@
      "totalTimeWatched": 513.32,
      "averageTimeWatched": 9.56,
      "likes": 17
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 18,
+     "comments": 3,
+     "engagementRate": 0.68,
+     "views": 3095,
+     "shares": 0,
+     "reach": 2888,
+     "totalTimeWatched": 525.88,
+     "averageTimeWatched": 9.53,
+     "likes": 18
     }
    ]
   },
@@ -57809,6 +58901,108 @@
      "totalTimeWatched": 83.23,
      "averageTimeWatched": 6.52,
      "likes": 3
+    },
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.41,
+     "views": 736,
+     "shares": 0,
+     "reach": 694,
+     "totalTimeWatched": 84.4,
+     "averageTimeWatched": 6.48,
+     "likes": 3
+    }
+   ]
+  },
+  "6b1034bf40b7269fdfa80422": {
+   "match": "league s1 md8 MUN v TOT",
+   "variant": "league",
+   "edition": 6,
+   "round": null,
+   "due": "2026-12-02T16:30:00+00:00",
+   "theme": "league",
+   "seed": 252228888000,
+   "format": "v2",
+   "length": 24.4,
+   "link": "https://tiktok.com/@5lmvill/video/7714745047408774433",
+   "caption": "Man Utd vs Tottenham · Escape League matchday 8",
+   "loop": {},
+   "snapshots": [
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.66,
+     "views": 910,
+     "shares": 0,
+     "reach": 701,
+     "totalTimeWatched": 139.52,
+     "averageTimeWatched": 8.67,
+     "likes": 6
+    }
+   ]
+  },
+  "6b10354540b7269fdfa84fd6": {
+   "match": "ph v kr",
+   "variant": "cup",
+   "edition": 6,
+   "round": 1,
+   "due": "2026-12-03T09:00:00+00:00",
+   "theme": "candy",
+   "seed": 182306203059,
+   "format": "v2",
+   "length": 20.5,
+   "link": "https://tiktok.com/@5lmvill/video/7715000467834555681",
+   "caption": "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings",
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "snapshots": [
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-04T01:18:44.455Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 0.69,
+     "views": 721,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 78.33,
+     "averageTimeWatched": 6.05,
+     "likes": 5
+    }
+   ]
+  },
+  "6b11a4bfa85095147ed6e6be": {
+   "match": "league s1 md9 IPS v NFO",
+   "variant": "league",
+   "edition": 6,
+   "round": null,
+   "due": "2026-12-04T09:00:00+00:00",
+   "theme": "league",
+   "seed": 158611921018,
+   "format": "v2",
+   "length": 22.1,
+   "link": "https://tiktok.com/@5lmvill/video/7715371406514605345",
+   "caption": "Ipswich v Nott'm Forest: first to 3 goals in the Escape League",
+   "loop": {},
+   "snapshots": [
+    {
+     "at": "2026-12-04T16:24+00:00",
+     "metrics_updated": "2026-12-03T17:19:59.302Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "likes": 0
     }
    ]
   }
@@ -58107,6 +59301,12 @@
    "followers": 381,
    "likes": 1345,
    "videos": 220
+  },
+  {
+   "at": "2026-12-04T16:24+00:00",
+   "followers": 387,
+   "likes": 1356,
+   "videos": 222
   }
  ]
 }
