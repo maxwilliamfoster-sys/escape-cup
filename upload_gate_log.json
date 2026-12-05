@@ -7207,6 +7207,78 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-05T20:28:48+00:00",
+   "platform": "tiktok",
+   "file": "el02_md02_arslee_134534049000.mp4",
+   "sha256": "6815107f55295b1f6fc8324702cd2797932ad4ad559763496034b525f75ad90b",
+   "head": "Escape League: Arsenal vs Leeds, who scores 3 first?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.8,
+   "report": {
+    "seconds": 21.52,
+    "lufs": -15.8,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4227,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-05T20:30:27+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r2_m03_99095019041.mp4",
+   "sha256": "22373d067a7b934d7ae58371dbc71b9254704fbd0871a97d9066bdf4abfb4946",
+   "head": "Ball escape simulation: Ukraine 🇺🇦 vs Philippines 🇵🇭",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.706,
+   "report": {
+    "seconds": 15.8,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4209,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }

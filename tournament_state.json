@@ -252,11 +252,11 @@
    {
     "a": "ua",
     "b": "ph",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "ph",
+    "seed": 99095019041,
+    "melody": "sunset",
+    "posted": "2026-12-06T12:30:00+00:00",
+    "buffer_id": "6b1474a4917a597feb56cc8c"
    }
   ],
   [
@@ -271,7 +271,7 @@
    },
    {
     "a": "nl",
-    "b": null,
+    "b": "ph",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -297,7 +297,7 @@
   "fr": 1,
   "ph": 1
  },
- "posts": 182,
+ "posts": 183,
  "log": [
   {
    "edition": 1,
@@ -6701,7 +6701,7 @@
    "theme": "league",
    "due": "2026-12-05T12:30:00+00:00",
    "buffer_id": "6b13282f8375ebce2d8188c6",
-   "status": "scheduled",
+   "status": "published",
    "file": "el02_md01_newavl_255941392001.mp4",
    "length": 25.2,
    "loop": {},
@@ -6777,7 +6777,8 @@
      3
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7715796377002855713"
   },
   {
    "edition": 6,
@@ -6786,7 +6787,7 @@
    "theme": "ocean",
    "due": "2026-12-05T16:30:00+00:00",
    "buffer_id": "6b1328c31925655da3c47176",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec06_r2_m02_93384969112.mp4",
    "length": 26.2,
    "loop": {
@@ -6800,12 +6801,119 @@
    "r": 2,
    "m": 2,
    "a": "ar",
-   "b": "nl"
+   "b": "nl",
+   "link": "https://tiktok.com/@5lmvill/video/7715858298334874913"
+  },
+  {
+   "edition": 6,
+   "winner": "LEE",
+   "seed": 134534049000,
+   "theme": "league",
+   "due": "2026-12-06T09:00:00+00:00",
+   "buffer_id": "6b147444b4760ec00e12e149",
+   "status": "scheduled",
+   "file": "el02_md02_arslee_134534049000.mp4",
+   "length": 21.5,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "6815107f55295b1f6fc8324702cd2797932ad4ad559763496034b525f75ad90b",
+    "checked_at": "2026-12-05T20:28:48+00:00"
+   },
+   "series": "league",
+   "season": 2,
+   "md": 2,
+   "a": "ARS",
+   "b": "LEE",
+   "results": [
+    [
+     "ARS",
+     "LEE",
+     2,
+     3
+    ],
+    [
+     "TOT",
+     "SUN",
+     1,
+     3
+    ],
+    [
+     "AVL",
+     "HUL",
+     2,
+     3
+    ],
+    [
+     "BHA",
+     "EVE",
+     3,
+     2
+    ],
+    [
+     "CHE",
+     "NEW",
+     3,
+     2
+    ],
+    [
+     "IPS",
+     "LIV",
+     2,
+     3
+    ],
+    [
+     "COV",
+     "NFO",
+     3,
+     2
+    ],
+    [
+     "BRE",
+     "MCI",
+     3,
+     1
+    ],
+    [
+     "BOU",
+     "FUL",
+     3,
+     2
+    ],
+    [
+     "CRY",
+     "MUN",
+     3,
+     2
+    ]
+   ],
+   "champion": null
+  },
+  {
+   "edition": 6,
+   "winner": "ph",
+   "seed": 99095019041,
+   "theme": "sunset",
+   "due": "2026-12-06T12:30:00+00:00",
+   "buffer_id": "6b1474a4917a597feb56cc8c",
+   "status": "scheduled",
+   "file": "ec06_r2_m03_99095019041.mp4",
+   "length": 15.8,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "22373d067a7b934d7ae58371dbc71b9254704fbd0871a97d9066bdf4abfb4946",
+    "checked_at": "2026-12-05T20:30:27+00:00"
+   },
+   "r": 2,
+   "m": 3,
+   "a": "ua",
+   "b": "ph"
   }
  ],
  "recent_captions": [
-  "Which country escapes first? Germany 🇩🇪 vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 ball escape\nSemi-final of Escape Cup 5 🏆\nComing next: Philippines vs England. Who takes it? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #germany #england",
-  "Escape Cup final: Philippines 🇵🇭 vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿. Physics simulation decides it 🏆\nEscape Cup 5\nEscape Cup 6 starts with a new draw - which country is yours? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #philippines #england",
   "Ball escape simulation: Portugal 🇵🇹 vs Senegal 🇸🇳\nRound of 32 · Escape Cup 6\nComing next: Japan vs Australia. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #portugal #senegal",
   "Japan 🇯🇵 vs Australia 🇦🇺 in the escape rings. Who gets out first?\nRound of 32 · Escape Cup 6\nBelgium vs USA is next - who are you backing? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #japan #australia",
   "Belgium 🇧🇪 vs USA 🇺🇸 - which country breaks the most escape rings?\nEscape Cup 6, Round of 32\nNext up: Colombia vs Nigeria - who's your pick? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #belgium #usa",
@@ -6843,9 +6951,10 @@
   "Title decider day in the Escape League: Man Utd vs Brighton\nMatchday 10 of 10: the season 1 champions are crowned at the end 🏆\nSeason 2 starts next - which club is yours? 👇\n#escapeleague #football #simulation #manutd #brighton",
   "Italy 🇮🇹 vs Germany 🇩🇪 - which country breaks the most escape rings?\nEscape Cup 6, Quarter-final\nArgentina vs Netherlands is next - who are you backing? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #italy #germany",
   "Escape League: Newcastle vs Aston Villa, who scores 3 first?\nEscape League season 2 · matchday 1 of 10 · table at the end\nNext up: Arsenal vs Leeds - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #newcastle #astonvilla",
-  "Argentina 🇦🇷 vs Netherlands 🇳🇱 - which country breaks the most escape rings?\nQuarter-final of Escape Cup 6 🏆\nComing next: Ukraine vs Philippines. Who takes it? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #argentina #netherlands"
+  "Argentina 🇦🇷 vs Netherlands 🇳🇱 - which country breaks the most escape rings?\nQuarter-final of Escape Cup 6 🏆\nComing next: Ukraine vs Philippines. Who takes it? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #argentina #netherlands",
+  "Escape League: Arsenal vs Leeds, who scores 3 first?\nEscape League season 2 · matchday 2 of 10 · table at the end\nComing next: Liverpool vs Brentford. Who takes it? 👇\n#escapeleague #football #oddlysatisfying #arsenal #leeds",
+  "Ball escape simulation: Ukraine 🇺🇦 vs Philippines 🇵🇭\nQuarter-final · Escape Cup 6\nComing next: Colombia vs Germany. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ukraine #philippines"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {}
 }
