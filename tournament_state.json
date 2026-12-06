@@ -6911,10 +6911,94 @@
    "m": 3,
    "a": "ua",
    "b": "ph"
+  },
+  {
+   "edition": 6,
+   "winner": "LIV",
+   "seed": 143887459001,
+   "theme": "league",
+   "due": "2026-12-06T16:30:00+00:00",
+   "buffer_id": "6b14c6aab4760ec00e38ece2",
+   "status": "scheduled",
+   "file": "el02_md03_livbre_143887459001.mp4",
+   "length": 20.7,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "25227000da7cc3eaf7e60af6bab970e2b275a4cdf6672fccc76ab4159c1392eb",
+    "checked_at": "2026-12-06T02:20:45+00:00"
+   },
+   "series": "league",
+   "season": 2,
+   "md": 3,
+   "a": "LIV",
+   "b": "BRE",
+   "results": [
+    [
+     "LIV",
+     "BRE",
+     3,
+     2
+    ],
+    [
+     "SUN",
+     "ARS",
+     2,
+     3
+    ],
+    [
+     "TOT",
+     "AVL",
+     2,
+     3
+    ],
+    [
+     "LEE",
+     "BHA",
+     2,
+     3
+    ],
+    [
+     "HUL",
+     "CHE",
+     2,
+     3
+    ],
+    [
+     "EVE",
+     "IPS",
+     3,
+     2
+    ],
+    [
+     "NEW",
+     "COV",
+     2,
+     3
+    ],
+    [
+     "NFO",
+     "BOU",
+     2,
+     3
+    ],
+    [
+     "MCI",
+     "CRY",
+     3,
+     2
+    ],
+    [
+     "FUL",
+     "MUN",
+     3,
+     2
+    ]
+   ],
+   "champion": null
   }
  ],
  "recent_captions": [
-  "Ball escape simulation: Portugal 🇵🇹 vs Senegal 🇸🇳\nRound of 32 · Escape Cup 6\nComing next: Japan vs Australia. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #portugal #senegal",
   "Japan 🇯🇵 vs Australia 🇦🇺 in the escape rings. Who gets out first?\nRound of 32 · Escape Cup 6\nBelgium vs USA is next - who are you backing? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #japan #australia",
   "Belgium 🇧🇪 vs USA 🇺🇸 - which country breaks the most escape rings?\nEscape Cup 6, Round of 32\nNext up: Colombia vs Nigeria - who's your pick? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #belgium #usa",
   "Colombia 🇨🇴 vs Nigeria 🇳🇬 in the escape rings. Who breaks the most?\nEscape Cup 6, Round of 32\nNext up: Italy vs Morocco - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #colombia #nigeria",
@@ -6953,7 +7037,8 @@
   "Escape League: Newcastle vs Aston Villa, who scores 3 first?\nEscape League season 2 · matchday 1 of 10 · table at the end\nNext up: Arsenal vs Leeds - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #newcastle #astonvilla",
   "Argentina 🇦🇷 vs Netherlands 🇳🇱 - which country breaks the most escape rings?\nQuarter-final of Escape Cup 6 🏆\nComing next: Ukraine vs Philippines. Who takes it? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #argentina #netherlands",
   "Escape League: Arsenal vs Leeds, who scores 3 first?\nEscape League season 2 · matchday 2 of 10 · table at the end\nComing next: Liverpool vs Brentford. Who takes it? 👇\n#escapeleague #football #oddlysatisfying #arsenal #leeds",
-  "Ball escape simulation: Ukraine 🇺🇦 vs Philippines 🇵🇭\nQuarter-final · Escape Cup 6\nComing next: Colombia vs Germany. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ukraine #philippines"
+  "Ball escape simulation: Ukraine 🇺🇦 vs Philippines 🇵🇭\nQuarter-final · Escape Cup 6\nComing next: Colombia vs Germany. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ukraine #philippines",
+  "Escape League: Liverpool vs Brentford, who scores 3 first?\nEscape League season 2 · matchday 3 of 10 · table at the end\nNext up: Coventry vs Hull City - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #liverpool #brentford"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
