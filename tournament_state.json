@@ -6811,7 +6811,7 @@
    "theme": "league",
    "due": "2026-12-06T09:00:00+00:00",
    "buffer_id": "6b147444b4760ec00e12e149",
-   "status": "scheduled",
+   "status": "published",
    "file": "el02_md02_arslee_134534049000.mp4",
    "length": 21.5,
    "loop": {},
@@ -6887,7 +6887,8 @@
      2
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7716113426266721569"
   },
   {
    "edition": 6,
@@ -7041,5 +7042,6 @@
   "Escape League: Liverpool vs Brentford, who scores 3 first?\nEscape League season 2 · matchday 3 of 10 · table at the end\nNext up: Coventry vs Hull City - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #liverpool #brentford"
  ],
  "seen_errors": [],
- "excluded_seeds": {}
+ "excluded_seeds": {},
+ "orphans_alerted": []
 }
