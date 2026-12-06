@@ -7314,6 +7314,76 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-06T20:29:57+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r3_m00_127499617031.mp4",
+   "sha256": "29074cc1e75a7eb585152801c5e1f30ac0d331aaea1d09e43d59c35ce8861fe6",
+   "head": "Ball escape simulation: Colombia 🇨🇴 vs Germany 🇩🇪",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.667,
+   "report": {
+    "seconds": 16.42,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4203,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-06T20:31:54+00:00",
+   "platform": "tiktok",
+   "file": "el02_md04_covhul_137343739003.mp4",
+   "sha256": "46b42203bc7d38ce9a66133720841e1ad23cd42f08005ae13d940cef6c0c49c3",
+   "head": "Coventry vs Hull City · Escape League matchday 4",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.5,
+   "report": {
+    "seconds": 22.67,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4224,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
