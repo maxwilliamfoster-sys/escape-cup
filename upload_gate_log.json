@@ -7384,6 +7384,78 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-07T02:33:16+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "0620ca5df84ab469d6c89d2f4e7c0cf8ee8e145702f995e31bf1ec0a2aeaf168",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.348,
+   "report": {
+    "seconds": 18.98,
+    "lufs": -16.7,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 2,
+    "quality": 8,
+    "tokens": 4430,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log"
+   }
+  },
+  {
+   "checked_at": "2026-12-07T02:34:17+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r3_m01_198837940063.mp4",
+   "sha256": "4981b472c47ae46e359223d3df198d1d43ce957cf525248d1cd5e229ea571bd8",
+   "head": "Netherlands 🇳🇱 or Philippines 🇵🇭? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.797,
+   "report": {
+    "seconds": 21.23,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 4211,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
