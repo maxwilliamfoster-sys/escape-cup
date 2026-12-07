@@ -7456,6 +7456,41 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-07T13:20:02+00:00",
+   "platform": "tiktok",
+   "file": "el02_md05_hulbou_18528484000.mp4",
+   "sha256": "f78d38792f1decc6d218ca1ea38425d5047fae830fb118ed4ac006bbe5dd327f",
+   "head": "Escape League: Hull City vs Bournemouth, who scores 3 first?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.75,
+   "report": {
+    "seconds": 26.88,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4231,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }

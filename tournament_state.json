@@ -7007,7 +7007,7 @@
    "theme": "forest",
    "due": "2026-12-07T09:00:00+00:00",
    "buffer_id": "6b15c606afaba15fcfec5636",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec06_r3_m00_127499617031.mp4",
    "length": 16.4,
    "loop": {
@@ -7021,7 +7021,8 @@
    "r": 3,
    "m": 0,
    "a": "co",
-   "b": "de"
+   "b": "de",
+   "link": "https://tiktok.com/@5lmvill/video/7716484711807290657"
   },
   {
    "edition": 6,
@@ -7030,7 +7031,7 @@
    "theme": "league",
    "due": "2026-12-07T12:30:00+00:00",
    "buffer_id": "6b15c67dafaba15fcfec9619",
-   "status": "scheduled",
+   "status": "published",
    "file": "el02_md04_covhul_137343739003.mp4",
    "length": 22.7,
    "loop": {},
@@ -7106,7 +7107,8 @@
      3
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7716538674971790631"
   },
   {
    "edition": 6,
@@ -7130,10 +7132,94 @@
    "m": 1,
    "a": "nl",
    "b": "ph"
+  },
+  {
+   "edition": 6,
+   "winner": "BOU",
+   "seed": 18528484000,
+   "theme": "league",
+   "due": "2026-12-08T09:00:00+00:00",
+   "buffer_id": "6b16b2c33dd5cc99737131d6",
+   "status": "scheduled",
+   "file": "el02_md05_hulbou_18528484000.mp4",
+   "length": 26.9,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "f78d38792f1decc6d218ca1ea38425d5047fae830fb118ed4ac006bbe5dd327f",
+    "checked_at": "2026-12-07T13:20:02+00:00"
+   },
+   "series": "league",
+   "season": 2,
+   "md": 5,
+   "a": "HUL",
+   "b": "BOU",
+   "results": [
+    [
+     "HUL",
+     "BOU",
+     2,
+     3
+    ],
+    [
+     "SUN",
+     "BHA",
+     3,
+     2
+    ],
+    [
+     "AVL",
+     "CHE",
+     3,
+     2
+    ],
+    [
+     "ARS",
+     "IPS",
+     2,
+     3
+    ],
+    [
+     "TOT",
+     "COV",
+     3,
+     2
+    ],
+    [
+     "LEE",
+     "BRE",
+     2,
+     3
+    ],
+    [
+     "EVE",
+     "CRY",
+     3,
+     2
+    ],
+    [
+     "NEW",
+     "MUN",
+     2,
+     3
+    ],
+    [
+     "LIV",
+     "FUL",
+     2,
+     3
+    ],
+    [
+     "NFO",
+     "MCI",
+     3,
+     2
+    ]
+   ],
+   "champion": null
   }
  ],
  "recent_captions": [
-  "Country ball escape - Italy 🇮🇹 vs Morocco 🇲🇦\nRound of 32 of Escape Cup 6 🏆\nPoland vs Indonesia is next - who are you backing? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #italy #morocco",
   "Poland 🇵🇱 vs Indonesia 🇮🇩 in the escape rings. Who breaks the most?\nEscape Cup 6, Round of 32\nUruguay vs Canada is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #poland #indonesia",
   "Country ball escape - Uruguay 🇺🇾 vs Canada 🇨🇦\nRound of 32 · Escape Cup 6\nComing next: England vs Germany. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #uruguay #canada",
   "Country ball escape - England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Germany 🇩🇪\nEscape Cup 6, Round of 32\nComing next: Turkey vs Scotland. Who takes it? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #england #germany",
@@ -7172,7 +7258,8 @@
   "Escape League: Liverpool vs Brentford, who scores 3 first?\nEscape League season 2 · matchday 3 of 10 · table at the end\nNext up: Coventry vs Hull City - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #liverpool #brentford",
   "Ball escape simulation: Colombia 🇨🇴 vs Germany 🇩🇪\nEscape Cup 6, Semi-final\nNext up: Netherlands vs Philippines - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #colombia #germany",
   "Coventry vs Hull City · Escape League matchday 4\nEscape League season 2 · matchday 4 of 10 · table at the end\nComing next: Hull City vs Bournemouth. Who takes it? 👇\n#escapeleague #football #satisfying #coventry #hullcity",
-  "Netherlands 🇳🇱 or Philippines 🇵🇭? Physics decides which country breaks more rings\nEscape Cup 6, Semi-final\nColombia vs Netherlands is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #netherlands #philippines"
+  "Netherlands 🇳🇱 or Philippines 🇵🇭? Physics decides which country breaks more rings\nEscape Cup 6, Semi-final\nColombia vs Netherlands is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #netherlands #philippines",
+  "Escape League: Hull City vs Bournemouth, who scores 3 first?\nEscape League season 2 · matchday 5 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #satisfying #hullcity #bournemouth"
  ],
  "seen_errors": [],
  "excluded_seeds": {
