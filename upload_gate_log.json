@@ -7491,6 +7491,76 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-08T04:23:14+00:00",
+   "platform": "tiktok",
+   "file": "ec06_r4_m00_218323364078.mp4",
+   "sha256": "23232bb7cb2c91d7cb47897363eb771fece74b0ba1303fc3bebdaac8d271f769",
+   "head": "THE FINAL 🏆 Colombia 🇨🇴 vs Netherlands 🇳🇱 - which country escapes with the cup?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.607,
+   "report": {
+    "seconds": 22.12,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4217,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-08T04:25:18+00:00",
+   "platform": "tiktok",
+   "file": "el02_md06_munhul_112715131000.mp4",
+   "sha256": "fc2fcbcc1297f3ac198d27da135606600225e657070f20843eec8bec82e12ec9",
+   "head": "Man Utd v Hull City: first to 3 goals in the Escape League",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.544,
+   "report": {
+    "seconds": 22.38,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4233,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
