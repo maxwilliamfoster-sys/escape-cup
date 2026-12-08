@@ -7561,6 +7561,73 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-08T18:21:30+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m00_220088089100.mp4",
+   "sha256": "d8044e6ade2846e63448d2393e1a2e193b7fafe1bf259103b2f22b554ccce1cd",
+   "head": "Which country breaks more rings? Croatia 🇭🇷 vs Argentina 🇦🇷 ball escape",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [http_400]"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.458,
+   "report": {
+    "seconds": 25.18,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "reason": "http_400"
+   }
+  },
+  {
+   "checked_at": "2026-12-08T18:23:49+00:00",
+   "platform": "tiktok",
+   "file": "el02_md07_totmun_66795744002.mp4",
+   "sha256": "db0b5b096be3fc995bea0782df845bbdbd21f644e60ed0debc51076772b6b0c1",
+   "head": "Tottenham or Man Utd? First club to 3 goals ⚽",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.485,
+   "report": {
+    "seconds": 20.78,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 4226,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
   }
  ]
 }
