@@ -14,11 +14,11 @@
    {
     "a": "ca",
     "b": "ng",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "ca",
+    "seed": 22460861184,
+    "melody": "ocean",
+    "posted": "2026-12-09T16:30:00+00:00",
+    "buffer_id": "6b18eab6e1411cd0877eb48d"
    },
    {
     "a": "au",
@@ -150,7 +150,7 @@
   [
    {
     "a": "ar",
-    "b": null,
+    "b": "ca",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 187,
+ "posts": 188,
  "log": [
   {
    "edition": 1,
@@ -7438,10 +7438,32 @@
     ]
    ],
    "champion": null
+  },
+  {
+   "edition": 7,
+   "winner": "ca",
+   "seed": 22460861184,
+   "theme": "ocean",
+   "due": "2026-12-09T16:30:00+00:00",
+   "buffer_id": "6b18eab6e1411cd0877eb48d",
+   "status": "scheduled",
+   "file": "ec07_r0_m01_22460861184.mp4",
+   "length": 19.0,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "6f902677e3434ccdccb51b4f181bd843a3581a328a4837c4d4818916dade877f",
+    "checked_at": "2026-12-09T05:43:09+00:00"
+   },
+   "r": 0,
+   "m": 1,
+   "a": "ca",
+   "b": "ng"
   }
  ],
  "recent_captions": [
-  "Argentina 🇦🇷 vs Egypt 🇪🇬 - which country breaks the most escape rings?\nRound of 32 · Escape Cup 6\nComing next: Croatia vs Spain. Who takes it? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #argentina #egypt",
   "Croatia 🇭🇷 or Spain 🇪🇸? Physics decides which country breaks more rings\nRound of 32 of Escape Cup 6 🏆\nNetherlands vs Switzerland is next - who are you backing? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #croatia #spain",
   "Country ball escape - Netherlands 🇳🇱 vs Switzerland 🇨🇭\nEscape Cup 6, Round of 32\nBrazil vs Ireland is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #netherlands #switzerland",
   "Country ball escape - Brazil 🇧🇷 vs Ireland 🇮🇪\nRound of 32 of Escape Cup 6 🏆\nNext up: Ukraine vs Mexico - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #brazil #ireland",
@@ -7480,7 +7502,8 @@
   "THE FINAL 🏆 Colombia 🇨🇴 vs Netherlands 🇳🇱 - which country escapes with the cup?\nEscape Cup 6\nEscape Cup 7 starts with a new draw - which country is yours? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #colombia #netherlands",
   "Man Utd v Hull City: first to 3 goals in the Escape League\nEscape League season 2 · matchday 6 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #oddlysatisfying #manutd #hullcity",
   "Which country breaks more rings? Croatia 🇭🇷 vs Argentina 🇦🇷 ball escape\nEscape Cup 7, Round of 32\nComing next: Canada vs Nigeria. Who takes it? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #croatia #argentina",
-  "Tottenham or Man Utd? First club to 3 goals ⚽\nEscape League season 2 · matchday 7 of 10 · table at the end\nNext up: Bournemouth vs Chelsea - who's your pick? 👇\n#escapeleague #football #simulation #tottenham #manutd"
+  "Tottenham or Man Utd? First club to 3 goals ⚽\nEscape League season 2 · matchday 7 of 10 · table at the end\nNext up: Bournemouth vs Chelsea - who's your pick? 👇\n#escapeleague #football #simulation #tottenham #manutd",
+  "Canada 🇨🇦 vs Nigeria 🇳🇬 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nComing next: Australia vs Senegal. Who takes it? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #canada #nigeria"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
