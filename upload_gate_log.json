@@ -7663,6 +7663,110 @@
     "model": "qwen/qwen3.8-27b",
     "summary": "[ai_pass]"
    }
+  },
+  {
+   "checked_at": "2026-12-09T20:54:24+00:00",
+   "platform": "tiktok",
+   "file": "el02_md08_bouche_81656905003.mp4",
+   "sha256": "9f25570f6d862fe5612719c7ea3c20acf60bf50150b820bdd3907c6921fbd74b",
+   "head": "Bournemouth v Chelsea: first to 3 goals in the Escape League",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.776,
+   "report": {
+    "seconds": 20.07,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4239,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-09T20:56:13+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m02_216991305074.mp4",
+   "sha256": "0560034dcde7a025fc655586e547901f32bcd822d9a664102191b82f78b4a870",
+   "head": "Australia 🇦🇺 or Senegal 🇸🇳? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.789,
+   "report": {
+    "seconds": 19.6,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 4211,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-09T20:58:16+00:00",
+   "platform": "tiktok",
+   "file": "el02_md09_chemun_70302747003.mp4",
+   "sha256": "03010544518e27ced792b74cb780d1dc619215e4d4f09fa333e3b42746187944",
+   "head": "Escape League: Chelsea vs Man Utd, who scores 3 first?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.759,
+   "report": {
+    "seconds": 20.83,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }
