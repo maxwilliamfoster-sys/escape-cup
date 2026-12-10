@@ -7472,7 +7472,7 @@
    "theme": "league",
    "due": "2026-12-10T09:00:00+00:00",
    "buffer_id": "6b19c0430fc1e806a4791933",
-   "status": "scheduled",
+   "status": "published",
    "file": "el02_md08_bouche_81656905003.mp4",
    "length": 20.1,
    "loop": {},
@@ -7548,7 +7548,8 @@
      2
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7717597835608231201"
   },
   {
    "edition": 7,
@@ -7702,5 +7703,6 @@
   "Escape League: Chelsea vs Man Utd, who scores 3 first?\nEscape League season 2 · matchday 9 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #oddlysatisfying #chelsea #manutd"
  ],
  "seen_errors": [],
- "excluded_seeds": {}
+ "excluded_seeds": {},
+ "orphans_alerted": []
 }
