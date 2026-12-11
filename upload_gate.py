@@ -68,7 +68,9 @@ from difflib import SequenceMatcher
 #   for now, and media_qc not being able to run is a failure.
 # 2026-11-17: instagram_reels platform (Gary the Bin Fox): Meta's published Reels limits, AAC audio,
 #   links in captions fail like TikTok, Instagram policy brief; BOT_PROFILES["gary"].
-GATE_VERSION = "2026-11-17"
+# 2026-12-11: reviewer prompt says the big centred words are narration captions, not signs: a word
+#   that is in the script is never "garbled" (BCF's doodle sample was blocked for 'LUTHERAN').
+GATE_VERSION = "2026-12-11"
 
 PLATFORMS = {
     "tiktok": {
@@ -675,8 +677,14 @@ def _ai_prompt(platform, profile, dur, title, caption, transcript, stage):
         "cut off or glitched? (2) QUALITY - would a viewer see this as a finished, watchable video "
         "(readable text, no broken rendering, not a placeholder)? (3) POLICY - any rule above broken?\n"
         "Ground rules: a plain request to comment, like or follow is ALLOWED (only rewards or "
-        "false promises are bait). Burned-in captions show one or a few words at a time, so a "
-        "lone word in one frame is normal. Do not fact-check the story: facts were verified "
+        "false promises are bait). Burned-in captions: the big bold outlined word or words across "
+        "the middle of a frame are the narration, shown one to three words at a time as they are "
+        "spoken, so a lone word in one frame is normal. They are not signs, labels or props, and "
+        "they need not match the scene behind them. A caption word that appears in the narration "
+        "script is correct: never call it garbled, incoherent or off-topic. Flag caption text only "
+        "when it is not in the narration or is visibly broken (cut-off letters, boxes, overlaps). "
+        # BCF doodle sample 2026-12-11: 'LUTHERAN' / 'COUNCIL' captions blocked as garbled labels.
+        "Do not fact-check the story: facts were verified "
         "against sources before this step; judge only what is on screen and how it fits. "
         "Never block for factual accuracy, dates or unverifiable details - that is out of scope here. Stock "
         "or mood footage is fine when its mood fits the story; flag footage that is jarringly "

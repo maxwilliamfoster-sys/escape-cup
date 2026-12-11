@@ -1,6 +1,6 @@
 {
   "generated_by": "growth-lab/sync_vendored.py",
-  "gate_version": "2026-11-17",
+  "gate_version": "2026-12-11",
   "note": "sha256 with CRLF normalised to LF. Do not edit vendored files here: change the growth-lab master and run sync_vendored.py.",
   "files": {
     "audio_norm.py": {
@@ -29,8 +29,8 @@
       "local_patch": false
     },
     "upload_gate.py": {
-      "sha256": "2ef5f1ec9c788863a0973bdb55711467d2e206b65f9f2369434d93051da4da9d",
-      "master_sha": "2ef5f1ec9c788863a0973bdb55711467d2e206b65f9f2369434d93051da4da9d",
+      "sha256": "0fdffa905c1a124a484e6643c57e829e57bccc1e1188e49614ceb0ce7296040a",
+      "master_sha": "0fdffa905c1a124a484e6643c57e829e57bccc1e1188e49614ceb0ce7296040a",
       "local_patch": false
     }
   }
