@@ -32,11 +32,11 @@
    {
     "a": "tr",
     "b": "es",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "tr",
+    "seed": 224079875097,
+    "melody": "forest",
+    "posted": "2026-12-11T12:30:00+00:00",
+    "buffer_id": "6b1b911ff8a960ad80ee16ec"
    },
    {
     "a": "uy",
@@ -159,7 +159,7 @@
    },
    {
     "a": "au",
-    "b": null,
+    "b": "tr",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 189,
+ "posts": 190,
  "log": [
   {
    "edition": 1,
@@ -7558,7 +7558,7 @@
    "theme": "sunset",
    "due": "2026-12-10T12:30:00+00:00",
    "buffer_id": "6b19c0c1a7edc30928c4826a",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m02_216991305074.mp4",
    "length": 19.6,
    "loop": {
@@ -7572,7 +7572,8 @@
    "r": 0,
    "m": 2,
    "a": "au",
-   "b": "sn"
+   "b": "sn",
+   "link": "https://tiktok.com/@5lmvill/video/7717651842347404583"
   },
   {
    "edition": 7,
@@ -7581,7 +7582,7 @@
    "theme": "league",
    "due": "2026-12-10T16:30:00+00:00",
    "buffer_id": "6b19c12bc4e74e9961aea269",
-   "status": "scheduled",
+   "status": "published",
    "file": "el02_md09_chemun_70302747003.mp4",
    "length": 20.8,
    "loop": {},
@@ -7657,13 +7658,76 @@
      3
     ]
    ],
-   "champion": null
+   "champion": null,
+   "link": "https://tiktok.com/@5lmvill/video/7717713933225757985"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 1010,
+   "theme": "bounce",
+   "due": "2026-12-11T09:00:00+00:00",
+   "buffer_id": "6b1b9066661563a3c287cead",
+   "status": "scheduled",
+   "file": "bs_001_1010.mp4",
+   "length": 12.2,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "30a9b2f5619c3ee17dbc99c63f9579c7b9e629da7b68ee66ea387e79aae75c77",
+    "checked_at": "2026-12-11T05:53:31+00:00"
+   },
+   "series": "bounce",
+   "n": 1,
+   "song": "cupcakes_baker_s_dozen_b.mp3",
+   "restarts": 18
+  },
+  {
+   "edition": 7,
+   "winner": "tr",
+   "seed": 224079875097,
+   "theme": "forest",
+   "due": "2026-12-11T12:30:00+00:00",
+   "buffer_id": "6b1b911ff8a960ad80ee16ec",
+   "status": "scheduled",
+   "file": "ec07_r0_m03_224079875097.mp4",
+   "length": 20.2,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "49d617796708e3e5794ae2c2f87321f5bc7fedc735acf0631ae776310df20fe8",
+    "checked_at": "2026-12-11T05:56:43+00:00"
+   },
+   "r": 0,
+   "m": 3,
+   "a": "tr",
+   "b": "es"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 2026,
+   "theme": "bounce",
+   "due": "2026-12-11T16:30:00+00:00",
+   "buffer_id": "6b1b91dfd26164b7b9ec4930",
+   "status": "scheduled",
+   "file": "bs_002_2026.mp4",
+   "length": 10.4,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "d9701b4f767243c614a770b21ad65efed2f8fb66df9be78df3dbe86119a239ab",
+    "checked_at": "2026-12-11T05:59:38+00:00"
+   },
+   "series": "bounce",
+   "n": 2,
+   "song": "brenticus_not_another_progressive_house_b.mp3",
+   "restarts": 16
   }
  ],
  "recent_captions": [
-  "Ukraine 🇺🇦 vs Mexico 🇲🇽: 12 rings, one way out. Physics simulation\nEscape Cup 6, Round of 32\nNext up: Philippines vs Vietnam - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ukraine #mexico",
-  "Philippines 🇵🇭 vs Vietnam 🇻🇳: 12 rings, one way out. Physics simulation\nEscape Cup 6, Round of 32\nSouth Korea vs France is next - who are you backing? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #philippines #vietnam",
-  "South Korea 🇰🇷 vs France 🇫🇷 - which country breaks the most escape rings?\nRound of 32 of Escape Cup 6 🏆\nNext up: Senegal vs Australia - who's your pick? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #southkorea #france",
   "Escape League: Liverpool vs Newcastle, who scores 3 first?\nEscape League season 1 · matchday 1 of 10 · table at the end\nWhere's your club in the table? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #liverpool #newcastle",
   "Senegal 🇸🇳 or Australia 🇦🇺? Physics decides which country breaks more rings\nRound of 16 of Escape Cup 6 🏆\nNext up: Belgium vs Colombia - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #senegal #australia",
   "Tottenham vs Bournemouth · Escape League matchday 2\nEscape League season 1 · matchday 2 of 10 · table at the end\nWhere's your club in the table? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #bournemouth",
@@ -7700,9 +7764,15 @@
   "Canada 🇨🇦 vs Nigeria 🇳🇬 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nComing next: Australia vs Senegal. Who takes it? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #canada #nigeria",
   "Bournemouth v Chelsea: first to 3 goals in the Escape League\nEscape League season 2 · matchday 8 of 10 · table at the end\nComing next: Chelsea vs Man Utd. Who takes it? 👇\n#escapeleague #football #simulation #bournemouth #chelsea",
   "Australia 🇦🇺 or Senegal 🇸🇳? Physics decides which country breaks more rings\nRound of 32 · Escape Cup 7\nComing next: Turkey vs Spain. Who takes it? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #australia #senegal",
-  "Escape League: Chelsea vs Man Utd, who scores 3 first?\nEscape League season 2 · matchday 9 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #oddlysatisfying #chelsea #manutd"
+  "Escape League: Chelsea vs Man Utd, who scores 3 first?\nEscape League season 2 · matchday 9 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #oddlysatisfying #chelsea #manutd",
+  "This ball has to escape before the song can play properly 🎵\n18 restarts before it breaks out · sound on 🔊\nWhich song should be trapped next? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
+  "Which country breaks more rings? Turkey 🇹🇷 vs Spain 🇪🇸 ball escape\nRound of 32 of Escape Cup 7 🏆\nNext up: Uruguay vs Brazil - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #turkey #spain",
+  "Every bounce restarts \"Not Another Progressive House\" until this ball escapes 🎵\nThe song restarted 16 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {
+  "bounce-1": [
+   1004
+  ]
+ }
 }

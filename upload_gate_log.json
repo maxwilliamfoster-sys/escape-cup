@@ -7767,6 +7767,145 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-11T05:52:30+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "e1799f708524311ad2cdf3e19fa37da6f9b14140dea5821cba081087494bcacc",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.387,
+   "report": {
+    "seconds": 15.03,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 2,
+    "quality": 2,
+    "tokens": 4429,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log"
+   }
+  },
+  {
+   "checked_at": "2026-12-11T05:53:31+00:00",
+   "platform": "tiktok",
+   "file": "bs_001_1010.mp4",
+   "sha256": "30a9b2f5619c3ee17dbc99c63f9579c7b9e629da7b68ee66ea387e79aae75c77",
+   "head": "This ball has to escape before the song can play properly 🎵",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.384,
+   "report": {
+    "seconds": 12.18,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 4213,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]"
+   }
+  },
+  {
+   "checked_at": "2026-12-11T05:56:43+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m03_224079875097.mp4",
+   "sha256": "49d617796708e3e5794ae2c2f87321f5bc7fedc735acf0631ae776310df20fe8",
+   "head": "Which country breaks more rings? Turkey 🇹🇷 vs Spain 🇪🇸 ball escape",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.846,
+   "report": {
+    "seconds": 20.18,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
+  },
+  {
+   "checked_at": "2026-12-11T05:59:38+00:00",
+   "platform": "tiktok",
+   "file": "bs_002_2026.mp4",
+   "sha256": "d9701b4f767243c614a770b21ad65efed2f8fb66df9be78df3dbe86119a239ab",
+   "head": "Every bounce restarts \"Not Another Progressive House\" until this ball escapes 🎵",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-11-17",
+   "head_similarity": 0.403,
+   "report": {
+    "seconds": 10.37,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
   }
  ]
 }
