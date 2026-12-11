@@ -84,10 +84,13 @@ class AlternationTests(unittest.TestCase):
         import main
         self.main = main
         self.on = mock.patch.object(main, "league_on", return_value=True)
+        self.off = mock.patch.object(main, "bounce_on", return_value=False)   # bounce wins when on (test_bounce.py)
         self.on.start()
+        self.off.start()
 
     def tearDown(self):
         self.on.stop()
+        self.off.stop()
 
     def test_series_alternates(self):
         m = self.main

@@ -13,6 +13,10 @@ on:
         description: "Escape League matchday (club league, table at the end) instead of the next cup match"
         type: boolean
         default: false
+      bounce:
+        description: "Bounce-song video (every bounce restarts the song) instead of the next cup match"
+        type: boolean
+        default: false
       loop_values:
         description: 'Experiment-loop lever values to preview, JSON (e.g. {"pacing": "fast"})'
         required: false
@@ -47,4 +51,4 @@ jobs:
           APP_EVENTS_TOKEN: ${{ secrets.APP_EVENTS_TOKEN }}
           LOOP_FORCE_VALUES: ${{ inputs.loop_values }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python main.py --sample ${{ inputs.royale && '--royale' || '' }} ${{ inputs.league && '--league' || '' }}
+        run: python main.py --sample ${{ inputs.royale && '--royale' || '' }} ${{ inputs.league && '--league' || '' }} ${{ inputs.bounce && '--bounce' || '' }}

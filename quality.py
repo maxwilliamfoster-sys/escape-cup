@@ -42,6 +42,12 @@ DURATION_RANGE = (15.0, 32.0)
 SHORT_DURATION_RANGE = (11.5, 16.0)                  # the length lever's 'short' arm: 10.5-13.5 s match + 1.5 s card
 ROYALE_DURATION_RANGE = (20.0, 42.0)                # director: 20-36s heat + 2.0s card (3.4 before 2026-10-23)
 LEAGUE_DURATION_RANGE = (17.0, 44.0)                # league.py: 14-26 s match retimed 0.8-1.25x + 2.2 s FULL TIME + 3.2 s table (+3.2 s champions)
+BOUNCE_DURATION_RANGE = (10.0, 18.0)                # bounce_song.py: free 4.5-8 s + escape 3-6 s later + 2.8 s ESCAPED! card
+# Bounce-song posts (2026-12-11) play a real song loud, not soft taps over a quiet bed. Real music keeps
+# most power below 400 Hz and some above 2 kHz, so bounce_song.PHONE_EQ trims the bass and softens the top,
+# and these limits replace MIN_PHONE_PCT / MAX_HF_PCT for audio="song" (measured: 40-68% / under 4%).
+SONG_MIN_PHONE_PCT = 35.0
+SONG_MAX_HF_PCT = 4.0
 LEAGUE_FORBIDDEN = [r"premier\s*league", r"\bepl\b", r"#pl\b", r"#premierleague"]   # our own "Escape League" only (keeper.py IP note)
 BAIT = [r"\bfollow\b", r"\blike\s*(for|4)\s*like\b", r"\bl4l\b", r"\bf4f\b", r"\blike if\b",
         r"\bgift", r"\bshare (this|if)\b", r"\bsubscribe\b", r"#fyp", r"#foryou", r"#viral",
@@ -94,9 +100,11 @@ def _audio_bands(path):
             100 * spec[f > 400].sum() / tot)
 
 
-def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"):
+def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white", audio="taps"):
     """Returns (report, failures). match_seconds = length before the winner card.
-    hook: "white" = the cup's white caption box, "gold" = the league's gold ribbon."""
+    hook: "white" = the cup's white caption box, "gold" = the league's gold ribbon,
+    "neon" = bounce-song's white hook text on black (its end card is ESCAPED! mid-screen).
+    audio: "taps" (soft hits over a music bed) or "song" (bounce-song: a real song, see SONG_*)."""
     rep, fail = {}, []
     info = probe(path)
     v = next((s for s in info["streams"] if s["codec_type"] == "video"), None)
@@ -136,21 +144,29 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
     # first frame must carry the hook ("Which country escapes first?" white box, or the
     # league's gold ribbon "WHICH CLUB SCORES 3 FIRST?", keeper_render.py)
     f0 = _frame(path, 0.0)
-    if hook == "gold":
+    if hook == "neon":
+        band = f0[170:330, 60:1020]
+        white = int(((band[..., 0] > 200) & (band[..., 1] > 200) & (band[..., 2] > 200)).sum())
+        rep["hook_px"] = white
+        if white < 12000:
+            fail.append("hook text not visible on the first frame")
+    elif hook == "gold":
         band = f0[155:240, 60:1020]
         white = int(((band[..., 0] > 225) & (band[..., 1] > 180) & (band[..., 1] < 245)
                      & (band[..., 2] < 130)).sum())
     else:
         band = f0[190:275, 60:1020]
         white = int(((band[..., 0] > 235) & (band[..., 1] > 235) & (band[..., 2] > 235)).sum())
-    dark_text = int(((band[..., 0] < 60) & (band[..., 1] < 60) & (band[..., 2] < 60)).sum())
-    rep["hook_px"] = white
-    if white < 25000 or dark_text < 1500:
-        fail.append("hook box not visible on the first frame")
+    if hook != "neon":
+        dark_text = int(((band[..., 0] < 60) & (band[..., 1] < 60) & (band[..., 2] < 60)).sum())
+        rep["hook_px"] = white
+        if white < 25000 or dark_text < 1500:
+            fail.append("hook box not visible on the first frame")
     # the winner card must actually appear (screen dims under the card)
     mid = _frame(path, match_seconds * 0.5).mean()
     card = _frame(path, min(dur - 0.3, match_seconds + 2.0))
-    if card[1150:1300, :, :].max() < 200 or card.mean() > mid * 0.9:
+    y0, y1 = (940, 1080) if hook == "neon" else (1150, 1300)
+    if card[y0:y1, :, :].max() < 200 or card.mean() > mid * 0.9:
         fail.append("winner card not detected at the end")
 
     # audio
@@ -162,13 +178,14 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
     hf, mid_band, phone = _audio_bands(path)
     rep.update(lufs=lufs, true_peak=tp, hf_pct=round(hf, 2), band_1_2k_pct=round(mid_band, 1),
                phone_pct=round(phone, 1))
-    if phone < MIN_PHONE_PCT:
+    min_phone, max_hf = (SONG_MIN_PHONE_PCT, SONG_MAX_HF_PCT) if audio == "song" else (MIN_PHONE_PCT, MAX_HF_PCT)
+    if phone < min_phone:
         fail.append(f"only {phone:.0f}% of the sound is above 400 Hz - near-silent on phone speakers")
     if not LUFS_RANGE[0] <= lufs <= LUFS_RANGE[1]:
         fail.append(f"loudness {lufs} LUFS outside {LUFS_RANGE}")
     if tp > MAX_TRUE_PEAK:
         fail.append(f"true peak {tp} dBTP")
-    if hf > MAX_HF_PCT:
+    if hf > max_hf:
         fail.append(f"{hf:.2f}% energy above 2 kHz (too sharp)")
     sil = re.findall(r"silence_duration: ([\d.]+)",
                      _filter_log(path, af="silencedetect=n=-55dB:d=3", until=match_seconds))

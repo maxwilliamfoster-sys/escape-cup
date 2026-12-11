@@ -42,6 +42,7 @@ import league
 import league_music
 import music
 import app_events
+import bounce_song
 import notify
 import publish
 import quality
@@ -524,7 +525,8 @@ def loop_for(slot, state):
         led, _, cfg = experiment_loop.load_repo(ROOT)
         # with the league alternating, arms alternate per cup post (slot parity would put
         # every cup post in one arm: cup posts land on every other slot)
-        arm = ("control", "variant")[_cup_parity(state) if league_on() else _slot_parity(slot, state)]
+        alt = league_on() or bounce_on()
+        arm = ("control", "variant")[_cup_parity(state) if alt else _slot_parity(slot, state)]
         return experiment_loop.values_for_post(led, cfg, force_arm=arm)
     except Exception as e:
         print(f"[loop] off ({e})")
@@ -745,17 +747,24 @@ def league_on(path=POSTING_CONFIG):
 
 
 def next_series(state):
-    """'league' or 'cup' for the next post: the opposite of the last one in the log."""
-    if not league_on():
-        return "cup"
+    """'bounce', 'league' or 'cup' for the next post: bounce-song (if on) or the league (if on)
+    alternates with the cup, so the next post is the opposite of the last one in the log."""
     log = state.get("log", [])
-    return "cup" if log and log[-1].get("series") == league.SERIES else "league"
+    last = log[-1].get("series") if log else None
+    if bounce_on():
+        return "cup" if last == bounce_song.SERIES else bounce_song.SERIES
+    if league_on():
+        return "cup" if last == league.SERIES else league.SERIES
+    return "cup"
+
+
+ALT_SERIES = (league.SERIES, bounce_song.SERIES)    # series that take turns with the cup
 
 
 def _cup_parity(state):
-    """0/1 alternating per CUP post (league posts don't count). With the league taking every
-    other slot, slot parity would give every cup post the same experiment arm."""
-    return sum(1 for e in state.get("log", []) if e.get("series") != league.SERIES) % 2
+    """0/1 alternating per CUP post (league/bounce posts don't count). With another series
+    taking every other slot, slot parity would give every cup post the same experiment arm."""
+    return sum(1 for e in state.get("log", []) if e.get("series") not in ALT_SERIES) % 2
 
 
 def make_league_caption(day, h, a, rng):
@@ -856,12 +865,101 @@ def build_passing_league(state):
     return _build_with_retries(state, f"league-{season}-{md}", build_league, wide_tries=WIDE_TRIES_LEAGUE)
 
 
+# ------------------------------------------------------- Bounce Song -----
+# Max, 2026-12-11: replaces the Escape League. A ball trapped in neon rings; every bounce
+# restarts the song (quietly); once it breaks free the song plays from its best part and
+# gets louder until the ball escapes (bounce_song.py). Alternates with the country cup.
+# Switch: posting.json "bounce_alternate" (wins over "league_alternate").
+WIDE_TRIES_BOUNCE = 900
+BOUNCE_RECENT_SONGS = 6             # don't reuse a song from the last 6 bounce posts
+BOUNCE_GATE_CONTEXT = (
+    "Bounce Song: physics simulation. A small ball is trapped inside about 200 thin neon rings. "
+    "Every time it bounces off a ring, the song restarts from the beginning (quietly) and the ring "
+    "segment breaks; once the ball breaks out of the inner rings the song plays on from its best "
+    "part and gets louder until the ball escapes the last ring, then an ESCAPED! card. White hook "
+    "text at the top: 'Every bounce restarts the song'. No narration. The music is a Creative "
+    "Commons track credited in the caption (title, artist, licence). The physics is real.")
+BOUNCE_HEADS = ['Every bounce restarts "{T}" until this ball escapes 🎵',
+                'Trapped ball vs "{T}": every bounce restarts the song 🎧',
+                "The song restarts on every bounce. Wait for the escape 🔊",
+                "Physics simulation: one bounce, one song restart. Can it escape? 🎶",
+                "This ball has to escape before the song can play properly 🎵"]
+BOUNCE_SECONDS = ["{n} restarts before it breaks out · sound on 🔊",
+                  "The song restarted {n} times. Sound on for the escape 🔊",
+                  "Count the restarts ({n}) and wait for the loud part 🔊"]
+BOUNCE_TEASES = ["Which song should be trapped next? 👇", "Did you count the restarts? 👇",
+                 "Drop a song for the next one 👇"]
+BOUNCE_TAGS = ["#ballescape", "#physicssimulation", "#music"]
+
+
+def bounce_on(path=POSTING_CONFIG):
+    """posting.json "bounce_alternate": true -> bounce-song posts alternate with cup posts."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f).get("bounce_alternate") is True
+    except Exception:
+        return False
+
+
+def _bounce_log(state):
+    return [e for e in state.get("log", []) if e.get("series") == bounce_song.SERIES]
+
+
+def make_bounce_caption(song, restarts, rng):
+    head = rng.choice(BOUNCE_HEADS).format(T=song["title"])
+    second = rng.choice(BOUNCE_SECONDS).format(n=restarts)
+    credit = f"Music: \"{song['title']}\" by {song['artist']} on SoundCloud, {song['licence']}"
+    tags = BOUNCE_TAGS + [rng.choice(ROTATING_TAG)]
+    return f"{head}\n{second}\n{rng.choice(BOUNCE_TEASES)}\n{credit}\n{' '.join(tags)}"
+
+
+def _bounce_caption_failures(caption, state):
+    return (quality.check_caption(caption, None, None, state.get("recent_captions", []))
+            + upload_gate.check_text("tiktok", caption=caption, recent_texts=_recent_heads(state))[0])
+
+
+def build_bounce(state, exclude_seeds=(), tries=None):
+    """Render + gate the next bounce-song video."""
+    done = _bounce_log(state)
+    n = len(done) + 1
+    sm = bounce_song.pick_seed(n * 1000 + 1, tries or 300, exclude_seeds)
+    seed = sm.seed
+    recent = [e.get("song") for e in done[-BOUNCE_RECENT_SONGS:]]
+    song = bounce_song.pick_song(seed, avoid=recent)
+    restarts = sum(1 for h in sm.hits if not h.free)
+    fname = f"bs_{n:03d}_{seed}.mp4"
+    fields = dict(seed=seed, file=fname, winner="ball", winner_name="the ball", round=f"Bounce Song {n}",
+                  theme="bounce", series=bounce_song.SERIES, song=song["file"], restarts=restarts, n=n)
+    caption, cap_fail = _pick_caption(lambda g: make_bounce_caption(song, restarts, g), seed,
+                                      lambda c: _bounce_caption_failures(c, state))
+    if cap_fail:
+        return _caption_only(caption, cap_fail, **fields)
+    os.makedirs(OUT, exist_ok=True)
+    path = os.path.join(OUT, fname)
+    total = bounce_song.render_video(sm, song, path, os.path.join(WORK, "bounce_song"))
+    report, failures = quality.check_video(path, total - bounce_song.END_S, quality.BOUNCE_DURATION_RANGE,
+                                           hook="neon", audio="song")
+    verdict = gate(path, caption, state, quality.BOUNCE_DURATION_RANGE,
+                   context=BOUNCE_GATE_CONTEXT) if not failures else None
+    if verdict:
+        failures += verdict["failures"]
+    return {"path": path, "caption": caption, "report": report, "failures": failures, "gate": verdict,
+            **fields}
+
+
+def build_passing_bounce(state):
+    return _build_with_retries(state, f"bounce-{len(_bounce_log(state)) + 1}", build_bounce,
+                               wide_tries=WIDE_TRIES_BOUNCE)
+
+
 def seed_key(e):
     """excluded_seeds key of a log entry (or build result)."""
     if e.get("series") == "royale":
         return f"royale-{e['heat']}"
     if e.get("series") == league.SERIES:
         return f"league-{e['season']}-{e['md']}"
+    if e.get("series") == bounce_song.SERIES:
+        return f"bounce-{e['n']}"
     return f"{e.get('edition')}-{e.get('r')}-{e.get('m')}"
 
 
@@ -882,6 +980,8 @@ def label(e):
     if e.get("series") == league.SERIES:
         return (f"Escape League S{e['season']} matchday {e['md']} "
                 f"({keeper.name(e['a'])} v {keeper.name(e['b'])})")
+    if e.get("series") == bounce_song.SERIES:
+        return f"Bounce Song {e.get('n')} ({e.get('song')})"
     return f"{teams.name(e['a'])} v {teams.name(e['b'])}"
 
 
@@ -1072,7 +1172,7 @@ def post_now():
         raise RuntimeError(f"post ended as {final['status']}: {err}")
 
 
-def run(sample=False, local=False, royale=False, league_sample=False):
+def run(sample=False, local=False, royale=False, league_sample=False, bounce_sample=False):
     global GATE_LEDGER
     state = tournament.load()
     if sample:
@@ -1080,12 +1180,15 @@ def run(sample=False, local=False, royale=False, league_sample=False):
         # LOOP_FORCE_VALUES (JSON): preview a queued lever value before the loop uses it
         apply_loop(json.loads(os.environ.get("LOOP_FORCE_VALUES") or "{}"))
         work = copy.deepcopy(state)
-        if league_sample:
+        if bounce_sample:
+            v = build_bounce(work)
+        elif league_sample:
             v = build_league(work)
         else:
             v = build_royale(work) if royale else build_one(work)
         print(json.dumps({k: v.get(k) for k in ("file", "round", "a", "b", "codes", "winner", "theme",
-                                                "drama", "results", "champion", "report", "failures")},
+                                                "drama", "results", "champion", "song", "restarts", "report",
+                                                "failures")},
                          indent=1))
         print(v["caption"])
         if not local:
@@ -1108,7 +1211,13 @@ def run(sample=False, local=False, royale=False, league_sample=False):
         return
 
     for slot in slots:
-        if next_series(state) == league.SERIES:
+        series = next_series(state)
+        if series == bounce_song.SERIES:
+            # bounce-song posts are not in the cup's experiments either
+            loop_vals, loop_arms = {}, {}
+            apply_loop({})
+            v, reasons = build_passing_bounce(state)
+        elif series == league.SERIES:
             # league matchdays are not in the cup's experiments: default knobs, no arms
             loop_vals, loop_arms = {}, {}
             apply_loop({})
@@ -1159,6 +1268,8 @@ def run(sample=False, local=False, royale=False, league_sample=False):
             elif v.get("series") == league.SERIES:
                 entry.update(series=league.SERIES, season=v["season"], md=v["md"], a=v["a"], b=v["b"],
                              results=v["results"], champion=v["champion"])
+            elif v.get("series") == bounce_song.SERIES:
+                entry.update(series=bounce_song.SERIES, n=v["n"], song=v["song"], restarts=v["restarts"])
             else:
                 entry.update(r=v["r"], m=v["m"], a=v["a"], b=v["b"])
             state = tournament.append(state, entry)
@@ -1184,6 +1295,7 @@ def main():
     ap.add_argument("--local", action="store_true", help="with --sample: no Telegram")
     ap.add_argument("--royale", action="store_true", help="with --sample: an Escape Royale heat")
     ap.add_argument("--league", action="store_true", help="with --sample: the next Escape League matchday")
+    ap.add_argument("--bounce", action="store_true", help="with --sample: the next bounce-song video")
     ap.add_argument("--post-now", action="store_true",
                     help="publish the earliest pending post immediately and wait for TikTok")
     ap.add_argument("--requeue", action="store_true",
@@ -1199,7 +1311,8 @@ def main():
         elif args.requeue:
             requeue_unpublished()
         else:
-            run(sample=args.sample, local=args.local, royale=args.royale, league_sample=args.league)
+            run(sample=args.sample, local=args.local, royale=args.royale, league_sample=args.league,
+                bounce_sample=args.bounce)
     except Exception as e:
         traceback.print_exc()
         if not args.local:

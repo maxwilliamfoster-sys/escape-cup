@@ -109,14 +109,16 @@ def collect(client=None):
             m["likes"] = m["reactions"]
         royale = e.get("series") == "royale"
         league = e.get("series") == "league"         # Escape League matchday (league.py, 2026-11-26)
-        key = "" if royale or league else f"{e['a']}-{e['b']}"
+        bounce = e.get("series") == "bounce"         # bounce-song post (bounce_song.py, 2026-12-11)
+        key = "" if royale or league or bounce else f"{e['a']}-{e['b']}"
         rec = data["posts"].setdefault(post["id"], {})
         rec.update({
             "match": (f"royale {e['heat']}" if royale else
+                      f"bounce song {e.get('n')} {e.get('song')}" if bounce else
                       f"league s{e.get('season')} md{e.get('md')} {e['a']} v {e['b']}" if league else
                       f"{e['a']} v {e['b']}"),
-            "variant": "royale" if royale else "league" if league else "cup",
-            "edition": e["edition"], "round": None if royale or league else e["r"],
+            "variant": "royale" if royale else "league" if league else "bounce" if bounce else "cup",
+            "edition": e["edition"], "round": None if royale or league or bounce else e["r"],
             "due": e.get("due"), "theme": e.get("theme"), "seed": e.get("seed"),
             "format": "v2" if (e.get("due") or "") >= V2_FROM else "v1",
             "length": e.get("length") or rec.get("length") or BACKFILL_LEN.get(key),
