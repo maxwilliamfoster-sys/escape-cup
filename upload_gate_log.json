@@ -7906,6 +7906,155 @@
     "quota": true,
     "reason": "quota"
    }
+  },
+  {
+   "checked_at": "2026-12-11T23:26:43+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "00e31101b716066ea27a3c812f908affa4e5f00d31983f13d8efe33c426962f2",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.883,
+   "report": {
+    "seconds": 19.58,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 4,
+    "quality": 8,
+    "tokens": 3657,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7032,
+     "predicted_tokens": 4969,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-11T23:27:32+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m04_46496852236.mp4",
+   "sha256": "ff23fa18fcabd46377c4338e00a0cd396c87663f4962020b8acc8fd48865c604",
+   "head": "Uruguay 🇺🇾 vs Brazil 🇧🇷 in the escape rings. Who breaks the most?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.825,
+   "report": {
+    "seconds": 19.88,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-11T23:29:00+00:00",
+   "platform": "tiktok",
+   "file": "bs_003_3002.mp4",
+   "sha256": "14b356468ba74f27617e9b67cf535c0588af960018e10362049cda209029841e",
+   "head": "Trapped ball vs \"Horizon\": every bounce restarts the song 🎧",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.468,
+   "report": {
+    "seconds": 15.77,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-11T23:30:48+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m05_108406203083.mp4",
+   "sha256": "130958f109c90723eb5ed39ba8f6bbd62d6cd41803deb04402bc2e6a21f3bcec",
+   "head": "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.426,
+   "report": {
+    "seconds": 26.43,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }
