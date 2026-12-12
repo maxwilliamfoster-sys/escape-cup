@@ -8055,6 +8055,50 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-12T14:46:52+00:00",
+   "platform": "tiktok",
+   "file": "bs_004_4016.mp4",
+   "sha256": "0516f9f08bf7ff8bdb5de89f98170b3058fc5c952b76bea6d14dffbe820f6e98",
+   "head": "Trapped ball vs \"Realm\": every bounce restarts the song 🎧",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.906,
+   "report": {
+    "seconds": 14.55,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3504,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7042,
+     "predicted_tokens": 4982,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }

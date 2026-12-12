@@ -7736,7 +7736,7 @@
    "theme": "candy",
    "due": "2026-12-12T09:00:00+00:00",
    "buffer_id": "6b1c8710eb81417f37db2450",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m04_46496852236.mp4",
    "length": 19.9,
    "loop": {
@@ -7750,7 +7750,8 @@
    "r": 0,
    "m": 4,
    "a": "uy",
-   "b": "br"
+   "b": "br",
+   "link": "https://tiktok.com/@5lmvill/video/7718339892320701735"
   },
   {
    "edition": 7,
@@ -7759,7 +7760,7 @@
    "theme": "bounce",
    "due": "2026-12-12T12:30:00+00:00",
    "buffer_id": "6b1c877eeb81417f37db470d",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_003_3002.mp4",
    "length": 15.8,
    "loop": {},
@@ -7771,7 +7772,8 @@
    "series": "bounce",
    "n": 3,
    "song": "archie_horizon_b.mp3",
-   "restarts": 20
+   "restarts": 20,
+   "link": "https://tiktok.com/@5lmvill/video/7718393980106329377"
   },
   {
    "edition": 7,
@@ -7795,10 +7797,30 @@
    "m": 5,
    "a": "gb-sct",
    "b": "jp"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 4016,
+   "theme": "bounce",
+   "due": "2026-12-13T09:00:00+00:00",
+   "buffer_id": "6b1d5eafe4127730e168dfaf",
+   "status": "scheduled",
+   "file": "bs_004_4016.mp4",
+   "length": 14.6,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "0516f9f08bf7ff8bdb5de89f98170b3058fc5c952b76bea6d14dffbe820f6e98",
+    "checked_at": "2026-12-12T14:46:52+00:00"
+   },
+   "series": "bounce",
+   "n": 4,
+   "song": "cybersdf_realm_a.mp3",
+   "restarts": 27
   }
  ],
  "recent_captions": [
-  "Ball escape simulation: Belgium 🇧🇪 vs Colombia 🇨🇴\nRound of 16 · Escape Cup 6\nNext up: Italy vs Indonesia - who's your pick? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #belgium #colombia",
   "Escape League: Tottenham vs Newcastle, who scores 3 first?\nEscape League season 1 · matchday 3 of 10 · table at the end\nComing next: Brighton vs Tottenham. Who takes it? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #newcastle",
   "Italy 🇮🇹 vs Indonesia 🇮🇩: 12 rings, one way out. Physics simulation\nRound of 16 of Escape Cup 6 🏆\nNext up: Canada vs Germany - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #italy #indonesia",
   "Brighton v Tottenham: first to 3 goals in the Escape League\nEscape League season 1 · matchday 4 of 10 · table at the end\nNext up: Everton vs Ipswich - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #simulation #brighton #tottenham",
@@ -7837,12 +7859,9 @@
   "Every bounce restarts \"Not Another Progressive House\" until this ball escapes 🎵\nThe song restarted 16 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Uruguay 🇺🇾 vs Brazil 🇧🇷 in the escape rings. Who breaks the most?\nEscape Cup 7, Round of 32\nNext up: Scotland vs Japan - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #uruguay #brazil",
   "Trapped ball vs \"Horizon\": every bounce restarts the song 🎧\nCount the restarts (20) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵\nRound of 32 of Escape Cup 7 🏆\nNext up: Italy vs Egypt - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #japan"
+  "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵\nRound of 32 of Escape Cup 7 🏆\nNext up: Italy vs Egypt - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #japan",
+  "Trapped ball vs \"Realm\": every bounce restarts the song 🎧\nThe song restarted 27 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying"
  ],
  "seen_errors": [],
- "excluded_seeds": {
-  "7-0-4": [
-   46496852186
-  ]
- }
+ "excluded_seeds": {}
 }
