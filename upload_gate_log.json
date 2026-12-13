@@ -8099,6 +8099,92 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-13T05:57:54+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m06_109807857205.mp4",
+   "sha256": "98aefb5914d1444e0e1a7d032aa5def8e312941355c2038ab7a350c2c390a673",
+   "head": "Country ball escape - Italy 🇮🇹 vs Egypt 🇪🇬",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.761,
+   "report": {
+    "seconds": 19.65,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3502,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7028,
+     "predicted_tokens": 4965,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-13T05:59:43+00:00",
+   "platform": "tiktok",
+   "file": "bs_005_5007.mp4",
+   "sha256": "7f702ec11e115352f4964c83cf17d1300b64754a2956198cab3a59ce070807fb",
+   "head": "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.925,
+   "report": {
+    "seconds": 13.72,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3500,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7044,
+     "predicted_tokens": 4984,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
