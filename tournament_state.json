@@ -68,20 +68,20 @@
    {
     "a": "be",
     "b": "vn",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "vn",
+    "seed": 181100750085,
+    "melody": "ocean",
+    "posted": "2026-12-14T09:00:00+00:00",
+    "buffer_id": "6b1f0f185764005428a18880"
    },
    {
     "a": "ie",
     "b": "ch",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "ch",
+    "seed": 234340072090,
+    "melody": "sunset",
+    "posted": "2026-12-14T16:30:00+00:00",
+    "buffer_id": "6b1f10155764005428a1ab44"
    },
    {
     "a": "kr",
@@ -177,7 +177,7 @@
    },
    {
     "a": "it",
-    "b": null,
+    "b": "vn",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -185,7 +185,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "ch",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 193,
+ "posts": 195,
  "log": [
   {
    "edition": 1,
@@ -7806,7 +7806,7 @@
    "theme": "bounce",
    "due": "2026-12-13T09:00:00+00:00",
    "buffer_id": "6b1d5eafe4127730e168dfaf",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_004_4016.mp4",
    "length": 14.6,
    "loop": {},
@@ -7818,7 +7818,8 @@
    "series": "bounce",
    "n": 4,
    "song": "cybersdf_realm_a.mp3",
-   "restarts": 27
+   "restarts": 27,
+   "link": "https://www.tiktok.com/@5lmvill/video/7718711131488931105?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
   },
   {
    "edition": 7,
@@ -7827,7 +7828,7 @@
    "theme": "neon",
    "due": "2026-12-13T12:30:00+00:00",
    "buffer_id": "6b1e342674fb13340934b1eb",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m06_109807857205.mp4",
    "length": 19.6,
    "loop": {
@@ -7841,7 +7842,8 @@
    "r": 0,
    "m": 6,
    "a": "it",
-   "b": "eg"
+   "b": "eg",
+   "link": "https://www.tiktok.com/@5lmvill/video/7718764996947184935?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
   },
   {
    "edition": 7,
@@ -7850,7 +7852,7 @@
    "theme": "bounce",
    "due": "2026-12-13T16:30:00+00:00",
    "buffer_id": "6b1e349a57640054285c0eee",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_005_5007.mp4",
    "length": 13.7,
    "loop": {},
@@ -7862,13 +7864,78 @@
    "series": "bounce",
    "n": 5,
    "song": "peyruis_ibiza_b.mp3",
-   "restarts": 20
+   "restarts": 20,
+   "link": "https://www.tiktok.com/@5lmvill/video/7718826847470980385?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "edition": 7,
+   "winner": "vn",
+   "seed": 181100750085,
+   "theme": "ocean",
+   "due": "2026-12-14T09:00:00+00:00",
+   "buffer_id": "6b1f0f185764005428a18880",
+   "status": "scheduled",
+   "file": "ec07_r0_m07_181100750085.mp4",
+   "length": 25.1,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "58193e269a56c97845a27c2082154224d0f76c5b0fc55ecaa89a0ddfe952f93d",
+    "checked_at": "2026-12-13T21:32:01+00:00"
+   },
+   "r": 0,
+   "m": 7,
+   "a": "be",
+   "b": "vn"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 6009,
+   "theme": "bounce",
+   "due": "2026-12-14T12:30:00+00:00",
+   "buffer_id": "6b1f0f99409ff9579894faa4",
+   "status": "scheduled",
+   "file": "bs_006_6009.mp4",
+   "length": 11.7,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "b60991e4026f3313f13e3a535df4463379658be0e5199ebcfcc393722a63a7bb",
+    "checked_at": "2026-12-13T21:33:54+00:00"
+   },
+   "series": "bounce",
+   "n": 6,
+   "song": "archie_horizon_a.mp3",
+   "restarts": 21
+  },
+  {
+   "edition": 7,
+   "winner": "ch",
+   "seed": 234340072090,
+   "theme": "sunset",
+   "due": "2026-12-14T16:30:00+00:00",
+   "buffer_id": "6b1f10155764005428a1ab44",
+   "status": "scheduled",
+   "file": "ec07_r0_m08_234340072090.mp4",
+   "length": 18.3,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "0620013e1fbc42bccf649df235b16ef4f5af4d87a786719ba646855a8945812a",
+    "checked_at": "2026-12-13T21:36:00+00:00"
+   },
+   "r": 0,
+   "m": 8,
+   "a": "ie",
+   "b": "ch"
   }
  ],
  "recent_captions": [
-  "Brighton v Tottenham: first to 3 goals in the Escape League\nEscape League season 1 · matchday 4 of 10 · table at the end\nNext up: Everton vs Ipswich - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #simulation #brighton #tottenham",
-  "Canada 🇨🇦 or Germany 🇩🇪? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nScotland vs Argentina is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #canada #germany",
-  "Everton v Ipswich: first to 3 goals in the Escape League\nEscape League season 1 · matchday 5 of 10 · table at the end\nComing next: Man City vs Tottenham. Who takes it? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #oddlysatisfying #everton #ipswich",
   "Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or Argentina 🇦🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nNext up: Croatia vs Netherlands - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #argentina",
   "Man City vs Tottenham · Escape League matchday 6\nEscape League season 1 · matchday 6 of 10 · table at the end\nComing next: Tottenham vs Sunderland. Who takes it? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #oddlysatisfying #mancity #tottenham",
   "Country ball escape - Croatia 🇭🇷 vs Netherlands 🇳🇱\nEscape Cup 6, Round of 16\nComing next: Brazil vs Ukraine. Who takes it? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #croatia #netherlands",
@@ -7905,8 +7972,15 @@
   "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵\nRound of 32 of Escape Cup 7 🏆\nNext up: Italy vs Egypt - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #japan",
   "Trapped ball vs \"Realm\": every bounce restarts the song 🎧\nThe song restarted 27 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
   "Country ball escape - Italy 🇮🇹 vs Egypt 🇪🇬\nEscape Cup 7, Round of 32\nNext up: Belgium vs Vietnam - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #italy #egypt",
-  "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧\nThe song restarted 20 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation"
+  "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧\nThe song restarted 20 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
+  "Ball escape simulation: Belgium 🇧🇪 vs Vietnam 🇻🇳\nRound of 32 of Escape Cup 7 🏆\nNext up: Ireland vs Switzerland - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #belgium #vietnam",
+  "Physics simulation: one bounce, one song restart. Can it escape? 🎶\n21 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #oddlysatisfying",
+  "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings\nEscape Cup 7, Round of 32\nNext up: South Korea vs USA - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #switzerland"
  ],
  "seen_errors": [],
- "excluded_seeds": {}
+ "excluded_seeds": {
+  "7-0-7": [
+   181100750074
+  ]
+ }
 }

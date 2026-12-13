@@ -8185,6 +8185,152 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-13T21:31:02+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "7aa3a458da303fe31a62e6627acae74b5818a8469074fe4816fc3a9bb42bd71f",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.75,
+   "report": {
+    "seconds": 15.58,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 2,
+    "quality": 1,
+    "tokens": 3696,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7026,
+     "predicted_tokens": 4963,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-13T21:32:01+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m07_181100750085.mp4",
+   "sha256": "58193e269a56c97845a27c2082154224d0f76c5b0fc55ecaa89a0ddfe952f93d",
+   "head": "Ball escape simulation: Belgium 🇧🇪 vs Vietnam 🇻🇳",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.538,
+   "report": {
+    "seconds": 25.08,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-13T21:33:54+00:00",
+   "platform": "tiktok",
+   "file": "bs_006_6009.mp4",
+   "sha256": "b60991e4026f3313f13e3a535df4463379658be0e5199ebcfcc393722a63a7bb",
+   "head": "Physics simulation: one bounce, one song restart. Can it escape? 🎶",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.444,
+   "report": {
+    "seconds": 11.73,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-13T21:36:00+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m08_234340072090.mp4",
+   "sha256": "0620013e1fbc42bccf649df235b16ef4f5af4d87a786719ba646855a8945812a",
+   "head": "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.481,
+   "report": {
+    "seconds": 18.3,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }
