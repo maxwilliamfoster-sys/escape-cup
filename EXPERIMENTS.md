@@ -50,3 +50,12 @@ Since 2026-11-03 (3/day + flags r34 / 12 rings): median ~870 views@72h (n=10), 8
 - **Control:** the cup before the switch (same posting rate, slots and look). Before/after by cup, so it is weaker than a 50/50 test; the loop's per-post levers keep running inside both cups.
 - **Primary metric:** median views at 72 h of the whole cup (31 matches). **Secondary:** share of matches over 3,000 views; median of the non-home matches (does a home-heavy field lift the others or just itself?).
 - **Min n:** 20 mature matches of the new cup. **Max:** one full cup (31). Win = cup median at least 1.3x the control cup's.
+- 2026-12-06: superseded as the next test by H2 (it adds only ~2 home-nation matches per cup, too few to show). Stays built OFF.
+
+## H2: home nation run (tracker test escape-home-run), pre-registered 2026-12-06, built OFF 2026-12-13
+- **Built, OFF**: homerun.py + main.build_homerun, switch posting.json `homerun_alternate` (false). State lives in the posting log (series "homerun"), like the league and bounce-song posts; the cup bracket replay skips it, so tournament_state.json's bracket and reconcile() are untouched.
+- **Change:** every other cup slot (still 3 posts a day; bounce-song keeps its own every-other slot) is a home nation vs the next country on its list: England, then Scotland, Wales, Ireland, then round again with a new shuffle of the 29 other cup countries. Same match, rules and look as the cup, plus a two-line hook box "CAN ENGLAND BEAT / EVERY COUNTRY?", a gold "ENGLAND WIN STREAK: N" line under the arena, and an end card with "ENGLAND WIN N IN A ROW" + the next match, or "ENDS ENGLAND'S RUN AT N" + "NEXT RUN: CAN SCOTLAND BEAT EVERY COUNTRY?".
+- **Why:** since 3 Nov, cup matches with a home nation: 2,807 views median, 44.0% watched (n=18) vs 925, 32.7% (n=64). A run with a climax is something to follow (@ccraces' FINAL parts get 10-25x its other parts).
+- **Starts only** when the standings loop test is decided (it is running on cup posts) and Max has OK'd the sample (2026-12-13: hr01_m01, England v Colombia, all checks and the upload gate passed).
+- **Metric:** views at 72 h, run posts vs cup posts over the same dates. Min 10 each, max 20. Win = run median at least 1.3x the cup median. Secondary: avg % watched.
+- **Not copied:** no rival footage, sounds or titles; only the idea of a home-country run with a streak.

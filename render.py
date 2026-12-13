@@ -291,9 +291,26 @@ def _background(theme):
     return s
 
 
+HOOK2_SIZE, HOOK2_GAP = 56, 66     # two-line hook: bigger words, line pitch (fits above the names at y~330)
+
+
 def _hook_box(cr, text, s, cy):
     """TikTok-native caption style: black text on a white rounded box. This is the
-    exact look of the top ball-escape videos ("Will the ball escape?")."""
+    exact look of the top ball-escape videos ("Will the ball escape?").
+    A "\\n" in s makes a two-line box (home nation run title, 2026-12-13); one line is unchanged."""
+    if "\n" in s:
+        lines = s.split("\n")
+        sprites = [text.sprite(ln, HOOK2_SIZE, "#0B0B0F", max_w=880, shadow=False) for ln in lines]
+        gh = max(sp[4] for sp in sprites)
+        span = gh + HOOK2_GAP * (len(lines) - 1)
+        bw, bh = max(sp[1] for sp in sprites) + 24, span + 46
+        _rounded(cr, W / 2 - bw / 2, cy - bh / 2, bw, bh, 18)
+        cr.set_source_rgb(1, 1, 1)
+        cr.fill()
+        for i, ln in enumerate(lines):
+            text.draw(cr, ln, W / 2, cy - span / 2 + gh + i * HOOK2_GAP - 2, HOOK2_SIZE, "#0B0B0F",
+                      max_w=880, shadow=False)
+        return
     surf, w, h, pad, gh = text.sprite(s, 54, "#0B0B0F", max_w=880, shadow=False)
     bw, bh = w + 24, gh + 46
     _rounded(cr, W / 2 - bw / 2, cy - bh / 2, bw, bh, 18)

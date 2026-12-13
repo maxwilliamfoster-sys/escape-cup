@@ -43,6 +43,7 @@ import league_music
 import music
 import app_events
 import bounce_song
+import homerun
 import notify
 import publish
 import quality
@@ -746,19 +747,38 @@ def league_on(path=POSTING_CONFIG):
         return False
 
 
+def homerun_on(path=POSTING_CONFIG):
+    """posting.json "homerun_alternate": true -> the home nation run takes every other cup slot."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f).get("homerun_alternate") is True
+    except Exception:
+        return False
+
+
+def _cup_or_run(log):
+    """A cup slot: the cup, or (homerun on) the home nation run, taking turns between them."""
+    if not homerun_on():
+        return "cup"
+    prev = next((e.get("series") for e in reversed(log)
+                 if e.get("series") not in (league.SERIES, bounce_song.SERIES)), None)
+    return "cup" if prev == homerun.SERIES else homerun.SERIES
+
+
 def next_series(state):
-    """'bounce', 'league' or 'cup' for the next post: bounce-song (if on) or the league (if on)
-    alternates with the cup, so the next post is the opposite of the last one in the log."""
+    """'bounce', 'league', 'homerun' or 'cup' for the next post: bounce-song (if on) or the league
+    (if on) alternates with the cup slots, so the next post is the opposite of the last one in the
+    log. The home nation run (if on) takes every other cup slot."""
     log = state.get("log", [])
     last = log[-1].get("series") if log else None
     if bounce_on():
-        return "cup" if last == bounce_song.SERIES else bounce_song.SERIES
+        return _cup_or_run(log) if last == bounce_song.SERIES else bounce_song.SERIES
     if league_on():
-        return "cup" if last == league.SERIES else league.SERIES
-    return "cup"
+        return _cup_or_run(log) if last == league.SERIES else league.SERIES
+    return _cup_or_run(log)
 
 
-ALT_SERIES = (league.SERIES, bounce_song.SERIES)    # series that take turns with the cup
+ALT_SERIES = (league.SERIES, bounce_song.SERIES, homerun.SERIES)    # series that take turns with the cup
 
 
 def _cup_parity(state):
@@ -952,6 +972,60 @@ def build_passing_bounce(state):
                                wide_tries=WIDE_TRIES_BOUNCE)
 
 
+# ------------------------------------------------- Home nation run -----
+# Planned test escape-home-run (autopilot review 2026-12-06), built OFF 2026-12-13: every post
+# is one home nation against the next country on its list, with a win streak; the first loss
+# ends the run and the next home nation starts (homerun.py). Same match, rules and look as
+# the cup. Switch: posting.json "homerun_alternate" (off until Max OKs a sample).
+HOMERUN_GATE_CONTEXT = GATE_CONTEXT + (
+    " This is the 'home nation run' series: one home nation (England, Scotland, Wales or "
+    "Ireland) plays every other country in turn. The white hook asks 'CAN <NATION> BEAT EVERY "
+    "COUNTRY?', a gold WIN STREAK line sits under the arena, and the end card says the streak "
+    "or that the run is over, then the next match or the next nation's run.")
+
+
+def make_homerun_caption(pos, rng):
+    tags = NICHE_TAGS + [rng.choice(ROTATING_TAG), teams.hashtag(pos["nation"]), teams.hashtag(pos["opponent"])]
+    return f"{homerun.caption_body(pos, rng)}\n{' '.join(tags)}"
+
+
+def build_homerun(state, exclude_seeds=(), tries=None):
+    """Render + gate the next home nation run match."""
+    pos = homerun.position(state.get("log", []))
+    a, b = pos["nation"], pos["opponent"]
+    base = int(hashlib.sha1(f"homerun-{pos['run']}-{pos['match']}".encode()).hexdigest()[:7], 16)
+    seed, drama = director.pick(base, exclude=exclude_seeds, **({"tries": tries} if tries else {}))
+    phys = sim.simulate(seed)
+    winner = [a, b][phys.winner]
+    theme = cup_theme(state)
+    info = dict(a=a, b=b, theme=theme, final=False, loop=False, road=None, **homerun.screen_lines(pos, winner))
+    fname = f"hr{pos['run']:02d}_m{pos['match']:02d}_{a}{b}_{seed}.mp4".replace("-", "")
+    fields = dict(seed=seed, file=fname, winner=winner, a=a, b=b, series=homerun.SERIES, run=pos["run"],
+                  match=pos["match"], round=f"Home nation run #{pos['run']} match {pos['match']}",
+                  theme=theme, drama=drama)
+    caption, cap_fail = _pick_caption(lambda g: with_music_credit(make_homerun_caption(pos, g), seed), seed,
+                                      lambda c: _caption_failures(c, state, a, b))
+    if cap_fail:
+        return _caption_only(caption, cap_fail, **fields)
+    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(WORK, exist_ok=True)
+    path = os.path.join(OUT, fname)
+    render.render_match(phys, info, path, WORK)
+    report, failures = quality.check_video(path, len(phys.frames) / sim.FPS, quality.DURATION_RANGE)
+    failures += quality.check_content(a, b, winner, phys.breaks)
+    failures += quality.check_result(phys)
+    verdict = gate(path, caption, state, quality.DURATION_RANGE, context=HOMERUN_GATE_CONTEXT) if not failures else None
+    if verdict:
+        failures += verdict["failures"]
+    return {"path": path, "caption": caption, "report": report, "failures": failures, "gate": verdict,
+            **fields}
+
+
+def build_passing_homerun(state):
+    pos = homerun.position(state.get("log", []))
+    return _build_with_retries(state, f"homerun-{pos['run']}-{pos['match']}", build_homerun)
+
+
 def seed_key(e):
     """excluded_seeds key of a log entry (or build result)."""
     if e.get("series") == "royale":
@@ -960,6 +1034,8 @@ def seed_key(e):
         return f"league-{e['season']}-{e['md']}"
     if e.get("series") == bounce_song.SERIES:
         return f"bounce-{e['n']}"
+    if e.get("series") == homerun.SERIES:
+        return f"homerun-{e['run']}-{e['match']}"
     return f"{e.get('edition')}-{e.get('r')}-{e.get('m')}"
 
 
@@ -982,6 +1058,8 @@ def label(e):
                 f"({keeper.name(e['a'])} v {keeper.name(e['b'])})")
     if e.get("series") == bounce_song.SERIES:
         return f"Bounce Song {e.get('n')} ({e.get('song')})"
+    if e.get("series") == homerun.SERIES:
+        return f"Home nation run #{e.get('run')}: {teams.name(e['a'])} v {teams.name(e['b'])}"
     return f"{teams.name(e['a'])} v {teams.name(e['b'])}"
 
 
@@ -1172,7 +1250,8 @@ def post_now():
         raise RuntimeError(f"post ended as {final['status']}: {err}")
 
 
-def run(sample=False, local=False, royale=False, league_sample=False, bounce_sample=False):
+def run(sample=False, local=False, royale=False, league_sample=False, bounce_sample=False,
+        homerun_sample=False):
     global GATE_LEDGER
     state = tournament.load()
     if sample:
@@ -1180,7 +1259,9 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
         # LOOP_FORCE_VALUES (JSON): preview a queued lever value before the loop uses it
         apply_loop(json.loads(os.environ.get("LOOP_FORCE_VALUES") or "{}"))
         work = copy.deepcopy(state)
-        if bounce_sample:
+        if homerun_sample:
+            v = build_homerun(work)
+        elif bounce_sample:
             v = build_bounce(work)
         elif league_sample:
             v = build_league(work)
@@ -1217,6 +1298,11 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
             loop_vals, loop_arms = {}, {}
             apply_loop({})
             v, reasons = build_passing_bounce(state)
+        elif series == homerun.SERIES:
+            # the home nation run is not in the cup's experiments either
+            loop_vals, loop_arms = {}, {}
+            apply_loop({})
+            v, reasons = build_passing_homerun(state)
         elif series == league.SERIES:
             # league matchdays are not in the cup's experiments: default knobs, no arms
             loop_vals, loop_arms = {}, {}
@@ -1270,6 +1356,8 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
                              results=v["results"], champion=v["champion"])
             elif v.get("series") == bounce_song.SERIES:
                 entry.update(series=bounce_song.SERIES, n=v["n"], song=v["song"], restarts=v["restarts"])
+            elif v.get("series") == homerun.SERIES:
+                entry.update(series=homerun.SERIES, run=v["run"], match=v["match"], a=v["a"], b=v["b"])
             else:
                 entry.update(r=v["r"], m=v["m"], a=v["a"], b=v["b"])
             state = tournament.append(state, entry)
@@ -1296,6 +1384,7 @@ def main():
     ap.add_argument("--royale", action="store_true", help="with --sample: an Escape Royale heat")
     ap.add_argument("--league", action="store_true", help="with --sample: the next Escape League matchday")
     ap.add_argument("--bounce", action="store_true", help="with --sample: the next bounce-song video")
+    ap.add_argument("--homerun", action="store_true", help="with --sample: the next home nation run match")
     ap.add_argument("--post-now", action="store_true",
                     help="publish the earliest pending post immediately and wait for TikTok")
     ap.add_argument("--requeue", action="store_true",
@@ -1312,7 +1401,7 @@ def main():
             requeue_unpublished()
         else:
             run(sample=args.sample, local=args.local, royale=args.royale, league_sample=args.league,
-                bounce_sample=args.bounce)
+                bounce_sample=args.bounce, homerun_sample=args.homerun)
     except Exception as e:
         traceback.print_exc()
         if not args.local:
