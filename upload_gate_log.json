@@ -8331,6 +8331,50 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-14T14:02:47+00:00",
+   "platform": "tiktok",
+   "file": "bs_007_7005.mp4",
+   "sha256": "3dc1e9aba4c273467d5d85028a52288c44aae3f2a5aed24eb482d95a37aa6a65",
+   "head": "Trapped ball vs \"Norman Manley\": every bounce restarts the song 🎧",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.877,
+   "report": {
+    "seconds": 14.78,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3524,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7046,
+     "predicted_tokens": 4986,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }

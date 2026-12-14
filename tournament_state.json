@@ -7874,7 +7874,7 @@
    "theme": "ocean",
    "due": "2026-12-14T09:00:00+00:00",
    "buffer_id": "6b1f0f185764005428a18880",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m07_181100750085.mp4",
    "length": 25.1,
    "loop": {
@@ -7888,7 +7888,8 @@
    "r": 0,
    "m": 7,
    "a": "be",
-   "b": "vn"
+   "b": "vn",
+   "link": "https://tiktok.com/@5lmvill/video/7719082136732454183"
   },
   {
    "edition": 7,
@@ -7897,7 +7898,7 @@
    "theme": "bounce",
    "due": "2026-12-14T12:30:00+00:00",
    "buffer_id": "6b1f0f99409ff9579894faa4",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_006_6009.mp4",
    "length": 11.7,
    "loop": {},
@@ -7909,7 +7910,8 @@
    "series": "bounce",
    "n": 6,
    "song": "archie_horizon_a.mp3",
-   "restarts": 21
+   "restarts": 21,
+   "link": "https://tiktok.com/@5lmvill/video/7719136348438891809"
   },
   {
    "edition": 7,
@@ -7933,10 +7935,30 @@
    "m": 8,
    "a": "ie",
    "b": "ch"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 7005,
+   "theme": "bounce",
+   "due": "2026-12-15T09:00:00+00:00",
+   "buffer_id": "6b1ff763561a12441176dc9d",
+   "status": "scheduled",
+   "file": "bs_007_7005.mp4",
+   "length": 14.8,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "3dc1e9aba4c273467d5d85028a52288c44aae3f2a5aed24eb482d95a37aa6a65",
+    "checked_at": "2026-12-14T14:02:47+00:00"
+   },
+   "series": "bounce",
+   "n": 7,
+   "song": "cupcakes_norman_manley_b.mp3",
+   "restarts": 43
   }
  ],
  "recent_captions": [
-  "Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or Argentina 🇦🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nNext up: Croatia vs Netherlands - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #argentina",
   "Man City vs Tottenham · Escape League matchday 6\nEscape League season 1 · matchday 6 of 10 · table at the end\nComing next: Tottenham vs Sunderland. Who takes it? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #oddlysatisfying #mancity #tottenham",
   "Country ball escape - Croatia 🇭🇷 vs Netherlands 🇳🇱\nEscape Cup 6, Round of 16\nComing next: Brazil vs Ukraine. Who takes it? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #croatia #netherlands",
   "Escape League: Tottenham vs Sunderland, who scores 3 first?\nEscape League season 1 · matchday 7 of 10 · table at the end\nNext up: Man Utd vs Tottenham - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #sunderland",
@@ -7975,12 +7997,13 @@
   "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧\nThe song restarted 20 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: Belgium 🇧🇪 vs Vietnam 🇻🇳\nRound of 32 of Escape Cup 7 🏆\nNext up: Ireland vs Switzerland - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #belgium #vietnam",
   "Physics simulation: one bounce, one song restart. Can it escape? 🎶\n21 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #oddlysatisfying",
-  "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings\nEscape Cup 7, Round of 32\nNext up: South Korea vs USA - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #switzerland"
+  "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings\nEscape Cup 7, Round of 32\nNext up: South Korea vs USA - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #switzerland",
+  "Trapped ball vs \"Norman Manley\": every bounce restarts the song 🎧\nCount the restarts (43) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation"
  ],
  "seen_errors": [],
  "excluded_seeds": {
-  "7-0-7": [
-   181100750074
+  "bounce-7": [
+   7001
   ]
  }
 }
