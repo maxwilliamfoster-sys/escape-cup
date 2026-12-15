@@ -8375,6 +8375,90 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-15T12:01:26+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m09_56388743180.mp4",
+   "sha256": "c52c9106692a35badb985480e836d3e812260cef02986ab9afc6b71ba8333be1",
+   "head": "Ball escape simulation: South Korea 🇰🇷 vs USA 🇺🇸",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.707,
+   "report": {
+    "seconds": 16.37,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3504,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7029,
+     "predicted_tokens": 4966,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-15T12:03:09+00:00",
+   "platform": "tiktok",
+   "file": "bs_008_8005.mp4",
+   "sha256": "ab9790453c9ea861fbf712e4383d2fb26ae5a954f5d25f0274844485a169f181",
+   "head": "Every bounce restarts \"Norman Manley\" until this ball escapes 🎵",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.471,
+   "report": {
+    "seconds": 13.13,
+    "lufs": -16.0,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3523,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7046,
+     "predicted_tokens": 4986,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
