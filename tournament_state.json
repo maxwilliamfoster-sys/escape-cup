@@ -95,20 +95,20 @@
    {
     "a": "nl",
     "b": "pl",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "pl",
+    "seed": 4574445079,
+    "melody": "candy",
+    "posted": "2026-12-16T09:00:00+00:00",
+    "buffer_id": "6b2228627015302f331fbb65"
    },
    {
     "a": "co",
     "b": "ph",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "co",
+    "seed": 120518660071,
+    "melody": "ember",
+    "posted": "2026-12-16T16:30:00+00:00",
+    "buffer_id": "6b222973392630679045c39f"
    },
    {
     "a": "gb-eng",
@@ -194,8 +194,8 @@
     "buffer_id": null
    },
    {
-    "a": null,
-    "b": null,
+    "a": "pl",
+    "b": "co",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 196,
+ "posts": 198,
  "log": [
   {
    "edition": 1,
@@ -7966,7 +7966,7 @@
    "theme": "forest",
    "due": "2026-12-15T12:30:00+00:00",
    "buffer_id": "6b212c571c9f688625a6b942",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m09_56388743180.mp4",
    "length": 16.4,
    "loop": {
@@ -7980,7 +7980,8 @@
    "r": 0,
    "m": 9,
    "a": "kr",
-   "b": "us"
+   "b": "us",
+   "link": "https://tiktok.com/@5lmvill/video/7719507210195307815"
   },
   {
    "edition": 7,
@@ -7989,7 +7990,7 @@
    "theme": "bounce",
    "due": "2026-12-15T16:30:00+00:00",
    "buffer_id": "6b212cd5f070017933bdc925",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_008_8005.mp4",
    "length": 13.1,
    "loop": {},
@@ -8001,13 +8002,78 @@
    "series": "bounce",
    "n": 8,
    "song": "cupcakes_norman_manley_a.mp3",
-   "restarts": 22
+   "restarts": 22,
+   "link": "https://tiktok.com/@5lmvill/video/7719569265803693351"
+  },
+  {
+   "edition": 7,
+   "winner": "pl",
+   "seed": 4574445079,
+   "theme": "candy",
+   "due": "2026-12-16T09:00:00+00:00",
+   "buffer_id": "6b2228627015302f331fbb65",
+   "status": "scheduled",
+   "file": "ec07_r0_m10_4574445079.mp4",
+   "length": 19.9,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "8e44859e180ed8d5aef7fa3ffafdaebd991191dc3842f15a3800516c728f0eb2",
+    "checked_at": "2026-12-16T05:56:40+00:00"
+   },
+   "r": 0,
+   "m": 10,
+   "a": "nl",
+   "b": "pl"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 9010,
+   "theme": "bounce",
+   "due": "2026-12-16T12:30:00+00:00",
+   "buffer_id": "6b2228f17015302f332001e2",
+   "status": "scheduled",
+   "file": "bs_009_9010.mp4",
+   "length": 10.3,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "63bc6d6bab76bcc819831d145451ef5a59aa70cd3c9a059dc5a89b88481d9e34",
+    "checked_at": "2026-12-16T05:58:34+00:00"
+   },
+   "series": "bounce",
+   "n": 9,
+   "song": "cupcakes_baker_s_dozen_a.mp3",
+   "restarts": 17
+  },
+  {
+   "edition": 7,
+   "winner": "co",
+   "seed": 120518660071,
+   "theme": "ember",
+   "due": "2026-12-16T16:30:00+00:00",
+   "buffer_id": "6b222973392630679045c39f",
+   "status": "scheduled",
+   "file": "ec07_r0_m11_120518660071.mp4",
+   "length": 18.5,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "6710b4d00bcd5ad5c4ac921640a5ea8a56438de0665d1451a4e9e137e699c5b0",
+    "checked_at": "2026-12-16T06:00:59+00:00"
+   },
+   "r": 0,
+   "m": 11,
+   "a": "co",
+   "b": "ph"
   }
  ],
  "recent_captions": [
-  "Escape League: Tottenham vs Sunderland, who scores 3 first?\nEscape League season 1 · matchday 7 of 10 · table at the end\nNext up: Man Utd vs Tottenham - who's your pick? 👇\nMusic: Gabriawll - Recall | Music provided by NoCopyrightSounds (NCS)\n#escapeleague #football #satisfying #tottenham #sunderland",
-  "Ball escape simulation: Brazil 🇧🇷 vs Ukraine 🇺🇦\nEscape Cup 6, Round of 16\nPhilippines vs South Korea is next - who are you backing? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #ukraine",
-  "Man Utd vs Tottenham · Escape League matchday 8\nEscape League season 1 · matchday 8 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #satisfying #manutd #tottenham",
   "Philippines 🇵🇭 or South Korea 🇰🇷? Physics decides which country breaks more rings\nRound of 16 · Escape Cup 6\nAustralia vs Colombia is next - who are you backing? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #philippines #southkorea",
   "Ipswich v Nott'm Forest: first to 3 goals in the Escape League\nEscape League season 1 · matchday 9 of 10 · table at the end\nNext up: Man Utd vs Brighton - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #ipswich #nottmforest",
   "Australia 🇦🇺 or Colombia 🇨🇴? Physics decides which country breaks more rings\nQuarter-final of Escape Cup 6 🏆\nComing next: Italy vs Germany. Who takes it? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #australia #colombia",
@@ -8044,13 +8110,11 @@
   "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings\nEscape Cup 7, Round of 32\nNext up: South Korea vs USA - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #switzerland",
   "Trapped ball vs \"Norman Manley\": every bounce restarts the song 🎧\nCount the restarts (43) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: South Korea 🇰🇷 vs USA 🇺🇸\nRound of 32 of Escape Cup 7 🏆\nComing next: Netherlands vs Poland. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #southkorea #usa",
-  "Every bounce restarts \"Norman Manley\" until this ball escapes 🎵\nCount the restarts (22) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying"
+  "Every bounce restarts \"Norman Manley\" until this ball escapes 🎵\nCount the restarts (22) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
+  "Country ball escape - Netherlands 🇳🇱 vs Poland 🇵🇱\nRound of 32 · Escape Cup 7\nComing next: Colombia vs Philippines. Who takes it? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #netherlands #poland",
+  "Every bounce restarts \"Baker's Dozen\" until this ball escapes 🎵\n17 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
+  "Ball escape simulation: Colombia 🇨🇴 vs Philippines 🇵🇭\nRound of 32 · Escape Cup 7\nNext up: England vs Portugal - who's your pick? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #colombia #philippines"
  ],
  "seen_errors": [],
- "excluded_seeds": {
-  "7-0-9": [
-   56388743050,
-   56388743153
-  ]
- }
+ "excluded_seeds": {}
 }

@@ -8459,6 +8459,136 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-16T05:56:40+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m10_4574445079.mp4",
+   "sha256": "8e44859e180ed8d5aef7fa3ffafdaebd991191dc3842f15a3800516c728f0eb2",
+   "head": "Country ball escape - Netherlands 🇳🇱 vs Poland 🇵🇱",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.821,
+   "report": {
+    "seconds": 19.95,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3510,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7027,
+     "predicted_tokens": 4962,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-16T05:58:34+00:00",
+   "platform": "tiktok",
+   "file": "bs_009_9010.mp4",
+   "sha256": "63bc6d6bab76bcc819831d145451ef5a59aa70cd3c9a059dc5a89b88481d9e34",
+   "head": "Every bounce restarts \"Baker's Dozen\" until this ball escapes 🎵",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.814,
+   "report": {
+    "seconds": 10.32,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3498,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7043,
+     "predicted_tokens": 4983,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-16T06:00:59+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m11_120518660071.mp4",
+   "sha256": "6710b4d00bcd5ad5c4ac921640a5ea8a56438de0665d1451a4e9e137e699c5b0",
+   "head": "Ball escape simulation: Colombia 🇨🇴 vs Philippines 🇵🇭",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.713,
+   "report": {
+    "seconds": 18.47,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3502,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7026,
+     "predicted_tokens": 4962,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
