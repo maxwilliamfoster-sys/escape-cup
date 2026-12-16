@@ -8589,6 +8589,75 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-16T17:13:26+00:00",
+   "platform": "tiktok",
+   "file": "bs_010_10008.mp4",
+   "sha256": "118ec26478ddb5da08cd63f30ddbb6e07ca7e3eeac5b1a1e33652be52ffd1fa5",
+   "head": "Trapped ball vs \"That's Alright\": every bounce restarts the song 🎧",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.85,
+   "report": {
+    "seconds": 11.33,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-16T17:15:26+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m12_234494481068.mp4",
+   "sha256": "638b43d7798c8b6d8c5828f8547f6f458db4af5df1d2f9cb23060985da51025c",
+   "head": "Which country breaks more rings? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Portugal 🇵🇹 ball escape",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.466,
+   "report": {
+    "seconds": 21.75,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }
