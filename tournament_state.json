@@ -8082,7 +8082,7 @@
    "theme": "bounce",
    "due": "2026-12-17T09:00:00+00:00",
    "buffer_id": "6b22c700f904783f667668c3",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_010_10008.mp4",
    "length": 11.3,
    "loop": {},
@@ -8094,7 +8094,8 @@
    "series": "bounce",
    "n": 10,
    "song": "peyruis_that_s_alright_a.mp3",
-   "restarts": 22
+   "restarts": 22,
+   "link": "https://tiktok.com/@5lmvill/video/7720195565266521383"
   },
   {
    "edition": 7,
@@ -8103,7 +8104,7 @@
    "theme": "neon",
    "due": "2026-12-17T12:30:00+00:00",
    "buffer_id": "6b22c784fc129efdca53c379",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m12_234494481068.mp4",
    "length": 21.8,
    "loop": {
@@ -8117,7 +8118,8 @@
    "r": 0,
    "m": 12,
    "a": "gb-eng",
-   "b": "pt"
+   "b": "pt",
+   "link": "https://tiktok.com/@5lmvill/video/7720249655094807841"
   }
  ],
  "recent_captions": [
