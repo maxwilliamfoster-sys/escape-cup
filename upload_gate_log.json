@@ -8658,6 +8658,134 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-18T21:58:15+00:00",
+   "platform": "tiktok",
+   "file": "bs_011_11005.mp4",
+   "sha256": "fa8f7e0207f3c8b2ac23fc5d9be23922a2f88f437ce5dd79b9178caf6ccd76a7",
+   "head": "Ball escape with \"Not Another Progressive House\": the song restarts on every bounce 🔊",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.397,
+   "report": {
+    "seconds": 10.43,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3522,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7042,
+     "predicted_tokens": 4982,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-18T22:01:21+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r0_m13_154814279066.mp4",
+   "sha256": "1cd61a9346d410aa8627f45158e6772cfabd3fd2409360eabf3acfa3df0326c7",
+   "head": "Germany 🇩🇪 vs Ukraine 🇺🇦: 12 rings, one way out. Physics simulation",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.379,
+   "report": {
+    "seconds": 19.25,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3511,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7033,
+     "predicted_tokens": 4970,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-18T22:03:27+00:00",
+   "platform": "tiktok",
+   "file": "bs_012_12018.mp4",
+   "sha256": "291a05259fc771b13c3c627d7aea2ef64b470f63bbb177f3fdb5d26aacc92401",
+   "head": "Ball escape with \"Baker's Dozen\": the song restarts on every bounce 🔊",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.819,
+   "report": {
+    "seconds": 11.77,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3524,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7046,
+     "predicted_tokens": 4986,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
