@@ -68,6 +68,16 @@ class BounceCaptionTests(unittest.TestCase):
             self.assertEqual(quality.check_caption(cap, None, None, []), [], cap)
             self.assertIn('Music: "Autumn" by Imperss on SoundCloud, CC BY 4.0', cap)
 
+    def test_recently_used_heads_are_skipped(self):
+        # 2026-12-18: seeded re-rolls kept re-picking used heads; the gate blocked 4 runs in a row
+        heads = [h.format(T="Autumn") for h in main.BOUNCE_HEADS]
+        fresh = heads[-1]
+        for k in range(30):
+            cap = main.make_bounce_caption(self.SONG, 17, random.Random(k), heads[:-1])
+            self.assertEqual(cap.split("\n")[0], fresh)
+        # everything used: still returns a caption (the gate then decides)
+        self.assertIn(main.make_bounce_caption(self.SONG, 17, random.Random(1), heads).split("\n")[0], heads)
+
     def test_heads_have_no_spoiler_or_bait_words(self):
         for h in main.BOUNCE_HEADS + main.BOUNCE_SECONDS + main.BOUNCE_TEASES:
             low = h.lower()

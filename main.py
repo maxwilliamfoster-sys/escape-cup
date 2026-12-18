@@ -903,7 +903,10 @@ BOUNCE_HEADS = ['Every bounce restarts "{T}" until this ball escapes 🎵',
                 'Trapped ball vs "{T}": every bounce restarts the song 🎧',
                 "The song restarts on every bounce. Wait for the escape 🔊",
                 "Physics simulation: one bounce, one song restart. Can it escape? 🎶",
-                "This ball has to escape before the song can play properly 🎵"]
+                "This ball has to escape before the song can play properly 🎵",
+                '"{T}" restarts on every bounce. Can this ball escape? 🎶',
+                'Can this ball escape before "{T}" restarts again? 🎧',
+                'Ball escape with "{T}": the song restarts on every bounce 🔊']
 BOUNCE_SECONDS = ["{n} restarts before it breaks out · sound on 🔊",
                   "The song restarted {n} times. Sound on for the escape 🔊",
                   "Count the restarts ({n}) and wait for the loud part 🔊"]
@@ -925,8 +928,13 @@ def _bounce_log(state):
     return [e for e in state.get("log", []) if e.get("series") == bounce_song.SERIES]
 
 
-def make_bounce_caption(song, restarts, rng):
-    head = rng.choice(BOUNCE_HEADS).format(T=song["title"])
+def make_bounce_caption(song, restarts, rng, avoid=()):
+    """`avoid`: first lines already used recently (the gate refuses repeats). Fresh heads
+    are picked first: the re-rolls in _pick_caption are seeded, so before 2026-12-18 every
+    run re-picked the same used heads and the gate blocked 4 runs in a row (31 h, no post)."""
+    used = {a.strip().lower() for a in avoid}
+    heads = [h.format(T=song["title"]) for h in BOUNCE_HEADS]
+    head = rng.choice([h for h in heads if h.strip().lower() not in used] or heads)
     second = rng.choice(BOUNCE_SECONDS).format(n=restarts)
     credit = f"Music: \"{song['title']}\" by {song['artist']} on SoundCloud, {song['licence']}"
     tags = BOUNCE_TAGS + [rng.choice(ROTATING_TAG)]
@@ -950,7 +958,8 @@ def build_bounce(state, exclude_seeds=(), tries=None):
     fname = f"bs_{n:03d}_{seed}.mp4"
     fields = dict(seed=seed, file=fname, winner="ball", winner_name="the ball", round=f"Bounce Song {n}",
                   theme="bounce", series=bounce_song.SERIES, song=song["file"], restarts=restarts, n=n)
-    caption, cap_fail = _pick_caption(lambda g: make_bounce_caption(song, restarts, g), seed,
+    used_heads = _recent_heads(state)
+    caption, cap_fail = _pick_caption(lambda g: make_bounce_caption(song, restarts, g, used_heads), seed,
                                       lambda c: _bounce_caption_failures(c, state))
     if cap_fail:
         return _caption_only(caption, cap_fail, **fields)
