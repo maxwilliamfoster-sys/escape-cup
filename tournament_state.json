@@ -8128,7 +8128,7 @@
    "theme": "bounce",
    "due": "2026-12-19T09:00:00+00:00",
    "buffer_id": "6b25ad0d025ce1998cbc6ee6",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_011_11005.mp4",
    "length": 10.4,
    "loop": {},
@@ -8140,7 +8140,8 @@
    "series": "bounce",
    "n": 11,
    "song": "brenticus_not_another_progressive_house_b.mp3",
-   "restarts": 16
+   "restarts": 16,
+   "link": "https://tiktok.com/@5lmvill/video/7720937699552644385"
   },
   {
    "edition": 7,
