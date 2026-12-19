@@ -140,11 +140,11 @@
    {
     "a": "fr",
     "b": "mx",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "fr",
+    "seed": 235066183048,
+    "melody": "forest",
+    "posted": "2026-12-20T16:30:00+00:00",
+    "buffer_id": "6b26f491425e7504c45e7993"
    }
   ],
   [
@@ -213,7 +213,7 @@
    },
    {
     "a": "id",
-    "b": null,
+    "b": "fr",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 201,
+ "posts": 202,
  "log": [
   {
    "edition": 1,
@@ -8232,10 +8232,32 @@
    "n": 13,
    "song": "peyruis_ibiza_a.mp3",
    "restarts": 24
+  },
+  {
+   "edition": 7,
+   "winner": "fr",
+   "seed": 235066183048,
+   "theme": "forest",
+   "due": "2026-12-20T16:30:00+00:00",
+   "buffer_id": "6b26f491425e7504c45e7993",
+   "status": "scheduled",
+   "file": "ec07_r0_m15_235066183048.mp4",
+   "length": 20.2,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "e89c3c6b1c2e31edd04d5541097948c8b742b164910197f89ece13db5c5ab596",
+    "checked_at": "2026-12-19T21:16:26+00:00"
+   },
+   "r": 0,
+   "m": 15,
+   "a": "fr",
+   "b": "mx"
   }
  ],
  "recent_captions": [
-  "Escape League: Arsenal vs Leeds, who scores 3 first?\nEscape League season 2 · matchday 2 of 10 · table at the end\nComing next: Liverpool vs Brentford. Who takes it? 👇\n#escapeleague #football #oddlysatisfying #arsenal #leeds",
   "Ball escape simulation: Ukraine 🇺🇦 vs Philippines 🇵🇭\nQuarter-final · Escape Cup 6\nComing next: Colombia vs Germany. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ukraine #philippines",
   "Escape League: Liverpool vs Brentford, who scores 3 first?\nEscape League season 2 · matchday 3 of 10 · table at the end\nNext up: Coventry vs Hull City - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #liverpool #brentford",
   "Ball escape simulation: Colombia 🇨🇴 vs Germany 🇩🇪\nEscape Cup 6, Semi-final\nNext up: Netherlands vs Philippines - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #colombia #germany",
@@ -8274,7 +8296,8 @@
   "Germany 🇩🇪 vs Ukraine 🇺🇦: 12 rings, one way out. Physics simulation\nRound of 32 · Escape Cup 7\nComing next: Morocco vs Indonesia. Who takes it? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #germany #ukraine",
   "Ball escape with \"Baker's Dozen\": the song restarts on every bounce 🔊\nThe song restarted 16 times. Sound on for the escape 🔊\nDid you count the restarts? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Morocco 🇲🇦 vs Indonesia 🇮🇩 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nFrance vs Mexico is next - who are you backing? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #morocco #indonesia",
-  "\"Ibiza\" restarts on every bounce. Can this ball escape? 🎶\nCount the restarts (24) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation"
+  "\"Ibiza\" restarts on every bounce. Can this ball escape? 🎶\nCount the restarts (24) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
+  "Ball escape simulation: France 🇫🇷 vs Mexico 🇲🇽\nRound of 32 of Escape Cup 7 🏆\nArgentina vs Canada is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #france #mexico"
  ],
  "seen_errors": [],
  "excluded_seeds": {
