@@ -131,11 +131,11 @@
    {
     "a": "ma",
     "b": "id",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "id",
+    "seed": 197387668001,
+    "melody": "sunset",
+    "posted": "2026-12-20T09:00:00+00:00",
+    "buffer_id": "6b26b8f38853afb10bd45397"
    },
    {
     "a": "fr",
@@ -212,7 +212,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "id",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 200,
+ "posts": 201,
  "log": [
   {
    "edition": 1,
@@ -8150,7 +8150,7 @@
    "theme": "ocean",
    "due": "2026-12-19T12:30:00+00:00",
    "buffer_id": "6b25ad891b94594abeb87fc6",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r0_m13_154814279066.mp4",
    "length": 19.2,
    "loop": {
@@ -8164,7 +8164,8 @@
    "r": 0,
    "m": 13,
    "a": "de",
-   "b": "ua"
+   "b": "ua",
+   "link": "https://tiktok.com/@5lmvill/video/7720991590478531879"
   },
   {
    "edition": 7,
@@ -8173,7 +8174,7 @@
    "theme": "bounce",
    "due": "2026-12-19T16:30:00+00:00",
    "buffer_id": "6b25ae0b1b94594abeb899f9",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_012_12018.mp4",
    "length": 11.8,
    "loop": {},
@@ -8185,12 +8186,55 @@
    "series": "bounce",
    "n": 12,
    "song": "cupcakes_baker_s_dozen_b.mp3",
-   "restarts": 16
+   "restarts": 16,
+   "link": "https://tiktok.com/@5lmvill/video/7721053521440738593"
+  },
+  {
+   "edition": 7,
+   "winner": "id",
+   "seed": 197387668001,
+   "theme": "sunset",
+   "due": "2026-12-20T09:00:00+00:00",
+   "buffer_id": "6b26b8f38853afb10bd45397",
+   "status": "scheduled",
+   "file": "ec07_r0_m14_197387668001.mp4",
+   "length": 19.9,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "73deea74f7aa11a8fc673427714efe54dd72794718a9ebf83e7940a5c331efa5",
+    "checked_at": "2026-12-19T17:02:18+00:00"
+   },
+   "r": 0,
+   "m": 14,
+   "a": "ma",
+   "b": "id"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 13006,
+   "theme": "bounce",
+   "due": "2026-12-20T12:30:00+00:00",
+   "buffer_id": "6b26b9b88853afb10bd4bc71",
+   "status": "scheduled",
+   "file": "bs_013_13006.mp4",
+   "length": 14.2,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "cdd3f9f086cb95d17c83d3be20aaa807ae9596ec8e92ec9a027dbcf1339b05a8",
+    "checked_at": "2026-12-19T17:05:28+00:00"
+   },
+   "series": "bounce",
+   "n": 13,
+   "song": "peyruis_ibiza_a.mp3",
+   "restarts": 24
   }
  ],
  "recent_captions": [
-  "Escape League: Newcastle vs Aston Villa, who scores 3 first?\nEscape League season 2 · matchday 1 of 10 · table at the end\nNext up: Arsenal vs Leeds - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #newcastle #astonvilla",
-  "Argentina 🇦🇷 vs Netherlands 🇳🇱 - which country breaks the most escape rings?\nQuarter-final of Escape Cup 6 🏆\nComing next: Ukraine vs Philippines. Who takes it? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #argentina #netherlands",
   "Escape League: Arsenal vs Leeds, who scores 3 first?\nEscape League season 2 · matchday 2 of 10 · table at the end\nComing next: Liverpool vs Brentford. Who takes it? 👇\n#escapeleague #football #oddlysatisfying #arsenal #leeds",
   "Ball escape simulation: Ukraine 🇺🇦 vs Philippines 🇵🇭\nQuarter-final · Escape Cup 6\nComing next: Colombia vs Germany. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ukraine #philippines",
   "Escape League: Liverpool vs Brentford, who scores 3 first?\nEscape League season 2 · matchday 3 of 10 · table at the end\nNext up: Coventry vs Hull City - who's your pick? 👇\n#escapeleague #football #oddlysatisfying #liverpool #brentford",
@@ -8228,9 +8272,14 @@
   "Which country breaks more rings? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Portugal 🇵🇹 ball escape\nRound of 32 · Escape Cup 7\nComing next: Germany vs Ukraine. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #england #portugal",
   "Ball escape with \"Not Another Progressive House\": the song restarts on every bounce 🔊\n16 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Germany 🇩🇪 vs Ukraine 🇺🇦: 12 rings, one way out. Physics simulation\nRound of 32 · Escape Cup 7\nComing next: Morocco vs Indonesia. Who takes it? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #germany #ukraine",
-  "Ball escape with \"Baker's Dozen\": the song restarts on every bounce 🔊\nThe song restarted 16 times. Sound on for the escape 🔊\nDid you count the restarts? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation"
+  "Ball escape with \"Baker's Dozen\": the song restarts on every bounce 🔊\nThe song restarted 16 times. Sound on for the escape 🔊\nDid you count the restarts? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
+  "Morocco 🇲🇦 vs Indonesia 🇮🇩 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nFrance vs Mexico is next - who are you backing? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #morocco #indonesia",
+  "\"Ibiza\" restarts on every bounce. Can this ball escape? 🎶\nCount the restarts (24) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {
+  "bounce-13": [
+   13001
+  ]
+ }
 }
