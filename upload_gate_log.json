@@ -8912,6 +8912,92 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-20T17:20:22+00:00",
+   "platform": "tiktok",
+   "file": "bs_014_14004.mp4",
+   "sha256": "3fe2becc8a0a8c23c6a95dd3f4edf5ea06f00887522620f4674b8528591d53b2",
+   "head": "The song restarts on every bounce. Wait for the escape 🔊",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.712,
+   "report": {
+    "seconds": 11.63,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3515,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7037,
+     "predicted_tokens": 4977,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-20T17:22:51+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r1_m00_129238856045.mp4",
+   "sha256": "853ae40dacc958ac4549d41f6096e69cf443bec8796d91a8f6722bb1e798e436",
+   "head": "Which country breaks more rings? Argentina 🇦🇷 vs Canada 🇨🇦 ball escape",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.825,
+   "report": {
+    "seconds": 19.82,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3495,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7032,
+     "predicted_tokens": 4969,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
