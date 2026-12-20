@@ -8998,6 +8998,50 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-20T21:35:23+00:00",
+   "platform": "tiktok",
+   "file": "bs_015_15008.mp4",
+   "sha256": "4f44d441ad2fd2c275e5203e27292dff8a218743c8f20ccf1b68b219579c961a",
+   "head": "Ball escape with \"Realm\": the song restarts on every bounce 🔊",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.883,
+   "report": {
+    "seconds": 11.48,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3503,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7039,
+     "predicted_tokens": 4979,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }

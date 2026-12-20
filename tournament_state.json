@@ -8302,10 +8302,30 @@
    "m": 0,
    "a": "ar",
    "b": "ca"
+  },
+  {
+   "edition": 7,
+   "winner": "ball",
+   "seed": 15008,
+   "theme": "bounce",
+   "due": "2026-12-21T16:30:00+00:00",
+   "buffer_id": "6b284a7769ca630ae251a646",
+   "status": "scheduled",
+   "file": "bs_015_15008.mp4",
+   "length": 11.5,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "4f44d441ad2fd2c275e5203e27292dff8a218743c8f20ccf1b68b219579c961a",
+    "checked_at": "2026-12-20T21:35:23+00:00"
+   },
+   "series": "bounce",
+   "n": 15,
+   "song": "cybersdf_realm_b.mp3",
+   "restarts": 20
   }
  ],
  "recent_captions": [
-  "Ball escape simulation: Colombia 🇨🇴 vs Germany 🇩🇪\nEscape Cup 6, Semi-final\nNext up: Netherlands vs Philippines - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #colombia #germany",
   "Coventry vs Hull City · Escape League matchday 4\nEscape League season 2 · matchday 4 of 10 · table at the end\nComing next: Hull City vs Bournemouth. Who takes it? 👇\n#escapeleague #football #satisfying #coventry #hullcity",
   "Netherlands 🇳🇱 or Philippines 🇵🇭? Physics decides which country breaks more rings\nEscape Cup 6, Semi-final\nColombia vs Netherlands is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #netherlands #philippines",
   "Escape League: Hull City vs Bournemouth, who scores 3 first?\nEscape League season 2 · matchday 5 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #satisfying #hullcity #bournemouth",
@@ -8344,7 +8364,8 @@
   "\"Ibiza\" restarts on every bounce. Can this ball escape? 🎶\nCount the restarts (24) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: France 🇫🇷 vs Mexico 🇲🇽\nRound of 32 of Escape Cup 7 🏆\nArgentina vs Canada is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #france #mexico",
   "The song restarts on every bounce. Wait for the escape 🔊\nThe song restarted 15 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Which country breaks more rings? Argentina 🇦🇷 vs Canada 🇨🇦 ball escape\nRound of 16 of Escape Cup 7 🏆\nComing next: Australia vs Turkey. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #argentina #canada"
+  "Which country breaks more rings? Argentina 🇦🇷 vs Canada 🇨🇦 ball escape\nRound of 16 of Escape Cup 7 🏆\nComing next: Australia vs Turkey. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #argentina #canada",
+  "Ball escape with \"Realm\": the song restarts on every bounce 🔊\n20 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
