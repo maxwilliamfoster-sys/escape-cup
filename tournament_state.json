@@ -160,11 +160,11 @@
    {
     "a": "au",
     "b": "tr",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "tr",
+    "seed": 118470327174,
+    "melody": "ember",
+    "posted": "2026-12-22T09:00:00+00:00",
+    "buffer_id": "6b2942d58af02cd4f30b5da7"
    },
    {
     "a": "br",
@@ -224,7 +224,7 @@
   [
    {
     "a": "ca",
-    "b": null,
+    "b": "tr",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 203,
+ "posts": 204,
  "log": [
   {
    "edition": 1,
@@ -8266,7 +8266,7 @@
    "theme": "bounce",
    "due": "2026-12-21T09:00:00+00:00",
    "buffer_id": "6b280ec11ade8fa540ae8813",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_014_14004.mp4",
    "length": 11.6,
    "loop": {},
@@ -8278,7 +8278,8 @@
    "series": "bounce",
    "n": 14,
    "song": "archie_horizon_b.mp3",
-   "restarts": 15
+   "restarts": 15,
+   "link": "https://tiktok.com/@5lmvill/video/7721679981763366177"
   },
   {
    "edition": 7,
@@ -8287,7 +8288,7 @@
    "theme": "candy",
    "due": "2026-12-21T12:30:00+00:00",
    "buffer_id": "6b280f4578d95f3ab203af18",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m00_129238856045.mp4",
    "length": 19.8,
    "loop": {
@@ -8301,7 +8302,8 @@
    "r": 1,
    "m": 0,
    "a": "ar",
-   "b": "ca"
+   "b": "ca",
+   "link": "https://tiktok.com/@5lmvill/video/7721734168010378535"
   },
   {
    "edition": 7,
@@ -8323,10 +8325,32 @@
    "n": 15,
    "song": "cybersdf_realm_b.mp3",
    "restarts": 20
+  },
+  {
+   "edition": 7,
+   "winner": "tr",
+   "seed": 118470327174,
+   "theme": "ember",
+   "due": "2026-12-22T09:00:00+00:00",
+   "buffer_id": "6b2942d58af02cd4f30b5da7",
+   "status": "scheduled",
+   "file": "ec07_r1_m01_118470327174.mp4",
+   "length": 19.0,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "607dc8af36855edc13b8596a62c53dd275f2e8df93c37cb37ff39594141447fe",
+    "checked_at": "2026-12-21T15:15:18+00:00"
+   },
+   "r": 1,
+   "m": 1,
+   "a": "au",
+   "b": "tr"
   }
  ],
  "recent_captions": [
-  "Coventry vs Hull City · Escape League matchday 4\nEscape League season 2 · matchday 4 of 10 · table at the end\nComing next: Hull City vs Bournemouth. Who takes it? 👇\n#escapeleague #football #satisfying #coventry #hullcity",
   "Netherlands 🇳🇱 or Philippines 🇵🇭? Physics decides which country breaks more rings\nEscape Cup 6, Semi-final\nColombia vs Netherlands is next - who are you backing? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #netherlands #philippines",
   "Escape League: Hull City vs Bournemouth, who scores 3 first?\nEscape League season 2 · matchday 5 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #satisfying #hullcity #bournemouth",
   "THE FINAL 🏆 Colombia 🇨🇴 vs Netherlands 🇳🇱 - which country escapes with the cup?\nEscape Cup 6\nEscape Cup 7 starts with a new draw - which country is yours? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #colombia #netherlands",
@@ -8365,9 +8389,13 @@
   "Ball escape simulation: France 🇫🇷 vs Mexico 🇲🇽\nRound of 32 of Escape Cup 7 🏆\nArgentina vs Canada is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #france #mexico",
   "The song restarts on every bounce. Wait for the escape 🔊\nThe song restarted 15 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Which country breaks more rings? Argentina 🇦🇷 vs Canada 🇨🇦 ball escape\nRound of 16 of Escape Cup 7 🏆\nComing next: Australia vs Turkey. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #argentina #canada",
-  "Ball escape with \"Realm\": the song restarts on every bounce 🔊\n20 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying"
+  "Ball escape with \"Realm\": the song restarts on every bounce 🔊\n20 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
+  "Australia 🇦🇺 or Turkey 🇹🇷? Physics decides which country breaks more rings\nRound of 16 of Escape Cup 7 🏆\nBrazil vs Japan is next - who are you backing? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #australia #turkey"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {
+  "7-1-1": [
+   118470327132
+  ]
+ }
 }
