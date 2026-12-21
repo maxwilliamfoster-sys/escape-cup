@@ -13,8 +13,8 @@ State lives in the shared posting log (entries with series "homerun", in order),
 league and bounce-song posts, so the reconcile rewind replays it with no state file of its own.
 It never touches the cup bracket. Pure functions; nothing here touches the network.
 
-Switch: posting.json "homerun_alternate" (main.homerun_on). Off until the standings test is
-decided and Max has OK'd a sample.
+Switch: posting.json "homerun_alternate" (main.homerun_on). On since 2026-12-21, when Max asked for
+the changes most likely to lift views: it takes every other slot (main.next_series).
 """
 import random
 
@@ -82,7 +82,7 @@ def screen_lines(pos, winner):
         cta = "How far will they get? Comment below"
     return {"hook": f"CAN {home} BEAT\nEVERY COUNTRY?",
             "header": f"HOME NATION RUN #{pos['run']} · MATCH {pos['match']} OF {pos['total']}",
-            "standing": f"{home} WIN STREAK: {pos['streak']}",
+            "standing": f"{home} WIN STREAK: {pos['streak']}" if pos["streak"] else "ONE LOSS AND IT'S OVER",
             "result_line": result, "next_label": next_label, "next_line": next_line, "cta": cta}
 
 

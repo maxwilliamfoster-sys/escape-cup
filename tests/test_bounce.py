@@ -16,6 +16,7 @@ import tournament  # noqa: E402
 class BounceAlternationTests(unittest.TestCase):
     def setUp(self):
         self.patches = [mock.patch.object(main, "bounce_on", return_value=True),
+                        mock.patch.object(main, "homerun_on", return_value=False),    # with it on: test_homerun.py
                         mock.patch.object(main, "league_on", return_value=True)]
         for p in self.patches:
             p.start()

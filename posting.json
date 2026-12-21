@@ -3,7 +3,7 @@
  "kill_switch": true,
  "league_alternate": false,
  "bounce_alternate": true,
- "homerun_alternate": false,
+ "homerun_alternate": true,
  "day_slots_uk": [
   "08:00",
   "09:30",
@@ -14,8 +14,8 @@
   "17:00"
  ],
  "kill_switch_slots_uk": [
-  "09:00",
   "12:30",
+  "14:30",
   "16:30"
  ],
  "kill_switch_trip_views72": 375,

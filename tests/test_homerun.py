@@ -98,12 +98,12 @@ class CaptionTests(unittest.TestCase):
 
 
 class SeriesTests(unittest.TestCase):
-    def test_off_by_default_and_nothing_changes(self):
-        self.assertFalse(main.homerun_on())
-        with mock.patch.object(main, "bounce_on", return_value=True):
+    def test_switched_off_nothing_changes(self):
+        with mock.patch.object(main, "bounce_on", return_value=True), \
+                mock.patch.object(main, "homerun_on", return_value=False):
             self.assertEqual(main.next_series({"log": [{"series": "bounce"}]}), "cup")
 
-    def test_on_it_takes_every_other_cup_slot_and_cup_arms_still_alternate(self):
+    def test_on_it_takes_every_other_slot_and_cup_arms_still_alternate(self):
         with mock.patch.object(main, "bounce_on", return_value=True), \
                 mock.patch.object(main, "homerun_on", return_value=True):
             log, seq, arms = [{"edition": 1}], [], []
@@ -113,7 +113,7 @@ class SeriesTests(unittest.TestCase):
                 if s == "cup":
                     arms.append(main._cup_parity({"log": log}))
                 log.append({"edition": 1} if s == "cup" else {"series": s})
-        self.assertEqual(seq, ["bounce", "homerun", "bounce", "cup", "bounce", "homerun", "bounce", "cup"])
+        self.assertEqual(seq, ["homerun", "bounce", "homerun", "cup", "homerun", "bounce", "homerun", "cup"])
         self.assertEqual(arms, [1, 0])
 
     def test_seed_key_and_label(self):

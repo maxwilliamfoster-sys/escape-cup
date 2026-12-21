@@ -66,7 +66,7 @@ RAMP_SLOTS = [(19, 30)]
 # read from posting.json, which also holds the 4/day kill switch; this is the fallback.
 # The fallback when posting.json cannot be read. It was the 7-a-day list, so a broken file would have
 # more than doubled the posting rate, and the rate is the one thing proven to collapse this account's views.
-DEFAULT_DAY_SLOTS = [(9, 0), (12, 30), (16, 30)]
+DEFAULT_DAY_SLOTS = [(12, 30), (14, 30), (16, 30)]
 # Hard ceiling on posts a day (view-cap research, 2026-11-10). 10 a day took views from ~750 to ~30 within
 # a day, and the manual kill switch then took 10 days to be flipped. More than this needs a deliberate
 # "max_slots_per_day" in posting.json; nothing else can raise it.
@@ -748,7 +748,7 @@ def league_on(path=POSTING_CONFIG):
 
 
 def homerun_on(path=POSTING_CONFIG):
-    """posting.json "homerun_alternate": true -> the home nation run takes every other cup slot."""
+    """posting.json "homerun_alternate": true -> the home nation run takes every other slot."""
     try:
         with open(path, encoding="utf-8") as f:
             return json.load(f).get("homerun_alternate") is True
@@ -768,9 +768,16 @@ def _cup_or_run(log):
 def next_series(state):
     """'bounce', 'league', 'homerun' or 'cup' for the next post: bounce-song (if on) or the league
     (if on) alternates with the cup slots, so the next post is the opposite of the last one in the
-    log. The home nation run (if on) takes every other cup slot."""
+    log. With the home nation run on as well, it takes every other slot and the cup and bounce-song
+    share the rest: homerun, cup, homerun, bounce. (2026-12-21: since 3 Nov 15 of 21 cup matches with a
+    home nation or Ireland passed 1,500 views, against 13 of 81 without one and 0 of 10 bounce-song posts.)"""
     log = state.get("log", [])
     last = log[-1].get("series") if log else None
+    if bounce_on() and homerun_on():
+        if last != homerun.SERIES:
+            return homerun.SERIES
+        other = next((e.get("series") for e in reversed(log) if e.get("series") != homerun.SERIES), None)
+        return "cup" if other == bounce_song.SERIES else bounce_song.SERIES
     if bounce_on():
         return _cup_or_run(log) if last == bounce_song.SERIES else bounce_song.SERIES
     if league_on():
@@ -985,7 +992,7 @@ def build_passing_bounce(state):
 # Planned test escape-home-run (autopilot review 2026-12-06), built OFF 2026-12-13: every post
 # is one home nation against the next country on its list, with a win streak; the first loss
 # ends the run and the next home nation starts (homerun.py). Same match, rules and look as
-# the cup. Switch: posting.json "homerun_alternate" (off until Max OKs a sample).
+# the cup. Switch: posting.json "homerun_alternate" (on since 2026-12-21).
 HOMERUN_GATE_CONTEXT = GATE_CONTEXT + (
     " This is the 'home nation run' series: one home nation (England, Scotland, Wales or "
     "Ireland) plays every other country in turn. The white hook asks 'CAN <NATION> BEAT EVERY "
