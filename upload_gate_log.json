@@ -9130,6 +9130,116 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-21T22:39:27+00:00",
+   "platform": "tiktok",
+   "file": "hr01_m01_gbengco_137212084129.mp4",
+   "sha256": "d8cf322081ba38b97cc80e07b03d588e9e1ff678f6d72909b4a773df3a150e11",
+   "head": "England vs Colombia: match 1 of England's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.4,
+   "report": {
+    "seconds": 29.3,
+    "lufs": -16.6,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3583,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7109,
+     "predicted_tokens": 5045,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-21T22:41:31+00:00",
+   "platform": "tiktok",
+   "file": "bs_016_16014.mp4",
+   "sha256": "3267608bda9f72db4d1f7ff1c1557be8c351cd1a900d8af817c5fca051549f84",
+   "head": "Can this ball escape before \"Norman Manley\" restarts again? 🎧",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.483,
+   "report": {
+    "seconds": 11.38,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-21T22:43:54+00:00",
+   "platform": "tiktok",
+   "file": "hr02_m01_gbsctjp_161647698028.mp4",
+   "sha256": "c9b1b9fae58e980f22a8104619b2a2ef2fdca996375154a38fbffdb75bfbf162",
+   "head": "Can Scotland get past every country? Match 1: Scotland vs Japan",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.491,
+   "report": {
+    "seconds": 21.78,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }
