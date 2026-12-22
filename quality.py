@@ -47,6 +47,10 @@ BOUNCE_DURATION_RANGE = (10.0, 18.0)                # bounce_song.py: free 4.5-8
 # most power below 400 Hz and some above 2 kHz, so bounce_song.PHONE_EQ trims the bass and softens the top,
 # and these limits replace MIN_PHONE_PCT / MAX_HF_PCT for audio="song" (measured: 40-68% / under 4%).
 SONG_MIN_PHONE_PCT = 35.0
+SONG_DURATION_RANGE = (16.0, 20.5)                  # marble_song.py: last note 15.5-17 s + 2.2 s end card
+# Marble-song posts: TikTok plays the finished record itself, so its sound cannot be EQ'd. trending_songs.py only picks songs with
+# at most 7% above 2 kHz; these are the backstop.
+ATTACHED_MIN_PHONE_PCT, ATTACHED_MAX_HF_PCT = 8.0, 8.5
 SONG_MAX_HF_PCT = 4.0
 LEAGUE_FORBIDDEN = [r"premier\s*league", r"\bepl\b", r"#pl\b", r"#premierleague"]   # our own "Escape League" only (keeper.py IP note)
 BAIT = [r"\bfollow\b", r"\blike\s*(for|4)\s*like\b", r"\bl4l\b", r"\bf4f\b", r"\blike if\b",
@@ -104,7 +108,7 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
     """Returns (report, failures). match_seconds = length before the winner card.
     hook: "white" = the cup's white caption box, "gold" = the league's gold ribbon,
     "neon" = bounce-song's white hook text on black (its end card is ESCAPED! mid-screen).
-    audio: "taps" (soft hits over a music bed) or "song" (bounce-song: a real song, see SONG_*)."""
+    audio: "taps" (soft hits over a music bed), "song" (one of our own clips, see SONG_*) or "attached" (a TikTok song)."""
     rep, fail = {}, []
     info = probe(path)
     v = next((s for s in info["streams"] if s["codec_type"] == "video"), None)
@@ -178,7 +182,8 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
     hf, mid_band, phone = _audio_bands(path)
     rep.update(lufs=lufs, true_peak=tp, hf_pct=round(hf, 2), band_1_2k_pct=round(mid_band, 1),
                phone_pct=round(phone, 1))
-    min_phone, max_hf = (SONG_MIN_PHONE_PCT, SONG_MAX_HF_PCT) if audio == "song" else (MIN_PHONE_PCT, MAX_HF_PCT)
+    min_phone, max_hf = {"song": (SONG_MIN_PHONE_PCT, SONG_MAX_HF_PCT),
+                         "attached": (ATTACHED_MIN_PHONE_PCT, ATTACHED_MAX_HF_PCT)}.get(audio, (MIN_PHONE_PCT, MAX_HF_PCT))
     if phone < min_phone:
         fail.append(f"only {phone:.0f}% of the sound is above 400 Hz - near-silent on phone speakers")
     if not LUFS_RANGE[0] <= lufs <= LUFS_RANGE[1]:

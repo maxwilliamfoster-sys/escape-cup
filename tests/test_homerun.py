@@ -99,12 +99,12 @@ class CaptionTests(unittest.TestCase):
 
 class SeriesTests(unittest.TestCase):
     def test_switched_off_nothing_changes(self):
-        with mock.patch.object(main, "bounce_on", return_value=True), \
+        with mock.patch.object(main, "bounce_on", return_value=True), mock.patch.object(main, "song_on", return_value=False), \
                 mock.patch.object(main, "homerun_on", return_value=False):
             self.assertEqual(main.next_series({"log": [{"series": "bounce"}]}), "cup")
 
     def test_on_it_takes_every_other_slot_and_cup_arms_still_alternate(self):
-        with mock.patch.object(main, "bounce_on", return_value=True), \
+        with mock.patch.object(main, "bounce_on", return_value=True), mock.patch.object(main, "song_on", return_value=False), \
                 mock.patch.object(main, "homerun_on", return_value=True):
             log, seq, arms = [{"edition": 1}], [], []
             for _ in range(8):

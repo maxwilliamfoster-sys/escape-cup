@@ -43,6 +43,7 @@ import league_music
 import music
 import app_events
 import bounce_song
+import marble_song
 import homerun
 import notify
 import publish
@@ -52,6 +53,7 @@ import sim
 import upload_gate
 import teams
 import tiktok_sounds
+import trending_songs
 import tournament
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -527,7 +529,7 @@ def loop_for(slot, state):
         led, _, cfg = experiment_loop.load_repo(ROOT)
         # with the league alternating, arms alternate per cup post (slot parity would put
         # every cup post in one arm: cup posts land on every other slot)
-        alt = league_on() or bounce_on()
+        alt = league_on() or music_series()
         arm = ("control", "variant")[_cup_parity(state) if alt else _slot_parity(slot, state)]
         return experiment_loop.values_for_post(led, cfg, force_arm=arm)
     except Exception as e:
@@ -757,36 +759,45 @@ def homerun_on(path=POSTING_CONFIG):
         return False
 
 
+MUSIC_SERIES = (marble_song.SERIES, bounce_song.SERIES)      # they share one slot; "song" replaced "bounce" on 2026-12-22
+
+
+def music_series():
+    """The music series that is switched on: 'song', 'bounce' or None."""
+    return marble_song.SERIES if song_on() else bounce_song.SERIES if bounce_on() else None
+
+
 def _cup_or_run(log):
     """A cup slot: the cup, or (homerun on) the home nation run, taking turns between them."""
     if not homerun_on():
         return "cup"
     prev = next((e.get("series") for e in reversed(log)
-                 if e.get("series") not in (league.SERIES, bounce_song.SERIES)), None)
+                 if e.get("series") not in (league.SERIES, *MUSIC_SERIES)), None)
     return "cup" if prev == homerun.SERIES else homerun.SERIES
 
 
 def next_series(state):
-    """'bounce', 'league', 'homerun' or 'cup' for the next post: bounce-song (if on) or the league
-    (if on) alternates with the cup slots, so the next post is the opposite of the last one in the
-    log. With the home nation run on as well, it takes every other slot and the cup and bounce-song
-    share the rest: homerun, cup, homerun, bounce. (2026-12-21: since 3 Nov 15 of 21 cup matches with a
+    """'song' (or 'bounce'), 'league', 'homerun' or 'cup' for the next post: the music series (if on) or
+    the league (if on) alternates with the cup slots, so the next post is the opposite of the last one in
+    the log. With the home nation run on as well, it takes every other slot and the cup and the music
+    series share the rest: homerun, cup, homerun, song. (2026-12-21: since 3 Nov 15 of 21 cup matches with a
     home nation or Ireland passed 1,500 views, against 13 of 81 without one and 0 of 10 bounce-song posts.)"""
     log = state.get("log", [])
     last = log[-1].get("series") if log else None
-    if bounce_on() and homerun_on():
+    music = music_series()
+    if music and homerun_on():
         if last != homerun.SERIES:
             return homerun.SERIES
         other = next((e.get("series") for e in reversed(log) if e.get("series") != homerun.SERIES), None)
-        return "cup" if other == bounce_song.SERIES else bounce_song.SERIES
-    if bounce_on():
-        return _cup_or_run(log) if last == bounce_song.SERIES else bounce_song.SERIES
+        return "cup" if other in MUSIC_SERIES else music
+    if music:
+        return _cup_or_run(log) if last in MUSIC_SERIES else music
     if league_on():
         return _cup_or_run(log) if last == league.SERIES else league.SERIES
     return _cup_or_run(log)
 
 
-ALT_SERIES = (league.SERIES, bounce_song.SERIES, homerun.SERIES)    # series that take turns with the cup
+ALT_SERIES = (league.SERIES, *MUSIC_SERIES, homerun.SERIES)    # series that take turns with the cup
 
 
 def _cup_parity(state):
@@ -989,6 +1000,123 @@ def build_passing_bounce(state):
                                wide_tries=WIDE_TRIES_BOUNCE)
 
 
+# ------------------------------------------------------- Marble Song -----
+# Max, 2026-12-22: replaces bounce-song ("incorporates a song", "modern trending songs"). One country's marble falls down a
+# wall of chimes and hits one on every note of a trending TikTok song (marble_song.py, trending_songs.py, marble_gl.py).
+# TikTok plays the song (Zernio attaches it); the uploaded file only has the marble's soft taps. When no song can be
+# attached, one of the bot's own Creative Commons clips is used and the post goes through Buffer.
+# Switch: posting.json "song_alternate" (wins over "bounce_alternate").
+SONG_HOME = ("gb-sct", "gb-eng", "ie", "gb-wls")     # every other video: home nations do about 3x better here
+SONG_RECENT_COUNTRIES = 9
+SONG_GATE_CONTEXT = (
+    "Marble Song: physics simulation. A marble with one country's flag falls down a wall of coloured chimes and hits one "
+    "chime on every note of a real song; each chime lights up when it is hit and a counter shows notes hit out of the total. "
+    "White title at the top: 'CAN <COUNTRY> HIT EVERY NOTE?'. The song's title and artist are shown small near the bottom. "
+    "At the end the camera pulls back over the lit chimes and a card says 'PERFECT! WHICH COUNTRY NEXT?'. No narration. The "
+    "song is attached from TikTok's own commercial music library, or is a credited Creative Commons track.")
+SONG_HEADS = ['Can {C} hit every note of "{T}"? {F}', '"{T}" but a {C} marble has to hit every note {F}',
+              '{C} vs "{T}": one marble, every note {F}', 'One {C} marble plays "{T}" {F}',
+              '{F} {C} marble, {n} notes of "{T}". Can it hit them all?', 'Marble music: {C} takes on "{T}" {F}']
+SONG_SECONDS = ["{n} notes, one marble, real physics simulation 🔊", "Physics simulation: gravity and {n} bounces, sound on 🔊",
+                "Every bounce is a note, {n} in a row. Physics simulation, sound on 🔊"]
+SONG_TEASES = ["Which country should go next? 👇", "Which song and country next? 👇", "Name your country for the next one 👇"]
+SONG_TAGS = ["#marblemusic", "#physicssimulation"]
+
+
+def song_on(path=POSTING_CONFIG):
+    """posting.json "song_alternate": true -> marble-song posts take the music slot."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f).get("song_alternate") is True
+    except Exception:
+        return False
+
+
+def _song_log(state):
+    return [e for e in state.get("log", []) if e.get("series") == marble_song.SERIES]
+
+
+def song_country(done):
+    """Home nations in turn on every other video, big fanbases (not seen for a while) on the rest."""
+    n = len(done)
+    if n % 2 == 0:
+        return SONG_HOME[n // 2 % len(SONG_HOME)]
+    recent = {e.get("a") for e in done[-SONG_RECENT_COUNTRIES:]}
+    pool = sorted(teams.BIG_FANBASES - set(SONG_HOME) - quality.EXCLUDED_CODES)
+    fresh = [c for c in pool if c not in recent] or pool
+    return random.Random(f"song-country-{n}").choice(fresh)
+
+
+def make_song_caption(song, code, n, rng, avoid=()):
+    used = {a.strip().lower() for a in avoid}
+    heads = [h.format(C=teams.name(code), T=song["title"], F=teams.emoji(code), n=n) for h in SONG_HEADS]
+    heads = [h for h in heads if len(h) <= 110] or heads
+    head = rng.choice([h for h in heads if h.strip().lower() not in used] or heads)
+    second = rng.choice(SONG_SECONDS).format(n=n)
+    credit = (f"🎵 {song['title']} by {song['artist']}" if song["id"] else
+              f"Music: \"{song['title']}\" by {song['artist']} on SoundCloud, {song['licence']}")
+    tags = SONG_TAGS + [teams.hashtag(code), rng.choice(ROTATING_TAG)]
+    return f"{head}\n{second}\n{rng.choice(SONG_TEASES)}\n{credit}\n{' '.join(tags)}"
+
+
+def build_song(state, exclude_seeds=(), tries=None, attach=None):
+    """Render + gate the next marble-song video. attach: None = a TikTok song if one can be attached, False = our own music."""
+    import marble_gl
+    done = _song_log(state)
+    n, code = len(done) + 1, song_country(done)
+    seed = next(s for s in range(n * 1000 + 1, n * 1000 + 999) if s not in set(exclude_seeds))
+    work = os.path.join(WORK, "marble_song")
+    os.makedirs(work, exist_ok=True)
+    os.makedirs(OUT, exist_ok=True)
+    song = None
+    if attach or (attach is None and publish.can_attach()):
+        st = tiktok_sounds.load_state()
+        try:
+            song = trending_songs.pick(seed, work, render.ffmpeg_bin(), st)
+        except Exception as e:  # noqa: BLE001 - no song today is not a reason to miss the slot
+            print(f"[song] using our own music ({type(e).__name__}: {str(e)[:200]})")
+        if GATE_LEDGER:
+            tiktok_sounds.save_state(st)             # songs with words we don't want stay out
+    song = song or trending_songs.pick_own(seed, avoid=[e.get("song") for e in done[-BOUNCE_RECENT_SONGS:]])
+    notes = len(song["times"])
+    total = song["times"][-1][0] + marble_gl.END_S
+    fname = f"ms_{n:03d}_{code}_{seed}.mp4"
+    fields = dict(seed=seed, file=fname, winner=code, winner_name=teams.name(code), round=f"Marble Song {n}", theme="song", a=code,
+                  series=marble_song.SERIES, song=song["name"], notes=notes, n=n,
+                  tiktok_song=(tiktok_sounds.settings(song, total, 100), {"id": song["id"], "name": song["name"]}) if song["id"] else None)
+    used_heads = _recent_heads(state)
+    caption, cap_fail = _pick_caption(lambda g: make_song_caption(song, code, notes, g, used_heads), seed,
+                                      lambda c: _bounce_caption_failures(c, state))
+    if cap_fail:
+        return _caption_only(caption, cap_fail, **fields)
+    path = os.path.join(OUT, fname)
+    stereo = bounce_song.load_audio(song["file"], None if song["id"] else bounce_song.PHONE_EQ)[int(song["start"] * bounce_song.SR):]
+    both, taps = marble_song.soundtrack(stereo, song["times"], total, bounce_song.SR)
+    wav = os.path.join(work, "song.wav")
+    bounce_song.write_wav(both, wav)
+    bounce_song.write_wav(taps, path + ".marbles.wav")
+    theme = sorted(marble_gl.THEMES)[n % len(marble_gl.THEMES)]
+    scene = marble_gl.Scene(song["times"], song["route"], code, theme, song["lift"], seed)
+    try:
+        marble_gl.render_video(scene, {"hook": [f"CAN {teams.name(code).upper()} HIT", "EVERY NOTE?"], "code": code,
+                                       "song": f"{song['title']} - {song['artist']}", "card": ["PERFECT!", "WHICH COUNTRY NEXT?"]},
+                               render.normalize_audio(wav), path)
+    finally:
+        scene.close()
+    report, failures = quality.check_video(path, total - marble_gl.END_S, quality.SONG_DURATION_RANGE, hook="neon",
+                                           audio="attached" if song["id"] else "song")
+    failures += marble_song.problems(song["times"], song["route"])
+    verdict = gate(path, caption, state, quality.SONG_DURATION_RANGE, context=SONG_GATE_CONTEXT) if not failures else None
+    if verdict:
+        failures += verdict["failures"]
+    return {"path": path, "caption": caption, "report": report, "failures": failures, "gate": verdict, **fields}
+
+
+def build_passing_song(state, attach=None):
+    return _build_with_retries(state, f"song-{len(_song_log(state)) + 1}",
+                               lambda *a, **k: build_song(*a, attach=attach, **k))
+
+
 # ------------------------------------------------- Home nation run -----
 # Planned test escape-home-run (autopilot review 2026-12-06), built OFF 2026-12-13: every post
 # is one home nation against the next country on its list, with a win streak; the first loss
@@ -1051,6 +1179,8 @@ def seed_key(e):
         return f"league-{e['season']}-{e['md']}"
     if e.get("series") == bounce_song.SERIES:
         return f"bounce-{e['n']}"
+    if e.get("series") == marble_song.SERIES:
+        return f"song-{e['n']}"
     if e.get("series") == homerun.SERIES:
         return f"homerun-{e['run']}-{e['match']}"
     return f"{e.get('edition')}-{e.get('r')}-{e.get('m')}"
@@ -1075,6 +1205,8 @@ def label(e):
                 f"({keeper.name(e['a'])} v {keeper.name(e['b'])})")
     if e.get("series") == bounce_song.SERIES:
         return f"Bounce Song {e.get('n')} ({e.get('song')})"
+    if e.get("series") == marble_song.SERIES:
+        return f"Marble Song {e.get('n')}: {teams.name(e['a'])} ({e.get('song')})"
     if e.get("series") == homerun.SERIES:
         return f"Home nation run #{e.get('run')}: {teams.name(e['a'])} v {teams.name(e['b'])}"
     return f"{teams.name(e['a'])} v {teams.name(e['b'])}"
@@ -1268,7 +1400,7 @@ def post_now():
 
 
 def run(sample=False, local=False, royale=False, league_sample=False, bounce_sample=False,
-        homerun_sample=False):
+        homerun_sample=False, song_sample=False):
     global GATE_LEDGER
     state = tournament.load()
     if sample:
@@ -1280,12 +1412,14 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
             v = build_homerun(work)
         elif bounce_sample:
             v = build_bounce(work)
+        elif song_sample:
+            v = build_song(work, attach=bool(os.environ.get("GROQ_API_KEY")))
         elif league_sample:
             v = build_league(work)
         else:
             v = build_royale(work) if royale else build_one(work)
         print(json.dumps({k: v.get(k) for k in ("file", "round", "a", "b", "codes", "winner", "theme",
-                                                "drama", "results", "champion", "song", "restarts", "report",
+                                                "drama", "results", "champion", "song", "restarts", "notes", "report",
                                                 "failures")},
                          indent=1))
         print(v["caption"])
@@ -1315,6 +1449,11 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
             loop_vals, loop_arms = {}, {}
             apply_loop({})
             v, reasons = build_passing_bounce(state)
+        elif series == marble_song.SERIES:
+            # nor are the marble-song posts
+            loop_vals, loop_arms = {}, {}
+            apply_loop({})
+            v, reasons = build_passing_song(state)
         elif series == homerun.SERIES:
             # the home nation run is not in the cup's experiments either
             loop_vals, loop_arms = {}, {}
@@ -1353,6 +1492,17 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
         post = None
         if not queued and v.get("series") in tiktok_sounds.SERIES:
             post = publish.schedule_with_sound(v["path"], v["seed"], v["caption"], slot, WORK, render.ffmpeg_bin())
+        elif not queued and v.get("tiktok_song"):
+            post = publish.schedule_with_sound(v["path"], v["seed"], v["caption"], slot, WORK, render.ffmpeg_bin(), song=v["tiktok_song"])
+            if post is None:
+                # that song is only licensed when TikTok plays it, so Buffer gets a new video with our own music
+                v, reasons = build_passing_song(state, attach=False)
+                if v is None:
+                    tournament.save(state)
+                    _app("slot_missed", "warn", f"Escape Cup: {when} slot not filled yet", "\n".join(reasons)[:3000])
+                    notify.send(f"🛑 <b>Escape Cup: {when} not filled yet</b> - the next run (within 3h) retries it.\n"
+                                + html.escape("\n".join(reasons))[:3000])
+                    break
         if post is None:
             # queued: already scheduled, so schedule_tiktok reuses it
             url = None if queued else publish.host_video(v["path"], v["file"], protect=protect)
@@ -1378,6 +1528,8 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
                              results=v["results"], champion=v["champion"])
             elif v.get("series") == bounce_song.SERIES:
                 entry.update(series=bounce_song.SERIES, n=v["n"], song=v["song"], restarts=v["restarts"])
+            elif v.get("series") == marble_song.SERIES:
+                entry.update(series=marble_song.SERIES, n=v["n"], a=v["a"], song=v["song"], notes=v["notes"])
             elif v.get("series") == homerun.SERIES:
                 entry.update(series=homerun.SERIES, run=v["run"], match=v["match"], a=v["a"], b=v["b"])
             else:
@@ -1407,6 +1559,7 @@ def main():
     ap.add_argument("--royale", action="store_true", help="with --sample: an Escape Royale heat")
     ap.add_argument("--league", action="store_true", help="with --sample: the next Escape League matchday")
     ap.add_argument("--bounce", action="store_true", help="with --sample: the next bounce-song video")
+    ap.add_argument("--song", action="store_true", help="with --sample: the next marble-song video")
     ap.add_argument("--homerun", action="store_true", help="with --sample: the next home nation run match")
     ap.add_argument("--post-now", action="store_true",
                     help="publish the earliest pending post immediately and wait for TikTok")
@@ -1424,7 +1577,7 @@ def main():
             requeue_unpublished()
         else:
             run(sample=args.sample, local=args.local, royale=args.royale, league_sample=args.league,
-                bounce_sample=args.bounce, homerun_sample=args.homerun)
+                bounce_sample=args.bounce, homerun_sample=args.homerun, song_sample=args.song)
     except Exception as e:
         traceback.print_exc()
         if not args.local:

@@ -316,9 +316,21 @@ def schedule_tiktok(channel_id, video_url, caption, due_at, thumb_ms=2500, pendi
     return res["post"]
 
 
-def schedule_with_sound(path, seed, caption, due_at, workdir, ffmpeg):
+def can_attach():
+    """Can the next post carry a TikTok song? Asked before a marble-song video is built around one."""
+    if not zernio.on() or tiktok_sounds.switched_off(tiktok_sounds.load_state()):
+        return False
+    try:
+        return bool(zernio.target_account())
+    except zernio.ZernioError as e:
+        print(f"[sound] Zernio: {e}")
+        return False
+
+
+def schedule_with_sound(path, seed, caption, due_at, workdir, ffmpeg, song=None):
     """Schedule an approved match video on Zernio with a fitting TikTok sound. Returns {"id", "sound"}, or None when the
-    video should go through Buffer with its own music instead. Only raises if a post may exist that we cannot see."""
+    video should go through Buffer with its own music instead. Only raises if a post may exist that we cannot see.
+    song = (tiktokSettings, {"id", "name"}) when the video was made for that song (marble_song.py)."""
     if not zernio.on():
         return None
     st = tiktok_sounds.load_state()
@@ -332,7 +344,10 @@ def schedule_with_sound(path, seed, caption, due_at, workdir, ffmpeg):
         if not account:
             print("[sound] this TikTok account is not connected on Zernio")
             return None
-        copy, sound_settings, sound = tiktok_sounds.prepare(path, seed, workdir, ffmpeg, st)
+        if song:
+            (sound_settings, sound), copy = song, tiktok_sounds.marbles_copy(path, os.path.join(workdir, "taps_" + os.path.basename(path)), ffmpeg)
+        else:
+            copy, sound_settings, sound = tiktok_sounds.prepare(path, seed, workdir, ffmpeg, st)
         url = zernio.upload(copy)
     except Exception as e:  # noqa: BLE001 - nothing was created yet, so Buffer can take it
         print(f"[sound] keeping its own music ({type(e).__name__}: {str(e)[:200]})")
