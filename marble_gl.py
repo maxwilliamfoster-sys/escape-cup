@@ -132,9 +132,9 @@ void main() {
 }"""
 
 
-def _box():
-    """A rounded box as (normal, corner) pairs; the shader gives every chime its own size without stretching the corners."""
-    k = 4
+def _box(k=4):
+    """A rounded box as (normal, corner) pairs; the shader gives every chime its own size without stretching the corners.
+    k: steps per rounded edge (4 = 972 triangles, 1 = 108)."""
     a = [(-1 + i / k, -1) for i in range(k + 1)] + [(i / k, 1) for i in range(k + 1)]
     v, idx = [], []
     for ax in range(3):

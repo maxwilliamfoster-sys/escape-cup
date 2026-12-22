@@ -9,6 +9,7 @@ import math
 import os
 import random
 import subprocess
+import time
 
 import cairo
 import moderngl
@@ -249,8 +250,8 @@ class Scene:
         B = lambda a: c.buffer(a.tobytes())                                                                # noqa: E731
         self.p_box, self.p_table, self.p_ball, self.p_post = P(BOX_VS, BOX_FS), P(TABLE_VS, TABLE_FS), P(BALL_VS, BALL_FS), P(G.QUAD_VS, POST_FS)
         self.s_box, self.s_ball = P(BOX_VS), P(BALL_VS)
-        bv, bi = G._box()
-        sv, si = G._sphere(64, 40)
+        bv, bi = G._box(1)                                   # ~340 blocks: a plain bevel looks the same at this size and is 9x cheaper
+        sv, si = G._sphere(48, 32)
         bvb, bib, svb, sib, q = B(bv), B(bi), B(sv), B(si), B(np.array([-1, -1, 1, -1, -1, 1, 1, 1], "f4"))
         self.inst = c.buffer(reserve=1200 * 64, dynamic=True)
         self.v_box = c.vertex_array(self.p_box, [(bvb, "3f 3f", "n", "s"), (self.inst, "4f 4f 4f 4f/i", "i_pos", "i_size", "i_col", "i_rot")], bib)
@@ -616,6 +617,7 @@ def render_match(match, info, out_path, workdir, log=print):
     scene, words, flags = Scene(match, [info["a"], info["b"]], info.get("theme")), Words(), render.Flags()
     calls = render.score_callouts(match.events, [teams.name(info[k]) for k in ("a", "b")])
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    t0 = time.monotonic()
     for f in range(total):
         a = picture(scene, words, flags, info, calls, f / FPS)
         if loop and f == 0:
@@ -625,7 +627,7 @@ def render_match(match, info, out_path, workdir, log=print):
             a = (a * (1 - k) + first * k).astype(np.uint8)
         proc.stdin.write(a.tobytes())
         if f and f % 300 == 0:
-            log(f"[toybox] frame {f}/{total}")
+            log(f"[toybox] frame {f}/{total}, {f / (time.monotonic() - t0):.1f} a second")
     scene.close()
     proc.stdin.close()
     if proc.wait() != 0:
