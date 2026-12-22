@@ -53,13 +53,38 @@ class Fit(unittest.TestCase):
         start, _ = ts.best_start({"env": env}, 25, 18)
         self.assertAlmostEqual(start + 18, 30, delta=1)
 
+    def test_playful_songs_come_first_and_gloomy_or_unknown_ones_never(self):
+        def song(i, name="Sunny Side", **kw):
+            return {**sound(i, name, genres=("POP",), **kw), "countries": ["GB"], "trend": 0.2}
+        S = {s["id"]: s for s in (song("1"), song("2", "Rainy Grey"), song("3", "Party Time - Slowed"), song("4", "Mystery Tune"), song("5", "Big Swear"),
+                                  song("6", "Tiny Band"), song("7", "Too Slow", P=60 / 80), song("8", "Bouncy Castle"))}
+        known = {i: (600_000, i == "5") for i in S}
+        known["6"] = (1000, False)
+        got = ts.playful(S, 20, 14, now=NOW, known=known, mood=lambda songs: {"1": 8, "2": 3, "8": 10})
+        self.assertEqual([x[2]["id"] for x in got], ["8", "1"])
+        self.assertNotIn("3", [x[2]["id"] for x in ts.playful(S, 20, 14, now=NOW, known=known, mood=lambda s: {})])
+
+    def test_mood_scores_survive_a_bad_answer(self):
+        songs = [{"id": "a", "name": "A", "artist": "x"}, {"id": "b", "name": "B", "artist": "y"}]
+
+        def reply(text):
+            return mock.patch.object(ts.requests, "post", return_value=mock.Mock(json=lambda: {"choices": [{"message": {"content": text}}]}))
+        with mock.patch.dict(os.environ, {"GROQ_API_KEY": "test"}):
+            with reply('{"songs": {"1": ["funky", 9], "2": ["unknown", null], "7": ["x", 5]}}'):
+                self.assertEqual(ts.moods(songs), {"a": 9})
+            for bad in ("sorry", "{}", '{"songs": {"1": 4}}', '{"songs": []}'):
+                with reply(bad):
+                    self.assertEqual(ts.moods(songs), {}, bad)
+        with mock.patch.dict(os.environ, {"GROQ_API_KEY": ""}):
+            self.assertEqual(ts.moods(songs), {})
+
     def test_words(self):
         self.assertIsNone(ts.word_problem("dance with me tonight and never let go of it", "english"))
         self.assertIn("banned", ts.word_problem("shoot them", "english"))
         self.assertIn("cannot be checked", ts.word_problem("uno dos tres cuatro cinco seis siete", "spanish"))
 
     def test_the_sound_stays_under_the_marbles(self):
-        self.assertEqual(ts.volume(-18, -10), 16)               # -16 dB: 8 under the marbles
+        self.assertEqual(ts.volume(-18, -10), 28)               # -11 dB: 3 under the toy sounds
         self.assertEqual(ts.volume(-18, -40), ts.VOLUME[1])
         self.assertEqual(ts.volume(-40, -5), ts.VOLUME[0])
         s = ts.settings({"id": "9", "start": 12.0}, 25.5, 16)

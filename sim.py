@@ -1,20 +1,11 @@
 """
 Deterministic 2D physics for one Escape Cup match.
 
-Two balls start in the centre of N densely nested, rotating rings, each with one
-gap. When a ball pokes through the innermost live ring's gap, that ring SHATTERS
-and the ball scores it. When all 12 are gone, MOST RINGS WINS.
-
-Tie-break (2026-11-22): viewers called 6-6 endings unfair (the old rule gave the win
-to whoever broke the last ring, so 28% of posted matches ended level and 25% went to
-the ball with FEWER rings). Now a 6-6 goes to sudden death: both balls are put back
-in the centre inside one gold ring, a short pause, and the first ball out wins (7-6).
-
-v2 (2026-10-01): 6 thick rings with tiny balls lost viewers at 0:01 (avg watch
-6-8s, <2% completion). The format that wins on TikTok is many thin rings
-filling the screen with a ring popping every second or so - so 12 rings, a
-ring breaks the instant a ball enters its gap (needed anyway: with dense rings
-a ball can never fully clear one before touching the next).
+Two balls start in the centre of N nested, rotating rings, each with one gap. When a ball
+pokes through the innermost live ring's gap, that ring breaks and the ball scores it.
+FIRST TO WIN_AT RINGS WINS (2026-12-22, with the toy-box look in match_gl.py): 9 chunky rings,
+5 needed, so a match can't end level and always ends on the deciding break. Before that it was
+12 thin rings, most rings wins, with a sudden-death tie-break at 6-6.
 
 Nothing is scripted: the same seed replays the same match exactly. The director
 only chooses WHICH seed to publish (see director.py).
@@ -28,14 +19,17 @@ from dataclasses import dataclass, field
 
 # Arena geometry (pixels, in the 1080x1920 frame)
 CX, CY = 540.0, 930.0
-N_RINGS = 12
-INNER_R, OUTER_R = 110.0, 470.0
+N_RINGS = 9
+WIN_AT = 5                        # first to this many; N_RINGS = 2 * WIN_AT - 1, so never level
+INNER_R, OUTER_R = 150.0, 470.0
 RING_RADII = [INNER_R + (OUTER_R - INNER_R) * i / (N_RINGS - 1) for i in range(N_RINGS)]
-RING_THICK = 6.0
-BALL_R = 34.0                     # 2026-11-02: r22 flags were unreadable white dots on a phone; 12 rings keep the gaps passable
-GAP_DEG = 40.0                    # every ring's gap is the same ANGLE: a wedge, like the
-FINAL_GAP_SCALE = 0.75            # top ball-escape videos; the last ring's gap is narrower
-TWIST = (0.10, 0.30)              # per-ring phase offset (rad) -> a spiral of gaps
+RING_THICK = 14.0
+BALL_R = 50.0                     # big enough to read the flag and the eyes on a phone
+GAP_DEG = 40.0                    # a gap is at least this ANGLE ...
+GAP_WIDTH = 155.0                 # ... and at least this wide (px), so a ball fits the inner rings too
+FINAL_GAP_SCALE = 0.75            # royale only: its last ring's gap is narrower
+TWIST = (0.20, 0.50)              # per-ring phase offset (rad) -> a spiral of gaps
+ROYALE_TWIST, ROYALE_THICK = (0.10, 0.30), 6.0
 BREAK_DEPTH = 0.35 * BALL_R       # how far into the gap a ball must poke to break the ring
 
 GRAVITY = 820.0
@@ -45,12 +39,7 @@ MAX_SPEED = 1350.0
 FPS = 60
 SUBSTEPS = 6
 DT = 1.0 / (FPS * SUBSTEPS)
-MAX_SECONDS = 60.0
-
-# Sudden-death tie-break (1v1 only): one gold ring, a pause for the "TIE-BREAK" banner.
-TB_RADIUS = 230.0
-TB_GAP_DEG = 36.0
-TIE_PAUSE = 1.0                   # s the balls wait in the centre before sudden death starts
+MAX_SECONDS = 40.0
 
 
 @dataclass
@@ -107,7 +96,7 @@ def _wrap(a):
     return (a + math.pi) % (2 * math.pi) - math.pi
 
 
-def _make_rings(rng, radii=None, gap_deg=None):
+def _make_rings(rng, radii=None, gap_deg=None, royale=False):
     """All rings spin together with a per-ring phase twist, so the gaps form a
     rotating spiral wedge. A ball that finds the wedge can break several rings
     in a row - the combo moments that make this genre satisfying."""
@@ -116,10 +105,13 @@ def _make_rings(rng, radii=None, gap_deg=None):
     rings = []
     direction = rng.choice([-1, 1])
     omega = direction * rng.uniform(0.7, 1.2)
-    twist = rng.choice([-1, 1]) * rng.uniform(*TWIST)
+    twist = rng.choice([-1, 1]) * rng.uniform(*(ROYALE_TWIST if royale else TWIST))
     start = rng.uniform(-math.pi, math.pi)
     for i, r in enumerate(radii):
-        gap = math.radians(gap_deg) * (FINAL_GAP_SCALE if i == len(radii) - 1 else 1.0)
+        if royale:
+            gap = math.radians(gap_deg) * (FINAL_GAP_SCALE if i == len(radii) - 1 else 1.0)
+        else:
+            gap = max(math.radians(gap_deg), 2 * math.asin(GAP_WIDTH / 2 / r))
         rings.append(Ring(r, gap / 2, _wrap(start + i * twist), omega))
     return rings
 
@@ -136,7 +128,7 @@ def _closest_on_ring(ring, bx, by):
 
 
 def simulate(seed, record=True, n_balls=2, ball_r=None, n_rings=None, inner_r=None,
-             outer_r=None, gap_deg=None):
+             outer_r=None, gap_deg=None, max_s=MAX_SECONDS):
     """One match. Defaults are the 1v1 Escape Cup; pass **ROYALE for the many-country heat."""
     rng = random.Random(seed)
     ball_r = ball_r or BALL_R
@@ -145,14 +137,14 @@ def simulate(seed, record=True, n_balls=2, ball_r=None, n_rings=None, inner_r=No
     outer_r = outer_r or OUTER_R
     radii = [inner_r + (outer_r - inner_r) * i / (n_rings - 1) for i in range(n_rings)]
     spacing = radii[1] - radii[0]
-    rings = _make_rings(rng, radii, gap_deg)
+    rings = _make_rings(rng, radii, gap_deg, royale=n_balls > 2)
     balls = []
     if n_balls == 2:
         for i in range(2):
             ang = rng.uniform(0, 2 * math.pi)
             spd = rng.uniform(520, 700)
             side = -1 if i == 0 else 1
-            balls.append(Ball(CX + side * 30, CY - 15 + rng.uniform(-6, 6),
+            balls.append(Ball(CX + side * (ball_r + 5), CY - 15 + rng.uniform(-6, 6),
                               math.cos(ang) * spd, math.sin(ang) * spd))
     else:                                     # a loose rosette inside the innermost ring
         for i in range(n_balls):
@@ -165,42 +157,29 @@ def simulate(seed, record=True, n_balls=2, ball_r=None, n_rings=None, inner_r=No
             balls.append(Ball(CX + math.cos(a0) * rad, CY + math.sin(a0) * rad,
                               math.cos(ang) * spd, math.sin(ang) * spd))
 
-    tb_index = None
-    if n_balls == 2:
-        # the tie-break ring exists from frame 0 but stays dead (and still) unless it's 6-6;
-        # its angle and spin are drawn only at the tie, so every seed's main match is unchanged
-        tb_index = len(rings)
-        rings.append(Ring(TB_RADIUS, math.radians(TB_GAP_DEG) / 2, 0.0, 0.0, alive=False))
     m = Match(seed=seed, rings=[Ring(r.radius, r.gap_half, r.angle, r.omega, r.alive) for r in rings],
               breaks=[0] * n_balls, ball_r=ball_r, n_balls=n_balls)
     t = 0.0
-    resume_t = -1.0                           # balls are frozen until this time (tie-break pause)
-    reach = ball_r + RING_THICK / 2
+    reach = ball_r + (RING_THICK if n_balls == 2 else ROYALE_THICK) / 2
     # a ring breaks once a ball is far enough into its gap; with dense rings the next ring
     # out would push the ball back before 0.35*r, so never require more than it can reach
     break_depth = max(0.35 * ball_r, reach - spacing + 2.0)
     last = n_rings - 1
     current = 0                               # index of the innermost live ring
-    while t < MAX_SECONDS and m.winner < 0:
+    while t < max_s and m.winner < 0:
         for _ in range(SUBSTEPS):
             t += DT
             for ring in rings:
                 ring.angle = _wrap(ring.angle + ring.omega * DT)
-            if t < resume_t:
-                continue                      # tie-break pause: the balls wait in the centre
             for i, b in enumerate(balls):
                 b.vy += GRAVITY * DT
                 b.x += b.vx * DT
                 b.y += b.vy * DT
                 # only rings within `reach` of the ball's radius can touch it (exact cull)
                 d0 = math.hypot(b.x - CX, b.y - CY)
-                if current > last:                    # sudden death: only the gold ring
-                    ks = (current,)
-                else:
-                    lo = max(current, int((d0 - reach - inner_r) // spacing))
-                    hi = min(last, int((d0 + reach - inner_r) // spacing) + 1)
-                    ks = range(lo, hi + 1)
-                for k in ks:
+                lo = max(current, int((d0 - reach - inner_r) // spacing))
+                hi = min(last, int((d0 + reach - inner_r) // spacing) + 1)
+                for k in range(lo, hi + 1):
                     ring = rings[k]
                     qx, qy = _closest_on_ring(ring, b.x, b.y)
                     nx, ny = b.x - qx, b.y - qy
@@ -260,18 +239,10 @@ def simulate(seed, record=True, n_balls=2, ball_r=None, n_rings=None, inner_r=No
                     ring.alive = False
                     m.breaks[i] += 1
                     m.events.append(Event(t, "break", i, current, b.x, b.y))
-                    if current == last and tb_index is not None and m.breaks[0] == m.breaks[1]:
-                        _start_tiebreak(rng, m, t, rings[tb_index], balls)
-                        resume_t = t + TIE_PAUSE
-                        current = tb_index
-                        break
-                    if current == last or current == tb_index:
-                        # 1v1: most rings wins (the tie-break ring makes it 7-6); royale: last ring
-                        w = i if tb_index is None else max(range(2), key=lambda j: m.breaks[j])
-                        wb = balls[w]
-                        m.winner = w
+                    if m.breaks[i] == WIN_AT if n_balls == 2 else current == last:
+                        m.winner = i                  # 1v1: first to WIN_AT; royale: breaks the last ring
                         m.duration = t
-                        m.events.append(Event(t, "win", w, current, wb.x, wb.y))
+                        m.events.append(Event(t, "win", i, current, b.x, b.y))
                     current += 1
                     break
             if m.winner >= 0:
@@ -284,24 +255,6 @@ def simulate(seed, record=True, n_balls=2, ball_r=None, n_rings=None, inner_r=No
     return m
 
 
-def _start_tiebreak(rng, m, t, tb, balls):
-    """6-6: light the gold ring and put both balls back where a match starts."""
-    m.events.append(Event(t, "tie", -1, -1, CX, CY))
-    tb.alive = True
-    tb.angle = rng.uniform(-math.pi, math.pi)
-    tb.omega = rng.choice([-1, 1]) * rng.uniform(0.8, 1.2)
-    for i, b in enumerate(balls):
-        ang = rng.uniform(0, 2 * math.pi)
-        spd = rng.uniform(520, 700)
-        b.x, b.y = CX + (-1 if i == 0 else 1) * 30, CY - 15 + rng.uniform(-6, 6)
-        b.vx, b.vy = math.cos(ang) * spd, math.sin(ang) * spd
-
-
-def tie_time(m):
-    """When the match went to the tie-break, or None."""
-    return next((e.t for e in m.events if e.kind == "tie"), None)
-
-
 def standings(m):
     """Podium order: the winner first, then by rings broken (tie: broke a ring most recently)."""
     last_t = {}
@@ -312,14 +265,12 @@ def standings(m):
 
 
 def drama(m):
-    """Summarise a match for the director. The pacing numbers cover the main rings only;
-    "tiebreak" is how long sudden death took after the pause (None = no tie-break)."""
-    tie_t = tie_time(m)
-    main = [e for e in m.events if e.kind == "break" and (tie_t is None or e.t <= tie_t)]
+    """Summarise a match for the director."""
+    main = [e for e in m.events if e.kind == "break"]
     breakers = [e.ball for e in main]
     if m.n_balls == 2:
         swaps = sum(1 for a, b in zip(breakers, breakers[1:]) if a != b)
-        # score line after the second-to-last ring: close = both on similar counts
+        # score line before the deciding ring: close = both on similar counts
         pre = [breakers[:-1].count(0), breakers[:-1].count(1)] if breakers else [0, 0]
     else:
         # lead changes in the running ring count; "pre" = top two counts before the last ring
@@ -337,8 +288,7 @@ def drama(m):
     final_wait = waits[-1] if waits else 0.0             # tension on the last ring
     return {"winner": m.winner, "duration": round(m.duration, 2), "breaks": m.breaks,
             "swaps": swaps, "pre_final": pre, "longest_wait": round(longest_wait, 1),
-            "final_wait": round(final_wait, 1), "first_break": round(times[0], 2) if times else 99.0,
-            "tiebreak": round(m.duration - tie_t - TIE_PAUSE, 2) if tie_t is not None and m.winner >= 0 else None}
+            "final_wait": round(final_wait, 1), "first_break": round(times[0], 2) if times else 99.0}
 
 
 if __name__ == "__main__":

@@ -181,9 +181,9 @@ def title_race(state, new_champion=None, top=3):
     if new_champion:
         titles[new_champion] = titles.get(new_champion, 0) + 1
     if not titles:
-        return "FIRST TITLE UP FOR GRABS"
+        return "First title up for grabs"
     best = sorted(titles.items(), key=lambda kv: -kv[1])[:top]
-    return "TITLES: " + "  ·  ".join(f"{teams.name(c).upper()} {n}" for c, n in best)
+    return "Titles: " + "  ·  ".join(f"{teams.name(c)} {n}" for c, n in best)
 
 
 def reigning(state):
@@ -195,7 +195,7 @@ def reigning(state):
 def road_line(size):
     """Wins the winner of a round of this many matches still needs. None after the Final."""
     left = {16: 4, 8: 3, 4: 2, 2: 1}.get(size)
-    return f"{left} WIN{'S' if left > 1 else ''} FROM THE TROPHY" if left else None
+    return f"{left} win{'s' if left > 1 else ''} from the trophy" if left else None
 
 
 def preview_after(state, r, m, winner):
