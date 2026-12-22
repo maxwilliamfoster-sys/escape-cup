@@ -118,17 +118,19 @@ def collect(client=None):
         league = e.get("series") == "league"         # Escape League matchday (league.py, 2026-11-26)
         bounce = e.get("series") == "bounce"         # bounce-song post (bounce_song.py, 2026-12-11)
         homerun = e.get("series") == "homerun"       # home nation run (homerun.py, built 2026-12-13)
-        key = "" if royale or league or bounce or homerun else f"{e['a']}-{e['b']}"
+        song = e.get("series") == "song"             # one marble, every note of a trending song (marble_song.py, 2026-12-22)
+        key = "" if royale or league or bounce or song or homerun else f"{e['a']}-{e['b']}"
         rec = data["posts"].setdefault(post["id"], {})
         rec.update({
             "match": (f"royale {e['heat']}" if royale else
                       f"bounce song {e.get('n')} {e.get('song')}" if bounce else
+                      f"marble song {e.get('n')} {e['a']} {e.get('song')}" if song else
                       f"league s{e.get('season')} md{e.get('md')} {e['a']} v {e['b']}" if league else
                       f"home run {e.get('run')} m{e.get('match')} {e['a']} v {e['b']}" if homerun else
                       f"{e['a']} v {e['b']}"),
             "variant": ("royale" if royale else "league" if league else "bounce" if bounce else
-                        "homerun" if homerun else "cup"),
-            "edition": e["edition"], "round": None if royale or league or bounce or homerun else e["r"],
+                        "song" if song else "homerun" if homerun else "cup"),
+            "edition": e["edition"], "round": None if royale or league or bounce or song or homerun else e["r"],
             "due": e.get("due"), "theme": e.get("theme"), "seed": e.get("seed"),
             "format": "v2" if (e.get("due") or "") >= V2_FROM else "v1",
             "length": e.get("length") or rec.get("length") or BACKFILL_LEN.get(key),

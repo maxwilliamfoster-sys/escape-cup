@@ -1,4 +1,5 @@
 numpy==2.4.6
 pillow==13.0.0
+moderngl==5.13.0
 pycairo==1.29.2
 requests==2.34.2

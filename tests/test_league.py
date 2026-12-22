@@ -84,7 +84,7 @@ class AlternationTests(unittest.TestCase):
         import main
         self.main = main
         self.on = mock.patch.object(main, "league_on", return_value=True)
-        self.off = mock.patch.object(main, "bounce_on", return_value=False)   # bounce wins when on (test_bounce.py)
+        self.off = mock.patch.object(main, "music_series", return_value=None)   # they win when on (test_bounce.py)
         self.no_run = mock.patch.object(main, "homerun_on", return_value=False)
         self.on.start()
         self.off.start()

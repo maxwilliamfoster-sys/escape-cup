@@ -1,4 +1,4 @@
-"""Bounce Song (sample format, 2026-12-11).
+"""Bounce Song (2026-12-11 to 22 Dec 2026; marble_song.py replaced it: 13 posts, none above 789 views). Its song loading is still used.
 
 A ball is trapped inside ~200 thin neon rings. Every time it bounces, the song restarts
 from the top (quietly). Each hit chips a jagged crater out of the rings; once the ball has
@@ -258,6 +258,11 @@ def ranked_songs():
             ranked.append((score, f, t, phone, hf))
     ranked.sort(reverse=True)
     return ranked
+
+
+def song_credits():
+    with open(os.path.join(ROOT, "assets", "music", "credits.json"), encoding="utf-8") as fh:
+        return json.load(fh)
 
 
 def pick_song(seed, avoid=()):

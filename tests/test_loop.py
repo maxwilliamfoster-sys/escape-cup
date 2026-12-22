@@ -144,7 +144,7 @@ class TestRenderSide(unittest.TestCase):
         # league_alternate) arms go by cup-post parity instead (tests/test_league.py)
         with mock.patch.object(el, "load_repo", return_value=(led, {}, {"values": {}})), \
                 mock.patch.object(main, "league_on", return_value=False), \
-                mock.patch.object(main, "bounce_on", return_value=False):
+                mock.patch.object(main, "music_series", return_value=None):
             for day in range(20, 24):
                 d = datetime(2026, 10, day).date()
                 for h, mi in main.slots_for_day(d, main.first_post_day(state, d)):
