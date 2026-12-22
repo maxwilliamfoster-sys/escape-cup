@@ -8442,10 +8442,32 @@
    "m": 2,
    "a": "br",
    "b": "jp"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-sct",
+   "seed": 73343247020,
+   "theme": "oak",
+   "due": "2026-12-23T14:30:00+00:00",
+   "buffer_id": "z:6b2ad343d560c5d25e110341",
+   "status": "scheduled",
+   "file": "hr02_m02_gbsctuy_73343247020.mp4",
+   "length": 21.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "b71c4e322308607a0c3a37449ff098e4674db5cdc84366b04fa5727e832b9ddc",
+    "checked_at": "2026-12-22T19:43:37+00:00"
+   },
+   "sound": "Hiatus Kaiyote - Red Room",
+   "series": "homerun",
+   "run": 2,
+   "match": 2,
+   "a": "gb-sct",
+   "b": "uy"
   }
  ],
  "recent_captions": [
-  "Which country breaks more rings? Croatia 🇭🇷 vs Argentina 🇦🇷 ball escape\nEscape Cup 7, Round of 32\nComing next: Canada vs Nigeria. Who takes it? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #croatia #argentina",
   "Tottenham or Man Utd? First club to 3 goals ⚽\nEscape League season 2 · matchday 7 of 10 · table at the end\nNext up: Bournemouth vs Chelsea - who's your pick? 👇\n#escapeleague #football #simulation #tottenham #manutd",
   "Canada 🇨🇦 vs Nigeria 🇳🇬 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nComing next: Australia vs Senegal. Who takes it? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #canada #nigeria",
   "Bournemouth v Chelsea: first to 3 goals in the Escape League\nEscape League season 2 · matchday 8 of 10 · table at the end\nComing next: Chelsea vs Man Utd. Who takes it? 👇\n#escapeleague #football #simulation #bournemouth #chelsea",
@@ -8484,7 +8506,8 @@
   "England vs Colombia: match 1 of England's run against every country\nMatch 1 of England's run · one loss and it's over · ball escape physics simulation\nHow far will England get? Comment your guess 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #colombia",
   "Can this ball escape before \"Norman Manley\" restarts again? 🎧\nThe song restarted 16 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Can Scotland get past every country? Match 1: Scotland vs Japan\nMatch 1 of Scotland's run · one loss and it's over · ball escape physics simulation\nWhich country ends Scotland's run? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #japan",
-  "Brazil 🇧🇷 vs Japan 🇯🇵 - which country breaks the most escape rings?\nRound of 16 of Escape Cup 7 🏆\nNext up: Italy vs Vietnam - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #japan"
+  "Brazil 🇧🇷 vs Japan 🇯🇵 - which country breaks the most escape rings?\nRound of 16 of Escape Cup 7 🏆\nNext up: Italy vs Vietnam - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #japan",
+  "Home nation run: Scotland vs Uruguay, match 2. How far can Scotland go?\nStreak so far: 1 · one loss and Scotland's run is over · physics simulation\nWales goes next when this run ends. Who gets further? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #uruguay"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
