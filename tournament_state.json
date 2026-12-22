@@ -169,11 +169,11 @@
    {
     "a": "br",
     "b": "jp",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "br",
+    "seed": 233432245003,
+    "melody": "ocean",
+    "posted": "2026-12-23T12:30:00+00:00",
+    "buffer_id": "z:6b2aafd580e3449fc1c8eec1"
    },
    {
     "a": "it",
@@ -232,7 +232,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "br",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 204,
+ "posts": 205,
  "log": [
   {
    "edition": 1,
@@ -8381,7 +8381,7 @@
    "theme": "bounce",
    "due": "2026-12-22T14:30:00+00:00",
    "buffer_id": "6b29ab71715798936f831692",
-   "status": "scheduled",
+   "status": "published",
    "file": "bs_016_16014.mp4",
    "length": 11.4,
    "loop": {},
@@ -8393,7 +8393,8 @@
    "series": "bounce",
    "n": 16,
    "song": "cupcakes_norman_manley_a.mp3",
-   "restarts": 16
+   "restarts": 16,
+   "link": "https://tiktok.com/@5lmvill/video/7722135960971988257"
   },
   {
    "edition": 7,
@@ -8402,7 +8403,7 @@
    "theme": "neon",
    "due": "2026-12-22T16:30:00+00:00",
    "buffer_id": "6b29ac0ddf84f6ddc5ea92da",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr02_m01_gbsctjp_161647698028.mp4",
    "length": 21.8,
    "loop": {},
@@ -8415,11 +8416,35 @@
    "run": 2,
    "match": 1,
    "a": "gb-sct",
+   "b": "jp",
+   "link": "https://tiktok.com/@5lmvill/video/7722166800015707425"
+  },
+  {
+   "edition": 7,
+   "winner": "br",
+   "seed": 233432245003,
+   "theme": "ocean",
+   "due": "2026-12-23T12:30:00+00:00",
+   "buffer_id": "z:6b2aafd580e3449fc1c8eec1",
+   "status": "scheduled",
+   "file": "ec07_r1_m02_233432245003.mp4",
+   "length": 16.8,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "8ff9cb7ee87fcc34004d8c0d3ce5ac6490d3f2e79e748c87cc3cf7090d0e3878",
+    "checked_at": "2026-12-22T17:13:40+00:00"
+   },
+   "sound": "Ti - Be My Only Love",
+   "r": 1,
+   "m": 2,
+   "a": "br",
    "b": "jp"
   }
  ],
  "recent_captions": [
-  "Man Utd v Hull City: first to 3 goals in the Escape League\nEscape League season 2 · matchday 6 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #oddlysatisfying #manutd #hullcity",
   "Which country breaks more rings? Croatia 🇭🇷 vs Argentina 🇦🇷 ball escape\nEscape Cup 7, Round of 32\nComing next: Canada vs Nigeria. Who takes it? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #croatia #argentina",
   "Tottenham or Man Utd? First club to 3 goals ⚽\nEscape League season 2 · matchday 7 of 10 · table at the end\nNext up: Bournemouth vs Chelsea - who's your pick? 👇\n#escapeleague #football #simulation #tottenham #manutd",
   "Canada 🇨🇦 vs Nigeria 🇳🇬 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nComing next: Australia vs Senegal. Who takes it? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #canada #nigeria",
@@ -8458,9 +8483,9 @@
   "Australia 🇦🇺 or Turkey 🇹🇷? Physics decides which country breaks more rings\nRound of 16 of Escape Cup 7 🏆\nBrazil vs Japan is next - who are you backing? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #australia #turkey",
   "England vs Colombia: match 1 of England's run against every country\nMatch 1 of England's run · one loss and it's over · ball escape physics simulation\nHow far will England get? Comment your guess 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #colombia",
   "Can this ball escape before \"Norman Manley\" restarts again? 🎧\nThe song restarted 16 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Can Scotland get past every country? Match 1: Scotland vs Japan\nMatch 1 of Scotland's run · one loss and it's over · ball escape physics simulation\nWhich country ends Scotland's run? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #japan"
+  "Can Scotland get past every country? Match 1: Scotland vs Japan\nMatch 1 of Scotland's run · one loss and it's over · ball escape physics simulation\nWhich country ends Scotland's run? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #japan",
+  "Brazil 🇧🇷 vs Japan 🇯🇵 - which country breaks the most escape rings?\nRound of 16 of Escape Cup 7 🏆\nNext up: Italy vs Vietnam - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #japan"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {}
 }

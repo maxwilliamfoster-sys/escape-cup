@@ -9240,6 +9240,50 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-22T17:13:40+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r1_m02_233432245003.mp4",
+   "sha256": "8ff9cb7ee87fcc34004d8c0d3ce5ac6490d3f2e79e748c87cc3cf7090d0e3878",
+   "head": "Brazil 🇧🇷 vs Japan 🇯🇵 - which country breaks the most escape rings?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "QC true_peak (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.592,
+   "report": {
+    "seconds": 16.82,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3518,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7035,
+     "predicted_tokens": 4973,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
