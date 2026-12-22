@@ -24,6 +24,7 @@ import buffer_client
 import growth_stats
 import publish
 import tournament
+import zernio
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(ROOT, "analytics.json")
@@ -98,6 +99,12 @@ def collect(client=None):
         sent = {p["id"]: p for p in client.sent_posts(org, channel, first=100, max_pages=SENT_PAGES)}
     finally:
         _log_quota(client)
+    if zernio.on() and any(str(e.get("buffer_id")).startswith(zernio.PREFIX) for e in state.get("log", [])):
+        try:                                   # the posts with a TikTok sound
+            account = zernio.target_account()
+            sent.update(zernio.sent_posts(account) if account else {})
+        except zernio.ZernioError as e:
+            print(f"Zernio numbers skipped ({e})")
     for e in state.get("log", []):
         if e.get("status") != "published" or not e.get("buffer_id"):
             continue
@@ -127,6 +134,7 @@ def collect(client=None):
             "length": e.get("length") or rec.get("length") or BACKFILL_LEN.get(key),
             "link": post.get("externalLink") or e.get("link"),
             "caption": (post.get("text") or "").split("\n")[0][:120],
+            "sound": e.get("sound"),                          # the TikTok sound's name; None = our own music
             "loop": e.get("loop") or rec.get("loop") or {},   # experiment-loop arms
         })
         snap = {"at": now, "metrics_updated": post.get("metricsUpdatedAt"), **m}

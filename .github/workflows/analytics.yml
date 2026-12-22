@@ -39,6 +39,7 @@ jobs:
           # analytics.collect now looks the channel up (buffer_client.find_channel); pin it
           # to the same channel post.yml posts to, as the Buffer account holds 2 TikToks
           BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}   # numbers of the posts with a TikTok sound
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           APP_URL: https://bot-hq.maxwilliamfoster.workers.dev

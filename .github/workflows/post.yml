@@ -53,6 +53,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}   # TikTok sounds on match videos (optional: without it all posts use Buffer)
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           APP_URL: https://bot-hq.maxwilliamfoster.workers.dev
@@ -77,6 +78,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add tournament_state.json
           if [ -f upload_gate_log.json ]; then git add upload_gate_log.json; fi
+          if [ -f sound_state.json ]; then git add sound_state.json; fi
           git diff --staged --quiet && exit 0
           git commit -m "state: $(date -u +%Y-%m-%dT%H:%M)"
           # analytics.yml also pushes to main; a rejected push used to be hidden by

@@ -51,6 +51,7 @@ import render
 import sim
 import upload_gate
 import teams
+import tiktok_sounds
 import tournament
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -1236,7 +1237,7 @@ def post_now():
     caption) and wait for TikTok to confirm it - an end-to-end test of auto-posting."""
     state = tournament.load()
     org, channel = publish.tiktok_channel()
-    pending = {p["id"]: p for p in publish.pending_posts(org, channel)}
+    pending = {p["id"]: p for p in publish.buffer_pending(org, channel)}     # sound posts have no hosted copy to re-send
     idx = next((i for i, e in enumerate(state.get("log", [])) if e.get("buffer_id") in pending), None)
     if idx is None:
         raise RuntimeError("no pending Escape Cup post in Buffer to publish")
@@ -1348,11 +1349,14 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
             break
         protect = {e.get("file") for e in state.get("log", []) if e.get("status") == "scheduled"}
         pending_now = publish.pending_posts(org, channel)
-        if any((p.get("text") or "").strip() == v["caption"].strip() for p in pending_now):
-            url = None                                    # already in Buffer: schedule_tiktok reuses it
-        else:
-            url = publish.host_video(v["path"], v["file"], protect=protect)
-        post = publish.schedule_tiktok(channel, url, v["caption"], slot, pending=pending_now)
+        queued = any(publish.bare(p.get("text")) == publish.bare(v["caption"]) for p in pending_now)
+        post = None
+        if not queued and v.get("series") in tiktok_sounds.SERIES:
+            post = publish.schedule_with_sound(v["path"], v["seed"], v["caption"], slot, WORK, render.ffmpeg_bin())
+        if post is None:
+            # queued: already scheduled, so schedule_tiktok reuses it
+            url = None if queued else publish.host_video(v["path"], v["file"], protect=protect)
+            post = publish.schedule_tiktok(channel, url, v["caption"], slot, pending=pending_now)
         if post.get("reused") and post.get("dueAt"):
             slot = datetime.fromisoformat(post["dueAt"].replace("Z", "+00:00"))
             when = slot.astimezone(LONDON).strftime("%a %d %b %H:%M UK")
@@ -1365,6 +1369,8 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
                      # blank for every post after the hand-typed backfill
                      "length": v["report"].get("seconds"),
                      "loop": loop_arms, "gate": _gate_record(v)}
+            if post.get("sound"):
+                entry["sound"] = post["sound"]
             if v.get("series") == "royale":
                 entry.update(series="royale", heat=v["heat"], codes=v["codes"], podium=v["podium"])
             elif v.get("series") == league.SERIES:
@@ -1389,7 +1395,8 @@ def run(sample=False, local=False, royale=False, league_sample=False, bounce_sam
                                      f"{html.escape(v.get('winner_name') or teams.name(v['winner']))} "
                                      f"(don't spoil it 🤫)\n✅ {qc_line(v['report'])}\n"
                                      f"{upload_gate.summary(v['gate'])}\n"
-                                     f"Don't like it? Delete it in Buffer before then - the bracket "
+                                     + (f"🎵 TikTok sound: {html.escape(post['sound'])}\n" if post.get("sound") else "")
+                                     + f"Don't like it? Delete it in {'Zernio' if post.get('sound') else 'Buffer'} before then - the bracket "
                                      f"rewinds and it gets re-simulated.\n\n{html.escape(v['caption'])}")
 
 

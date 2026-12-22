@@ -21,6 +21,10 @@ from datetime import datetime, timezone
 
 import requests
 
+import tiktok_sounds
+import upload_gate
+import zernio
+
 BUFFER_API = "https://api.buffer.com"
 KEEP = 12
 PAGES_WAIT_S = 600          # how long to wait for Pages to serve a new video
@@ -224,7 +228,31 @@ def tiktok_channel():
     return org_id, c["id"]
 
 
+def bare(caption):
+    """A caption without its music credit: the same match has one through Buffer and none with a TikTok sound."""
+    return "\n".join(x for x in (caption or "").strip().splitlines() if not x.startswith('Music: "')).strip()
+
+
 def pending_posts(org_id, channel_id):
+    """Everything still waiting to go out: Buffer's queue plus the TikTok-sound posts on Zernio."""
+    return buffer_pending(org_id, channel_id) + zernio_pending()
+
+
+def zernio_pending():
+    """Zernio down raises, like Buffer down (never guess about the bracket). A missing or refused key means it is
+    switched off: those posts then count as still scheduled (get_post) and new ones go through Buffer."""
+    if not zernio.on():
+        return []
+    try:
+        return zernio.pending_posts()
+    except zernio.NoAccess as e:
+        print(f"::warning::Zernio refused the key ({e}): using Buffer only")
+        return []
+    except zernio.ZernioError as e:
+        raise PublishError(f"Zernio: {e}") from None
+
+
+def buffer_pending(org_id, channel_id):
     data = _gql("""query($o: OrganizationId!, $c: [ChannelId!]) {
       posts(first: 20, input: {organizationId: $o, filter: {status: [scheduled], channelIds: $c}}) {
         edges { node { id dueAt text } } } }""", {"o": org_id, "c": [channel_id]})
@@ -262,7 +290,7 @@ def schedule_tiktok(channel_id, video_url, caption, due_at, thumb_ms=2500, pendi
     # 26 Nov 2026: a run scheduled a match and then lost its state; the next run scheduled the same match again.
     # A pending post with the same caption is that match: reuse it instead of creating a second one.
     for p in pending or []:
-        if (p.get("text") or "").strip() == caption.strip():
+        if bare(p.get("text")) == bare(caption):
             print(f"[buffer] same caption already scheduled ({p['id']}, due {p.get('dueAt')}): reusing it")
             return {"id": p["id"], "status": "scheduled", "dueAt": p.get("dueAt"), "reused": True}
     now = datetime.now(timezone.utc)
@@ -288,7 +316,55 @@ def schedule_tiktok(channel_id, video_url, caption, due_at, thumb_ms=2500, pendi
     return res["post"]
 
 
+def schedule_with_sound(path, seed, caption, due_at, workdir, ffmpeg):
+    """Schedule an approved match video on Zernio with a fitting TikTok sound. Returns {"id", "sound"}, or None when the
+    video should go through Buffer with its own music instead. Only raises if a post may exist that we cannot see."""
+    if not zernio.on():
+        return None
+    st = tiktok_sounds.load_state()
+    try:
+        why = tiktok_sounds.switched_off(st)
+        if why:
+            print(f"[sound] off: {why}")
+            return None
+        upload_gate.require(path, "tiktok")          # only a gate-approved video; the copy has the same pictures, less sound
+        account = zernio.target_account()
+        if not account:
+            print("[sound] this TikTok account is not connected on Zernio")
+            return None
+        copy, sound_settings, sound = tiktok_sounds.prepare(path, seed, workdir, ffmpeg, st)
+        url = zernio.upload(copy)
+    except Exception as e:  # noqa: BLE001 - nothing was created yet, so Buffer can take it
+        print(f"[sound] keeping its own music ({type(e).__name__}: {str(e)[:200]})")
+        tiktok_sounds.save_state(st)                 # sounds with words we don't want stay out
+        return None
+    text = bare(caption)
+    try:
+        pid = zernio.schedule(account, url, text, due_at, sound_settings)
+    except zernio.Unsure as e:
+        # It may exist. Look before anything else is posted for this slot.
+        hit = next((p for p in zernio_pending() if bare(p["text"]) == text), None)
+        if not hit:
+            print(f"[sound] Zernio did not take it ({e}): keeping its own music")
+            return None
+        pid = hit["id"]
+    except zernio.ZernioError as e:
+        print(f"[sound] Zernio refused it ({e}): keeping its own music")
+        return None
+    st["posts"][pid] = {"sound": sound["id"], "name": sound["name"]}
+    tiktok_sounds.save_state(st)
+    print(f"[sound] scheduled on Zernio {pid}: {sound['name']} at {sound_settings['musicSoundInfo']['musicSoundVolume']}%")
+    return {"id": pid, "sound": sound["name"]}
+
+
 def delete_post(post_id):
+    if post_id.startswith(zernio.PREFIX):
+        try:
+            zernio.delete_post(post_id)
+        except zernio.ZernioError as e:
+            raise PublishError(f"Zernio could not delete {post_id}: {e}") from None
+        print(f"[zernio] deleted {post_id}")
+        return
     data = _gql("""mutation($i: DeletePostInput!) { deletePost(input: $i) {
         __typename ... on MutationError { message } } }""", {"i": {"id": post_id}})
     res = data["deletePost"]
@@ -297,7 +373,21 @@ def delete_post(post_id):
     print(f"[buffer] deleted {post_id}")
 
 
+def _zernio_post(post_id):
+    try:
+        post = zernio.get_post(post_id)
+    except zernio.NoAccess:
+        return {"id": post_id, "status": "scheduled"}        # switched off: unknown, so never roll the bracket back on it
+    except zernio.ZernioError as e:
+        raise PublishError(f"Zernio trouble ({type(e).__name__})") from None
+    if post:
+        tiktok_sounds.note_result(post_id, post["status"], (post.get("error") or {}).get("message"))
+    return post
+
+
 def get_post(post_id):
+    if post_id.startswith(zernio.PREFIX):
+        return _zernio_post(post_id)
     return _gql("""query($i: PostInput!) { post(input: $i) {
         id status dueAt sentAt externalLink schedulingType notificationStatus
         error { message rawError supportUrl } } }""", {"i": {"id": post_id}})["post"]

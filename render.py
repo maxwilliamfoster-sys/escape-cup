@@ -27,6 +27,8 @@ import audio
 import music
 import sim
 import teams
+import tiktok_sounds
+import zernio
 
 W, H = 1080, 1920
 FPS = sim.FPS
@@ -443,6 +445,13 @@ def render_match(match, info, out_path, workdir):
     audio.write_wav(audio.build(match, total / FPS, win_t, match.seed,
                                 music=music.bed(match.seed, total / FPS, ffmpeg_bin())), wav)
     wav = normalize_audio(wav)
+    if zernio.on() and not info.get("loop"):       # a TikTok sound may replace the music: keep the marbles on their own
+        try:
+            tiktok_sounds.write_marbles(
+                out_path, lambda p: audio.write_wav(audio.build(match, total / FPS, win_t, match.seed), p),
+                match, total / FPS, win_t, normalize_audio)
+        except Exception as e:  # noqa: BLE001 - the video itself is fine without it
+            print(f"[sound] no marbles-only soundtrack ({type(e).__name__}: {e})")
 
     cmd = [ffmpeg_bin(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
