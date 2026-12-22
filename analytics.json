@@ -56226,7 +56226,8 @@
      "averageTimeWatched": 5.7,
      "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6afbcfdbf83aaca8f3a8a373": {
    "match": "vn v es",
@@ -56621,7 +56622,8 @@
      "averageTimeWatched": 6.63,
      "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6afc79f87a7b613f168b1111": {
    "match": "eg v fr",
@@ -57016,7 +57018,8 @@
      "averageTimeWatched": 6.16,
      "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6afcf82893fa11d37df75049": {
    "match": "ph v id",
@@ -57411,7 +57414,8 @@
      "averageTimeWatched": 4.62,
      "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6afcf8a59f3765f6ab1f8ed0": {
    "match": "de v nl",
@@ -57806,7 +57810,8 @@
      "averageTimeWatched": 6.12,
      "likes": 0
     }
-   ]
+   ],
+   "sound": null
   },
   "6afe0b1a750db4a2bff58be0": {
    "match": "gb-sct v pt",
@@ -58201,7 +58206,8 @@
      "averageTimeWatched": 7.75,
      "likes": 23
     }
-   ]
+   ],
+   "sound": null
   },
   "6afe0b9d750db4a2bff5bdc0": {
    "match": "gb-eng v ma",
@@ -58596,7 +58602,8 @@
      "averageTimeWatched": 8.4,
      "likes": 26
     }
-   ]
+   ],
+   "sound": null
   },
   "6afe605ff6b6aa0cd49681fb": {
    "match": "ng v uy",
@@ -58991,7 +58998,8 @@
      "averageTimeWatched": 4.63,
      "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6aff5db4eda1c6ed23785859": {
    "match": "sn v vn",
@@ -59399,7 +59407,8 @@
      "averageTimeWatched": 5.29,
      "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6aff5e33086d64984257f7d8": {
    "match": "eg v ph",
@@ -59794,7 +59803,8 @@
      "averageTimeWatched": 5.05,
      "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6aff5ea8eda1c6ed2378a9ab": {
    "match": "de v gb-sct",
@@ -60189,7 +60199,8 @@
      "averageTimeWatched": 9.05,
      "likes": 10
     }
-   ]
+   ],
+   "sound": null
   },
   "6b00aa97d425f1473a0f48d3": {
    "match": "gb-eng v ng",
@@ -60597,7 +60608,8 @@
      "averageTimeWatched": 9.89,
      "likes": 49
     }
-   ]
+   ],
+   "sound": null
   },
   "6b00ab10e3772ee0cf643011": {
    "match": "sn v ph",
@@ -60992,7 +61004,8 @@
      "averageTimeWatched": 7.82,
      "likes": 9
     }
-   ]
+   ],
+   "sound": null
   },
   "6b00fee05e993799d845ea04": {
    "match": "de v gb-eng",
@@ -61387,7 +61400,8 @@
      "averageTimeWatched": 8.69,
      "likes": 37
     }
-   ]
+   ],
+   "sound": null
   },
   "6b01edd5d864a011056bf61d": {
    "match": "ph v gb-eng",
@@ -61781,8 +61795,22 @@
      "totalTimeWatched": 178.48,
      "averageTimeWatched": 9.59,
      "likes": 8
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 8,
+     "comments": 12,
+     "engagementRate": 2.1,
+     "views": 999,
+     "shares": 1,
+     "reach": 958,
+     "totalTimeWatched": 178.48,
+     "averageTimeWatched": 9.59,
+     "likes": 8
     }
-   ]
+   ],
+   "sound": null
   },
   "6b01eec7142c9575193a4c20": {
    "match": "pt v sn",
@@ -62163,8 +62191,22 @@
      "totalTimeWatched": 93.37,
      "averageTimeWatched": 6.27,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 1,
+     "comments": 2,
+     "engagementRate": 0.37,
+     "views": 815,
+     "shares": 0,
+     "reach": 789,
+     "totalTimeWatched": 93.37,
+     "averageTimeWatched": 6.27,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b02431a024796909214f631": {
    "match": "jp v au",
@@ -62545,8 +62587,22 @@
      "totalTimeWatched": 210.53,
      "averageTimeWatched": 6.24,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 6,
+     "comments": 1,
+     "engagementRate": 0.38,
+     "views": 1830,
+     "shares": 0,
+     "reach": 1830,
+     "totalTimeWatched": 210.53,
+     "averageTimeWatched": 6.24,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0344cecc364169c17d8f8c": {
    "match": "be v us",
@@ -62927,8 +62983,22 @@
      "totalTimeWatched": 84.18,
      "averageTimeWatched": 6.39,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.29,
+     "views": 695,
+     "shares": 0,
+     "reach": 695,
+     "totalTimeWatched": 84.18,
+     "averageTimeWatched": 6.39,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b034548d864a01105edde3c": {
    "match": "co v ng",
@@ -63309,8 +63379,22 @@
      "totalTimeWatched": 76.6,
      "averageTimeWatched": 5.77,
      "likes": 5
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 5,
+     "comments": 3,
+     "engagementRate": 1.1,
+     "views": 727,
+     "shares": 0,
+     "reach": 702,
+     "totalTimeWatched": 76.6,
+     "averageTimeWatched": 5.77,
+     "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6b039a25c72676f5e977dd77": {
    "match": "it v ma",
@@ -63678,8 +63762,22 @@
      "totalTimeWatched": 78.58,
      "averageTimeWatched": 5.94,
      "likes": 5
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 5,
+     "comments": 1,
+     "engagementRate": 0.83,
+     "views": 721,
+     "shares": 0,
+     "reach": 719,
+     "totalTimeWatched": 78.58,
+     "averageTimeWatched": 5.94,
+     "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6b04f300f0d7b1e0dea451e6": {
    "match": "pl v id",
@@ -64047,8 +64145,22 @@
      "totalTimeWatched": 58.3,
      "averageTimeWatched": 4.72,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 1,
+     "comments": 1,
+     "engagementRate": 0.3,
+     "views": 673,
+     "shares": 0,
+     "reach": 672,
+     "totalTimeWatched": 58.3,
+     "averageTimeWatched": 4.72,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b04f378c43c1f2f5c7e6b83": {
    "match": "uy v ca",
@@ -64416,8 +64528,22 @@
      "totalTimeWatched": 481.4,
      "averageTimeWatched": 6.97,
      "likes": 12
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 12,
+     "comments": 0,
+     "engagementRate": 0.33,
+     "views": 3688,
+     "shares": 0,
+     "reach": 3687,
+     "totalTimeWatched": 481.4,
+     "averageTimeWatched": 6.97,
+     "likes": 12
     }
-   ]
+   ],
+   "sound": null
   },
   "6b04f3f6db52b449cf19bd5c": {
    "match": "gb-eng v de",
@@ -64772,8 +64898,22 @@
      "totalTimeWatched": 583.92,
      "averageTimeWatched": 8.36,
      "likes": 18
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 18,
+     "comments": 1,
+     "engagementRate": 0.5,
+     "views": 3765,
+     "shares": 0,
+     "reach": 3765,
+     "totalTimeWatched": 583.92,
+     "averageTimeWatched": 8.36,
+     "likes": 18
     }
-   ]
+   ],
+   "sound": null
   },
   "6b059452cfa8d331d566b876": {
    "match": "tr v gb-sct",
@@ -65115,8 +65255,22 @@
      "totalTimeWatched": 125.03,
      "averageTimeWatched": 7.32,
      "likes": 8
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 8,
+     "comments": 2,
+     "engagementRate": 1.21,
+     "views": 911,
+     "shares": 1,
+     "reach": 889,
+     "totalTimeWatched": 125.03,
+     "averageTimeWatched": 7.32,
+     "likes": 8
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0623e4c4ff71faa81b8154": {
    "match": "ar v eg",
@@ -65458,8 +65612,22 @@
      "totalTimeWatched": 519.7,
      "averageTimeWatched": 7.26,
      "likes": 9
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 9,
+     "comments": 1,
+     "engagementRate": 0.26,
+     "views": 3867,
+     "shares": 0,
+     "reach": 3867,
+     "totalTimeWatched": 519.7,
+     "averageTimeWatched": 7.26,
+     "likes": 9
     }
-   ]
+   ],
+   "sound": null
   },
   "6b062472a8becebb77454d1a": {
    "match": "hr v es",
@@ -65801,8 +65969,22 @@
      "totalTimeWatched": 483.28,
      "averageTimeWatched": 6.86,
      "likes": 16
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 16,
+     "comments": 1,
+     "engagementRate": 0.45,
+     "views": 3767,
+     "shares": 0,
+     "reach": 3767,
+     "totalTimeWatched": 483.28,
+     "averageTimeWatched": 6.86,
+     "likes": 16
     }
-   ]
+   ],
+   "sound": null
   },
   "6b07340003e79bc5c6fa21d8": {
    "match": "nl v ch",
@@ -66144,8 +66326,22 @@
      "totalTimeWatched": 65.58,
      "averageTimeWatched": 5.32,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.3,
+     "views": 661,
+     "shares": 0,
+     "reach": 661,
+     "totalTimeWatched": 65.58,
+     "averageTimeWatched": 5.32,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b073463c06d6883dad94fdc": {
    "match": "br v ie",
@@ -66487,8 +66683,22 @@
      "totalTimeWatched": 127.33,
      "averageTimeWatched": 6.35,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.27,
+     "views": 1098,
+     "shares": 0,
+     "reach": 1077,
+     "totalTimeWatched": 127.33,
+     "averageTimeWatched": 6.35,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b07a8c207071a60674f6276": {
    "match": "ua v mx",
@@ -66830,8 +67040,22 @@
      "totalTimeWatched": 68.35,
      "averageTimeWatched": 5.2,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.28,
+     "views": 709,
+     "shares": 0,
+     "reach": 691,
+     "totalTimeWatched": 68.35,
+     "averageTimeWatched": 5.2,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b086429d3b9c1cd667bf328": {
    "match": "ph v vn",
@@ -67160,8 +67384,22 @@
      "totalTimeWatched": 71.07,
      "averageTimeWatched": 5.51,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.28,
+     "views": 704,
+     "shares": 0,
+     "reach": 695,
+     "totalTimeWatched": 71.07,
+     "averageTimeWatched": 5.5,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0864aa44b7a2afa8af9f30": {
    "match": "kr v fr",
@@ -67477,8 +67715,22 @@
      "totalTimeWatched": 344.73,
      "averageTimeWatched": 8.28,
      "likes": 12
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 12,
+     "comments": 2,
+     "engagementRate": 0.63,
+     "views": 2233,
+     "shares": 0,
+     "reach": 2211,
+     "totalTimeWatched": 344.73,
+     "averageTimeWatched": 8.28,
+     "likes": 12
     }
-   ]
+   ],
+   "sound": null
   },
   "6b08c68670e2a88e2cdd21ef": {
    "match": "league s1 md1 LIV v NEW",
@@ -67792,8 +68044,22 @@
      "totalTimeWatched": 152.37,
      "averageTimeWatched": 7.56,
      "likes": 7
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 7,
+     "comments": 0,
+     "engagementRate": 0.65,
+     "views": 1070,
+     "shares": 0,
+     "reach": 1056,
+     "totalTimeWatched": 152.68,
+     "averageTimeWatched": 7.56,
+     "likes": 7
     }
-   ]
+   ],
+   "sound": null
   },
   "6b09f46b71e8cc12a6cfb611": {
    "match": "sn v au",
@@ -68096,8 +68362,22 @@
      "totalTimeWatched": 67.1,
      "averageTimeWatched": 5.55,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.15,
+     "views": 672,
+     "shares": 0,
+     "reach": 656,
+     "totalTimeWatched": 67.1,
+     "averageTimeWatched": 5.54,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b09f4ddb5cd052fe2917556": {
    "match": "league s1 md2 TOT v BOU",
@@ -68398,8 +68678,22 @@
      "totalTimeWatched": 141.78,
      "averageTimeWatched": 6.7,
      "likes": 11
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 11,
+     "comments": 0,
+     "engagementRate": 0.94,
+     "views": 1167,
+     "shares": 0,
+     "reach": 1115,
+     "totalTimeWatched": 141.78,
+     "averageTimeWatched": 6.7,
+     "likes": 11
     }
-   ]
+   ],
+   "sound": null
   },
   "6b09f55471e8cc12a6d01188": {
    "match": "be v co",
@@ -68702,8 +68996,22 @@
      "totalTimeWatched": 216.05,
      "averageTimeWatched": 8.26,
      "likes": 8
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 8,
+     "comments": 0,
+     "engagementRate": 0.55,
+     "views": 1448,
+     "shares": 0,
+     "reach": 1426,
+     "totalTimeWatched": 216.05,
+     "averageTimeWatched": 8.26,
+     "likes": 8
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0b10396deb644351c6684a": {
    "match": "league s1 md3 TOT v NEW",
@@ -68991,8 +69299,22 @@
      "totalTimeWatched": 94.52,
      "averageTimeWatched": 7.17,
      "likes": 8
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 8,
+     "comments": 1,
+     "engagementRate": 1.25,
+     "views": 722,
+     "shares": 0,
+     "reach": 690,
+     "totalTimeWatched": 94.52,
+     "averageTimeWatched": 7.17,
+     "likes": 8
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0b10a21a50ad4050536429": {
    "match": "it v id",
@@ -69282,8 +69604,22 @@
      "totalTimeWatched": 639.65,
      "averageTimeWatched": 8.84,
      "likes": 26
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 26,
+     "comments": 1,
+     "engagementRate": 0.69,
+     "views": 4057,
+     "shares": 1,
+     "reach": 3926,
+     "totalTimeWatched": 639.65,
+     "averageTimeWatched": 8.84,
+     "likes": 26
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0b66b8c2c05b6cf4af86fe": {
    "match": "league s1 md4 BHA v TOT",
@@ -69571,8 +69907,22 @@
      "totalTimeWatched": 156.03,
      "averageTimeWatched": 6.97,
      "likes": 12
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 12,
+     "comments": 0,
+     "engagementRate": 1.21,
+     "views": 1236,
+     "shares": 3,
+     "reach": 1171,
+     "totalTimeWatched": 156.03,
+     "averageTimeWatched": 6.97,
+     "likes": 12
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0c6617f3fb620256536162": {
    "match": "ca v de",
@@ -69849,8 +70199,22 @@
      "totalTimeWatched": 84.18,
      "averageTimeWatched": 6.36,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.14,
+     "views": 731,
+     "shares": 0,
+     "reach": 711,
+     "totalTimeWatched": 84.18,
+     "averageTimeWatched": 6.36,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0c668e7409e3e8629b3e47": {
    "match": "league s1 md5 EVE v IPS",
@@ -70125,8 +70489,22 @@
      "totalTimeWatched": 87.05,
      "averageTimeWatched": 5.63,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.23,
+     "views": 857,
+     "shares": 0,
+     "reach": 825,
+     "totalTimeWatched": 87.05,
+     "averageTimeWatched": 5.63,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0cbf793e3c740122fc6dba": {
    "match": "gb-sct v ar",
@@ -70403,8 +70781,22 @@
      "totalTimeWatched": 273.42,
      "averageTimeWatched": 7.39,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 6,
+     "comments": 2,
+     "engagementRate": 0.39,
+     "views": 2068,
+     "shares": 0,
+     "reach": 1981,
+     "totalTimeWatched": 273.42,
+     "averageTimeWatched": 7.39,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0df98072c127ea56f6a2e3": {
    "match": "league s1 md6 MCI v TOT",
@@ -70679,8 +71071,22 @@
      "totalTimeWatched": 85.33,
      "averageTimeWatched": 6.44,
      "likes": 8
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 8,
+     "comments": 1,
+     "engagementRate": 1.21,
+     "views": 743,
+     "shares": 0,
+     "reach": 695,
+     "totalTimeWatched": 85.33,
+     "averageTimeWatched": 6.44,
+     "likes": 8
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0df9f8cc1c975dc363e698": {
    "match": "hr v nl",
@@ -70957,8 +71363,22 @@
      "totalTimeWatched": 687.47,
      "averageTimeWatched": 9.37,
      "likes": 28
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 28,
+     "comments": 0,
+     "engagementRate": 0.69,
+     "views": 4178,
+     "shares": 1,
+     "reach": 4060,
+     "totalTimeWatched": 687.52,
+     "averageTimeWatched": 9.37,
+     "likes": 28
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0dfaa02a8bcb25400ed477": {
    "match": "league s1 md7 TOT v SUN",
@@ -71220,8 +71640,22 @@
      "totalTimeWatched": 524.7,
      "averageTimeWatched": 8.77,
      "likes": 19
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 19,
+     "comments": 3,
+     "engagementRate": 0.66,
+     "views": 3356,
+     "shares": 0,
+     "reach": 3163,
+     "totalTimeWatched": 524.7,
+     "averageTimeWatched": 8.77,
+     "likes": 19
     }
-   ]
+   ],
+   "sound": null
   },
   "6b0ef01f7123d0e666a886dc": {
    "match": "br v ua",
@@ -71485,8 +71919,22 @@
      "totalTimeWatched": 79.6,
      "averageTimeWatched": 5.97,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.4,
+     "views": 757,
+     "shares": 0,
+     "reach": 720,
+     "totalTimeWatched": 80.23,
+     "averageTimeWatched": 6,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1034bf40b7269fdfa80422": {
    "match": "league s1 md8 MUN v TOT",
@@ -71735,8 +72183,22 @@
      "totalTimeWatched": 134.45,
      "averageTimeWatched": 8.03,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.74,
+     "views": 948,
+     "shares": 1,
+     "reach": 902,
+     "totalTimeWatched": 134.45,
+     "averageTimeWatched": 8.03,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b10354540b7269fdfa84fd6": {
    "match": "ph v kr",
@@ -71987,8 +72449,22 @@
      "totalTimeWatched": 73.7,
      "averageTimeWatched": 5.53,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.81,
+     "views": 744,
+     "shares": 0,
+     "reach": 721,
+     "totalTimeWatched": 73.7,
+     "averageTimeWatched": 5.53,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b11a4bfa85095147ed6e6be": {
    "match": "league s1 md9 IPS v NFO",
@@ -72237,8 +72713,22 @@
      "totalTimeWatched": 78.2,
      "averageTimeWatched": 5.31,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.24,
+     "views": 826,
+     "shares": 0,
+     "reach": 762,
+     "totalTimeWatched": 78.2,
+     "averageTimeWatched": 5.31,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b11a553a85095147ed74697": {
    "match": "au v co",
@@ -72476,8 +72966,22 @@
      "totalTimeWatched": 131.13,
      "averageTimeWatched": 5.36,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.15,
+     "views": 1331,
+     "shares": 0,
+     "reach": 1331,
+     "totalTimeWatched": 131.13,
+     "averageTimeWatched": 5.36,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b128b0fd00a50aba98977e1": {
    "match": "league s1 md10 MUN v BHA",
@@ -72713,8 +73217,22 @@
      "totalTimeWatched": 93.98,
      "averageTimeWatched": 7.11,
      "likes": 5
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.034Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 0.68,
+     "views": 736,
+     "shares": 0,
+     "reach": 710,
+     "totalTimeWatched": 93.98,
+     "averageTimeWatched": 7.11,
+     "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1327a3eeb274c85c0a4f1f": {
    "match": "it v de",
@@ -72952,8 +73470,22 @@
      "totalTimeWatched": 563.27,
      "averageTimeWatched": 7.77,
      "likes": 16
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 16,
+     "comments": 0,
+     "engagementRate": 0.43,
+     "views": 3928,
+     "shares": 1,
+     "reach": 3928,
+     "totalTimeWatched": 563.27,
+     "averageTimeWatched": 7.77,
+     "likes": 16
     }
-   ]
+   ],
+   "sound": null
   },
   "6b13282f8375ebce2d8188c6": {
    "match": "league s2 md1 NEW v AVL",
@@ -73176,8 +73708,22 @@
      "totalTimeWatched": 129.22,
      "averageTimeWatched": 7.56,
      "likes": 5
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 5,
+     "comments": 1,
+     "engagementRate": 0.64,
+     "views": 940,
+     "shares": 0,
+     "reach": 933,
+     "totalTimeWatched": 129.22,
+     "averageTimeWatched": 7.56,
+     "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1328c31925655da3c47176": {
    "match": "ar v nl",
@@ -73402,8 +73948,22 @@
      "totalTimeWatched": 78.6,
      "averageTimeWatched": 6.21,
      "likes": 0
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 0,
+     "comments": 1,
+     "engagementRate": 0.14,
+     "views": 711,
+     "shares": 0,
+     "reach": 693,
+     "totalTimeWatched": 78.6,
+     "averageTimeWatched": 6.21,
+     "likes": 0
     }
-   ]
+   ],
+   "sound": null
   },
   "6b147444b4760ec00e12e149": {
    "match": "league s2 md2 ARS v LEE",
@@ -73626,8 +74186,22 @@
      "totalTimeWatched": 193.4,
      "averageTimeWatched": 7.54,
      "likes": 7
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 7,
+     "comments": 0,
+     "engagementRate": 0.51,
+     "views": 1370,
+     "shares": 0,
+     "reach": 1370,
+     "totalTimeWatched": 193.4,
+     "averageTimeWatched": 7.54,
+     "likes": 7
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1474a4917a597feb56cc8c": {
    "match": "ua v ph",
@@ -73839,8 +74413,22 @@
      "totalTimeWatched": 114.68,
      "averageTimeWatched": 4.99,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.08,
+     "views": 1260,
+     "shares": 0,
+     "reach": 1237,
+     "totalTimeWatched": 114.68,
+     "averageTimeWatched": 4.99,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b14c6aab4760ec00e38ece2": {
    "match": "league s2 md3 LIV v BRE",
@@ -74050,8 +74638,22 @@
      "totalTimeWatched": 59.2,
      "averageTimeWatched": 4.95,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.3,
+     "views": 658,
+     "shares": 0,
+     "reach": 631,
+     "totalTimeWatched": 59.2,
+     "averageTimeWatched": 4.95,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b15c606afaba15fcfec5636": {
    "match": "co v de",
@@ -74263,8 +74865,22 @@
      "totalTimeWatched": 81.03,
      "averageTimeWatched": 6.5,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.58,
+     "views": 687,
+     "shares": 1,
+     "reach": 687,
+     "totalTimeWatched": 81.03,
+     "averageTimeWatched": 6.5,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b15c67dafaba15fcfec9619": {
    "match": "league s2 md4 COV v HUL",
@@ -74474,8 +75090,22 @@
      "totalTimeWatched": 142.23,
      "averageTimeWatched": 7.53,
      "likes": 9
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 9,
+     "comments": 1,
+     "engagementRate": 0.95,
+     "views": 1057,
+     "shares": 0,
+     "reach": 1002,
+     "totalTimeWatched": 142.23,
+     "averageTimeWatched": 7.53,
+     "likes": 9
     }
-   ]
+   ],
+   "sound": null
   },
   "6b161b6c33eb5c4cdc643c5f": {
    "match": "nl v ph",
@@ -74674,8 +75304,22 @@
      "totalTimeWatched": 52.32,
      "averageTimeWatched": 4.36,
      "likes": 0
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 663,
+     "shares": 0,
+     "reach": 663,
+     "totalTimeWatched": 52.53,
+     "averageTimeWatched": 4.37,
+     "likes": 0
     }
-   ]
+   ],
+   "sound": null
   },
   "6b16b2c33dd5cc99737131d6": {
    "match": "league s2 md5 HUL v BOU",
@@ -74872,8 +75516,22 @@
      "totalTimeWatched": 75.02,
      "averageTimeWatched": 6.18,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.29,
+     "views": 678,
+     "shares": 0,
+     "reach": 643,
+     "totalTimeWatched": 75.02,
+     "averageTimeWatched": 6.18,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b178679633bd0885bb003aa": {
    "match": "co v nl",
@@ -75072,8 +75730,22 @@
      "totalTimeWatched": 93.5,
      "averageTimeWatched": 7.7,
      "likes": 4
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.58,
+     "views": 690,
+     "shares": 0,
+     "reach": 655,
+     "totalTimeWatched": 93.5,
+     "averageTimeWatched": 7.7,
+     "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1786e5ca111b1e872cd15e": {
    "match": "league s2 md6 MUN v HUL",
@@ -75270,8 +75942,22 @@
      "totalTimeWatched": 110.25,
      "averageTimeWatched": 8.44,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 3,
+     "comments": 1,
+     "engagementRate": 0.55,
+     "views": 726,
+     "shares": 0,
+     "reach": 683,
+     "totalTimeWatched": 110.37,
+     "averageTimeWatched": 8.44,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b184b04e8713b0d489e2441": {
    "match": "hr v ar",
@@ -75457,8 +76143,22 @@
      "totalTimeWatched": 74.9,
      "averageTimeWatched": 6.24,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.3,
+     "views": 674,
+     "shares": 0,
+     "reach": 662,
+     "totalTimeWatched": 74.9,
+     "averageTimeWatched": 6.23,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b184b8a469aeabef781b735": {
    "match": "league s2 md7 TOT v MUN",
@@ -75642,8 +76342,22 @@
      "totalTimeWatched": 132.63,
      "averageTimeWatched": 6.15,
      "likes": 8
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 8,
+     "comments": 0,
+     "engagementRate": 0.76,
+     "views": 1182,
+     "shares": 1,
+     "reach": 1150,
+     "totalTimeWatched": 132.63,
+     "averageTimeWatched": 6.14,
+     "likes": 8
     }
-   ]
+   ],
+   "sound": null
   },
   "6b18eab6e1411cd0877eb48d": {
    "match": "ca v ng",
@@ -75829,8 +76543,22 @@
      "totalTimeWatched": 93.67,
      "averageTimeWatched": 5.86,
      "likes": 4
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.45,
+     "views": 890,
+     "shares": 0,
+     "reach": 886,
+     "totalTimeWatched": 93.68,
+     "averageTimeWatched": 5.85,
+     "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6b19c0430fc1e806a4791933": {
    "match": "league s2 md8 BOU v CHE",
@@ -76001,8 +76729,22 @@
      "totalTimeWatched": 49.92,
      "averageTimeWatched": 4.15,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 3,
+     "comments": 1,
+     "engagementRate": 0.6,
+     "views": 671,
+     "shares": 0,
+     "reach": 639,
+     "totalTimeWatched": 49.92,
+     "averageTimeWatched": 4.14,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b19c0c1a7edc30928c4826a": {
    "match": "au v sn",
@@ -76162,8 +76904,22 @@
      "totalTimeWatched": 67.27,
      "averageTimeWatched": 5.26,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.43,
+     "views": 696,
+     "shares": 0,
+     "reach": 691,
+     "totalTimeWatched": 67.27,
+     "averageTimeWatched": 5.26,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b19c12bc4e74e9961aea269": {
    "match": "league s2 md9 CHE v MUN",
@@ -76321,8 +77077,22 @@
      "totalTimeWatched": 47.35,
      "averageTimeWatched": 4.36,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.34,
+     "views": 590,
+     "shares": 1,
+     "reach": 580,
+     "totalTimeWatched": 47.35,
+     "averageTimeWatched": 4.35,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1b9066661563a3c287cead": {
    "match": "bounce song 1 cupcakes_baker_s_dozen_b.mp3",
@@ -76480,8 +77250,22 @@
      "totalTimeWatched": 64.68,
      "averageTimeWatched": 5.02,
      "likes": 5
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 0.86,
+     "views": 698,
+     "shares": 1,
+     "reach": 655,
+     "totalTimeWatched": 64.68,
+     "averageTimeWatched": 5.01,
+     "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1b911ff8a960ad80ee16ec": {
    "match": "tr v es",
@@ -76641,8 +77425,22 @@
      "totalTimeWatched": 71.7,
      "averageTimeWatched": 5.77,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.31,
+     "views": 652,
+     "shares": 0,
+     "reach": 652,
+     "totalTimeWatched": 71.7,
+     "averageTimeWatched": 5.77,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1b91dfd26164b7b9ec4930": {
    "match": "bounce song 2 brenticus_not_another_progressive_house_b.mp3",
@@ -76800,8 +77598,22 @@
      "totalTimeWatched": 38.6,
      "averageTimeWatched": 3.38,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.47,
+     "views": 644,
+     "shares": 0,
+     "reach": 626,
+     "totalTimeWatched": 38.75,
+     "averageTimeWatched": 3.38,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1c8710eb81417f37db2450": {
    "match": "uy v br",
@@ -76948,8 +77760,22 @@
      "totalTimeWatched": 70.85,
      "averageTimeWatched": 5.93,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.16,
+     "views": 639,
+     "shares": 0,
+     "reach": 639,
+     "totalTimeWatched": 70.87,
+     "averageTimeWatched": 5.92,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1c877eeb81417f37db470d": {
    "match": "bounce song 3 archie_horizon_b.mp3",
@@ -77094,8 +77920,22 @@
      "totalTimeWatched": 80.45,
      "averageTimeWatched": 6.28,
      "likes": 4
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.57,
+     "views": 696,
+     "shares": 0,
+     "reach": 673,
+     "totalTimeWatched": 80.45,
+     "averageTimeWatched": 6.28,
+     "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1c87e722c25a30de45b822": {
    "match": "gb-sct v jp",
@@ -77229,8 +78069,22 @@
      "totalTimeWatched": 110.95,
      "averageTimeWatched": 9.54,
      "likes": 4
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.62,
+     "views": 642,
+     "shares": 0,
+     "reach": 631,
+     "totalTimeWatched": 101.82,
+     "averageTimeWatched": 8.74,
+     "likes": 4
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1d5eafe4127730e168dfaf": {
    "match": "bounce song 4 cybersdf_realm_a.mp3",
@@ -77362,8 +78216,22 @@
      "totalTimeWatched": 72.38,
      "averageTimeWatched": 6.64,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.33,
+     "views": 613,
+     "shares": 0,
+     "reach": 589,
+     "totalTimeWatched": 72.38,
+     "averageTimeWatched": 6.64,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1e342674fb13340934b1eb": {
    "match": "it v eg",
@@ -77497,8 +78365,22 @@
      "totalTimeWatched": 86.28,
      "averageTimeWatched": 6.03,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.25,
+     "views": 785,
+     "shares": 0,
+     "reach": 778,
+     "totalTimeWatched": 86.28,
+     "averageTimeWatched": 6.03,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1e349a57640054285c0eee": {
    "match": "bounce song 5 peyruis_ibiza_b.mp3",
@@ -77630,8 +78512,22 @@
      "totalTimeWatched": 52.27,
      "averageTimeWatched": 4.42,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.3,
+     "views": 656,
+     "shares": 0,
+     "reach": 638,
+     "totalTimeWatched": 52.27,
+     "averageTimeWatched": 4.42,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1f0f185764005428a18880": {
    "match": "be v vn",
@@ -77752,8 +78648,22 @@
      "totalTimeWatched": 106.8,
      "averageTimeWatched": 6.12,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.31,
+     "views": 955,
+     "shares": 1,
+     "reach": 955,
+     "totalTimeWatched": 106.8,
+     "averageTimeWatched": 6.12,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1f0f99409ff9579894faa4": {
    "match": "bounce song 6 archie_horizon_a.mp3",
@@ -77872,8 +78782,22 @@
      "totalTimeWatched": 58.57,
      "averageTimeWatched": 4.15,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.76,
+     "views": 789,
+     "shares": 0,
+     "reach": 730,
+     "totalTimeWatched": 58.57,
+     "averageTimeWatched": 4.15,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1f10155764005428a1ab44": {
    "match": "ie v ch",
@@ -77981,8 +78905,22 @@
      "totalTimeWatched": 147.05,
      "averageTimeWatched": 8.41,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.62,
+     "views": 967,
+     "shares": 0,
+     "reach": 956,
+     "totalTimeWatched": 147.05,
+     "averageTimeWatched": 8.41,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b1ff763561a12441176dc9d": {
    "match": "bounce song 7 cupcakes_norman_manley_b.mp3",
@@ -78088,8 +79026,22 @@
      "totalTimeWatched": 27.1,
      "averageTimeWatched": 5.5,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.36,
+     "views": 275,
+     "shares": 0,
+     "reach": 243,
+     "totalTimeWatched": 27.1,
+     "averageTimeWatched": 5.5,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b212c571c9f688625a6b942": {
    "match": "kr v us",
@@ -78184,8 +79136,22 @@
      "totalTimeWatched": 25.73,
      "averageTimeWatched": 5.36,
      "likes": 0
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 276,
+     "shares": 0,
+     "reach": 267,
+     "totalTimeWatched": 25.78,
+     "averageTimeWatched": 5.34,
+     "likes": 0
     }
-   ]
+   ],
+   "sound": null
   },
   "6b212cd5f070017933bdc925": {
    "match": "bounce song 8 cupcakes_norman_manley_a.mp3",
@@ -78278,8 +79244,22 @@
      "totalTimeWatched": 22.47,
      "averageTimeWatched": 4.78,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.39,
+     "views": 256,
+     "shares": 0,
+     "reach": 231,
+     "totalTimeWatched": 22.47,
+     "averageTimeWatched": 4.78,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b2228627015302f331fbb65": {
    "match": "nl v pl",
@@ -78374,8 +79354,22 @@
      "totalTimeWatched": 34.25,
      "averageTimeWatched": 6.99,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.36,
+     "views": 281,
+     "shares": 0,
+     "reach": 257,
+     "totalTimeWatched": 34.25,
+     "averageTimeWatched": 6.99,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b2228f17015302f332001e2": {
    "match": "bounce song 9 cupcakes_baker_s_dozen_a.mp3",
@@ -78468,8 +79462,22 @@
      "totalTimeWatched": 21.65,
      "averageTimeWatched": 5.02,
      "likes": 5
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 2.04,
+     "views": 245,
+     "shares": 0,
+     "reach": 227,
+     "totalTimeWatched": 21.65,
+     "averageTimeWatched": 5.02,
+     "likes": 5
     }
-   ]
+   ],
+   "sound": null
   },
   "6b222973392630679045c39f": {
    "match": "co v ph",
@@ -78564,8 +79572,22 @@
      "totalTimeWatched": 30.18,
      "averageTimeWatched": 6.06,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 1,
+     "comments": 1,
+     "engagementRate": 0.74,
+     "views": 270,
+     "shares": 0,
+     "reach": 267,
+     "totalTimeWatched": 30.18,
+     "averageTimeWatched": 6.06,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b22c700f904783f667668c3": {
    "match": "bounce song 10 peyruis_that_s_alright_a.mp3",
@@ -78645,8 +79667,22 @@
      "totalTimeWatched": 42.08,
      "averageTimeWatched": 4.87,
      "likes": 2
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.033Z",
+     "reactions": 2,
+     "comments": 0,
+     "engagementRate": 0.42,
+     "views": 476,
+     "shares": 0,
+     "reach": 444,
+     "totalTimeWatched": 42.08,
+     "averageTimeWatched": 4.87,
+     "likes": 2
     }
-   ]
+   ],
+   "sound": null
   },
   "6b22c784fc129efdca53c379": {
    "match": "gb-eng v pt",
@@ -78728,8 +79764,22 @@
      "totalTimeWatched": 792.6,
      "averageTimeWatched": 10.25,
      "likes": 42
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 42,
+     "comments": 0,
+     "engagementRate": 0.95,
+     "views": 4441,
+     "shares": 0,
+     "reach": 4186,
+     "totalTimeWatched": 792.95,
+     "averageTimeWatched": 10.24,
+     "likes": 42
     }
-   ]
+   ],
+   "sound": null
   },
   "6b25ad0d025ce1998cbc6ee6": {
    "match": "bounce song 11 brenticus_not_another_progressive_house_b.mp3",
@@ -78783,8 +79833,22 @@
      "totalTimeWatched": 64.48,
      "averageTimeWatched": 4.92,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.13,
+     "views": 765,
+     "shares": 0,
+     "reach": 686,
+     "totalTimeWatched": 64.48,
+     "averageTimeWatched": 4.92,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b25ad891b94594abeb87fc6": {
    "match": "de v ua",
@@ -78827,8 +79891,22 @@
      "totalTimeWatched": 72.1,
      "averageTimeWatched": 5.51,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.13,
+     "views": 752,
+     "shares": 0,
+     "reach": 685,
+     "totalTimeWatched": 72.12,
+     "averageTimeWatched": 5.51,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b25ae0b1b94594abeb899f9": {
    "match": "bounce song 12 cupcakes_baker_s_dozen_b.mp3",
@@ -78869,8 +79947,22 @@
      "totalTimeWatched": 71.77,
      "averageTimeWatched": 5.61,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.82,
+     "views": 735,
+     "shares": 0,
+     "reach": 668,
+     "totalTimeWatched": 71.77,
+     "averageTimeWatched": 5.61,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b26b8f38853afb10bd45397": {
    "match": "ma v id",
@@ -78913,8 +80005,22 @@
      "totalTimeWatched": 79.33,
      "averageTimeWatched": 6.34,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.14,
+     "views": 735,
+     "shares": 0,
+     "reach": 693,
+     "totalTimeWatched": 79.42,
+     "averageTimeWatched": 6.32,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b26b9b88853afb10bd4bc71": {
    "match": "bounce song 13 peyruis_ibiza_a.mp3",
@@ -78942,8 +80048,22 @@
      "totalTimeWatched": 73.37,
      "averageTimeWatched": 5.83,
      "likes": 6
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 6,
+     "comments": 0,
+     "engagementRate": 0.82,
+     "views": 729,
+     "shares": 0,
+     "reach": 656,
+     "totalTimeWatched": 73.5,
+     "averageTimeWatched": 5.83,
+     "likes": 6
     }
-   ]
+   ],
+   "sound": null
   },
   "6b26f491425e7504c45e7993": {
    "match": "fr v mx",
@@ -78973,8 +80093,22 @@
      "totalTimeWatched": 64.68,
      "averageTimeWatched": 5.25,
      "likes": 1
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.14,
+     "views": 725,
+     "shares": 0,
+     "reach": 659,
+     "totalTimeWatched": 65.12,
+     "averageTimeWatched": 5.24,
+     "likes": 1
     }
-   ]
+   ],
+   "sound": null
   },
   "6b280ec11ade8fa540ae8813": {
    "match": "bounce song 14 archie_horizon_b.mp3",
@@ -79002,8 +80136,22 @@
      "totalTimeWatched": 72.5,
      "averageTimeWatched": 5.64,
      "likes": 3
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 0.4,
+     "views": 746,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 72.53,
+     "averageTimeWatched": 5.62,
+     "likes": 3
     }
-   ]
+   ],
+   "sound": null
   },
   "6b280f4578d95f3ab203af18": {
    "match": "ar v ca",
@@ -79033,6 +80181,112 @@
      "totalTimeWatched": 75.23,
      "averageTimeWatched": 6.5,
      "likes": 4
+    },
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.58,
+     "views": 689,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 80.02,
+     "averageTimeWatched": 6.59,
+     "likes": 4
+    }
+   ],
+   "sound": null
+  },
+  "6b284a7769ca630ae251a646": {
+   "match": "bounce song 15 cybersdf_realm_b.mp3",
+   "variant": "bounce",
+   "edition": 7,
+   "round": null,
+   "due": "2026-12-21T16:30:00+00:00",
+   "theme": "bounce",
+   "seed": 15008,
+   "format": "v2",
+   "length": 11.5,
+   "link": "https://tiktok.com/@5lmvill/video/7721796011781360935",
+   "caption": "Ball escape with \"Realm\": the song restarts on every bounce 🔊",
+   "sound": null,
+   "loop": {},
+   "snapshots": [
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-22T06:38:27.032Z",
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.42,
+     "views": 237,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 15.48,
+     "averageTimeWatched": 3.59,
+     "likes": 1
+    }
+   ]
+  },
+  "6b2942d58af02cd4f30b5da7": {
+   "match": "au v tr",
+   "variant": "cup",
+   "edition": 7,
+   "round": 1,
+   "due": "2026-12-22T09:00:00+00:00",
+   "theme": "ember",
+   "seed": 118470327174,
+   "format": "v2",
+   "length": 19.0,
+   "link": "https://tiktok.com/@5lmvill/video/7722051119802813729",
+   "caption": "Australia 🇦🇺 or Turkey 🇹🇷? Physics decides which country breaks more rings",
+   "sound": null,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "snapshots": [
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-21T15:16:37.585Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "likes": 0
+    }
+   ]
+  },
+  "6b29aaeabbee64b456540dc8": {
+   "match": "home run 1 m1 gb-eng v co",
+   "variant": "homerun",
+   "edition": 7,
+   "round": null,
+   "due": "2026-12-22T12:30:00+00:00",
+   "theme": "neon",
+   "seed": 137212084129,
+   "format": "v2",
+   "length": 29.3,
+   "link": "https://tiktok.com/@5lmvill/video/7722104955833814305",
+   "caption": "England vs Colombia: match 1 of England's run against every country",
+   "sound": null,
+   "loop": {},
+   "snapshots": [
+    {
+     "at": "2026-12-22T15:17+00:00",
+     "metrics_updated": "2026-12-21T22:40:42.472Z",
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "likes": 0
     }
    ]
   }
@@ -79433,6 +80687,12 @@
    "followers": 401,
    "likes": 1550,
    "videos": 270
+  },
+  {
+   "at": "2026-12-22T15:17+00:00",
+   "followers": 401,
+   "likes": 1556,
+   "videos": 273
   }
  ]
 }
