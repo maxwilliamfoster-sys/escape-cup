@@ -44,6 +44,10 @@ class Fit(unittest.TestCase):
                 self.assertFalse(fits(s))
         self.assertFalse(fits(sound(), skip={"1"}))
 
+    def test_the_higher_charting_sound_wins_but_only_if_it_fits(self):
+        S = {"1": {**sound("1"), "trend": 0.1}, "2": {**sound("2"), "trend": 0.9}, "3": {**sound("3", sharp=-1.0), "trend": 1.0}}
+        self.assertEqual([x[2]["id"] for x in ts.ranked(S, 25, 18, REF, now=NOW)], ["2", "1"])
+
     def test_the_part_that_plays_lifts_at_the_last_ring(self):
         env = [0.3] * 60 + [1.0] * 60                    # the lift is 30 s into the sound
         start, _ = ts.best_start({"env": env}, 25, 18)

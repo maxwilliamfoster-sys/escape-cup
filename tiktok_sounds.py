@@ -38,6 +38,7 @@ MAX_LIKENESS = 1.1                  # 36 of 1,322 measured chart sounds pass eve
 MAX_SHARP = -1.7                    # the beds sit around -2.2; above this come hissy hats and harsh synths
 BPM = (112, 136)
 STEADY = 0.1
+TREND_W = 0.6                       # of the sounds that fit, the ones highest on the charts now win (Space's trend(), 0..1)
 UNDER_DB = -8.0                     # the sound's level against the marbles (audio.MUSIC_DB is -7 for the filtered beds)
 VOLUME = (8, 60)                    # TikTok's 0-100 slider, taken as a plain multiplier
 FEATURES = {"bright": 1.0, "bass": 0.5, "sharp": 1.0, "busy": 1.5, "punch": 1.0, "move": 0.5}
@@ -132,7 +133,7 @@ def ranked(sounds, length, last_ring, ref, skip=(), now=None):
         far, at = likeness(m, ref), best_start(m, length, last_ring)
         if far > MAX_LIKENESS or at is None:
             continue
-        out.append((-far + at[1], at[0], s))
+        out.append((-far + at[1] + TREND_W * s.get("trend", 0), at[0], s))
     return sorted(out, key=lambda x: (-x[0], x[2]["id"]))
 
 
