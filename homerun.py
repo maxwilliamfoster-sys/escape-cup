@@ -66,23 +66,22 @@ def after(pos, winner):
 
 def screen_lines(pos, winner):
     """Every on-screen line of the video, so tests can check them without rendering."""
-    home = teams.name(pos["nation"]).upper()
+    home = teams.name(pos["nation"])
     same, nxt, opp, streak = after(pos, winner)
     if winner == pos["nation"]:
-        result = (f"{home} BEAT ALL {pos['total']} COUNTRIES!" if not same
-                  else f"{home} WIN {streak} IN A ROW")
+        result = (f"{home} beat all {pos['total']} countries!" if not same
+                  else f"{home} have won {streak} in a row" if streak > 1 else f"{home} are up and running")
     else:
-        result = (f"ENDS {home}'S RUN AT {pos['streak']}" if pos["streak"]
-                  else f"KNOCKS {home} OUT IN MATCH 1")
+        result = (f"{home}'s run ends at {pos['streak']}" if pos["streak"]
+                  else f"{home} are out in match 1")
     if same:
-        next_label, next_line, cta = "NEXT", f"{home} vs {teams.name(opp).upper()}", f"CAN THEY MAKE IT {streak + 1}?"
+        next_label, next_line, cta = "Next up", f"{home} v {teams.name(opp)}", f"Can they make it {streak + 1}?"
     else:
-        next_label = "NEXT RUN"
-        next_line = f"CAN {teams.name(nxt).upper()} BEAT EVERY COUNTRY?"
+        next_label = "Next run"
+        next_line = f"Can {teams.name(nxt)} beat every country?"
         cta = "How far will they get? Comment below"
-    return {"hook": f"CAN {home} BEAT\nEVERY COUNTRY?",
-            "header": f"HOME NATION RUN #{pos['run']} · MATCH {pos['match']} OF {pos['total']}",
-            "standing": f"{home} WIN STREAK: {pos['streak']}" if pos["streak"] else "ONE LOSS AND IT'S OVER",
+    return {"title": f"Can {home} beat\nevery country?",
+            "standing": f"{home}'s win streak: {pos['streak']}" if pos["streak"] else "One loss and it's over",
             "result_line": result, "next_label": next_label, "next_line": next_line, "cta": cta}
 
 

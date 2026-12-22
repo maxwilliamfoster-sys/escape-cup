@@ -9,22 +9,19 @@ import sim
 
 # v2 (2026-10-01): viewers left at 0:01 and averaged 6-8s on 24-35s videos, so
 # matches are shorter, start breaking rings immediately and never stall.
-MIN_SECONDS = 14.0
-MAX_SECONDS = 28.0
+MIN_SECONDS = 13.0
+MAX_SECONDS = 25.0
 MAX_FIRST_BREAK = 2.0    # a ring must pop inside the first 2 seconds
 MAX_WAIT = 6.0           # longest stretch with no ring breaking (before the final ring)
-MAX_FINAL_WAIT = 8.0     # the final ring may build tension, but not drag
-# 6-6 sudden death (2026-11-22): under ~1 s it's over before anyone reads the banner;
-# over 6 s the single ring drags (measured on 600 seeds: median 2.8 s, 10% past 9 s)
-TB_MIN, TB_MAX = 1.2, 6.0
+MIN_FINAL_WAIT = 0.9     # long enough to read "Next ring wins!"
+MAX_FINAL_WAIT = 7.0     # the deciding ring may build tension, but not drag
 
 
 def acceptable(d):
     return (d["winner"] >= 0 and MIN_SECONDS <= d["duration"] <= MAX_SECONDS
             and d["first_break"] <= MAX_FIRST_BREAK and d["longest_wait"] <= MAX_WAIT
-            and d["final_wait"] <= MAX_FINAL_WAIT and d["swaps"] >= 2
-            and min(d["breaks"]) >= 3
-            and (d.get("tiebreak") is None or TB_MIN <= d["tiebreak"] <= TB_MAX))
+            and MIN_FINAL_WAIT <= d["final_wait"] <= MAX_FINAL_WAIT and d["swaps"] >= 2
+            and min(d["breaks"]) >= 3)
 
 
 ROYALE_RULES = dict(min_s=20.0, max_s=36.0, first_break=1.5, wait=5.5, final_wait=8.0, swaps=2)
@@ -64,17 +61,18 @@ SHORT_TRIES = 1200       # the 12-15 s length arm: ~0.6% of seeds land at 10.5-1
 
 def pick(base_seed, tries=400, exclude=()):
     best = None
-    if MIN_SECONDS < 14.0:                       # short arm: same rules, a narrower window, so search further
+    margin = 1 if base_seed % 3 == 0 else 0      # one in three may be 4-3 before the deciding ring, so it isn't 4-4 every single time
+    if MIN_SECONDS < 13.0:                       # short arm: same rules, a narrower window, so search further
         tries = max(tries, SHORT_TRIES)
     for k in range(tries):
         seed = base_seed * 1000 + k
         if seed in exclude:
             continue
-        m = sim.simulate(seed, record=False)
+        m = sim.simulate(seed, record=False, max_s=MAX_SECONDS + 1)
         d = sim.drama(m)
         if acceptable(d):
             # prefer close scorelines going into the final ring
-            closeness = -abs(d["pre_final"][0] - d["pre_final"][1])
+            closeness = min(0, margin - abs(d["pre_final"][0] - d["pre_final"][1]))
             score = (closeness, d["swaps"])
             if best is None or score > best[0]:
                 best = (score, seed, d)

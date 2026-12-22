@@ -86,6 +86,14 @@ class Bank:
             self._c["k"] = _tone(600, 0.12, [(1, 1.0, 40), (1.5, 0.3, 55)], 0.003)
         return self._c["k"]
 
+    def wood(self, k):
+        """A soft toy-block tock (k = 0..4, small to big block)."""
+        key = ("w", k)
+        if key not in self._c:
+            f = 860 - 95 * k
+            self._c[key] = _tone(f, 0.16, [(1, 1.0, 34), (1.58, 0.35, 60), (2.4, 0.10, 90)], 0.0025, glide=0.05, glide_t=0.012)
+        return self._c[key]
+
     def chime(self, midi):
         key = ("c", midi)
         if key not in self._c:
@@ -149,7 +157,8 @@ def _music_bed(music, L, R, n, win_time, break_times):
     return m * 10 ** (duck_db / 20)
 
 
-def build(match, total_seconds, win_time, rng_seed=0, music=None):
+def build(match, total_seconds, win_time, rng_seed=0, music=None, toy=False):
+    """toy: wooden blocks (match_gl.py) - unpitched tocks, so they sit under any song, and a clatter when a ring falls apart."""
     prng = random.Random(rng_seed)
     bank = Bank()
     n = int((total_seconds + 0.5) * SR)
@@ -171,6 +180,9 @@ def build(match, total_seconds, win_time, rng_seed=0, music=None):
                 continue
             last_bounce = e.t
             k = _energy(e.v, 250, 1300) * (0.7 if many else 1.0)
+            if toy:
+                _add(L, R, e.t, bank.wood(prng.randrange(3)), 0.07 + 0.15 * k, e.x)
+                continue
             midi = bounce_notes[prng.randrange(len(bounce_notes))]
             _add(L, R, e.t, bank.bloop(midi), 0.05 + 0.13 * k, e.x)
         elif e.kind == "clash":
@@ -182,6 +194,10 @@ def build(match, total_seconds, win_time, rng_seed=0, music=None):
             step = round(e.ring * (len(ladder) - 1) / max(1, n_rings - 1))
             _add(L, R, e.t, bank.note(ladder[step]), 0.30, e.x)
             _add(L, R, e.t + 0.01, bank.note(ladder[step] - 12), 0.10, e.x)   # warm octave below
+            if toy:
+                for j in range(9):                        # the blocks land, then one drops into the score tray
+                    _add(L, R, e.t + 0.05 + 0.055 * j + prng.uniform(0, 0.05), bank.wood(prng.randrange(5)), 0.13 * 0.86 ** j, e.x + prng.uniform(-250, 250))
+                _add(L, R, e.t + 0.65, bank.wood(4), 0.17, 230 if e.ball == 0 else 850)
 
     for j, iv in enumerate((0, 4, 7, 12)):
         _add(L, R, win_time + 0.10 + j * 0.12, bank.chime(tonic + 12 + iv), 0.16, 340 + j * 130)

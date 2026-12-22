@@ -24,8 +24,8 @@ class CalloutTests(unittest.TestCase):
         ev = [brk(1, 0), brk(3, 1), brk(5, 1), brk(7, 0), brk(9, 0), brk(11, 0)]
         out = render.score_callouts(ev, ["A", "B"])
         self.assertEqual([(t, s) for t, s, _ in out],
-                         [(3, "ALL SQUARE!"), (5, "B TAKE THE LEAD!"), (7, "ALL SQUARE!"),
-                          (9, "A TAKE THE LEAD!")])
+                         [(3, "All square!"), (5, "B take the lead!"), (7, "All square!"),
+                          (9, "A take the lead!")])
 
     def test_winning_break_never_gets_a_callout(self):
         out = render.score_callouts([brk(1, 0), brk(2.5, 1)], ["A", "B"])

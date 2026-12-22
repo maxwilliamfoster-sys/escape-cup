@@ -167,7 +167,7 @@ class TestRenderSide(unittest.TestCase):
         self.assertEqual(render.HOOK_TEXT, "Pick a country before it starts!")
         main.apply_loop({})                                   # next slot is control
         self.assertEqual(director.MAX_FIRST_BREAK, 2.0)
-        self.assertEqual((director.MIN_SECONDS, director.MAX_SECONDS), (14.0, 28.0))
+        self.assertEqual((director.MIN_SECONDS, director.MAX_SECONDS), (13.0, 25.0))
         self.assertFalse(main.LENGTH_SHORT_ON)
         self.assertEqual(director.ROYALE_RULES, main.LOOP_DEFAULTS["royale"])
         self.assertEqual(render.HOOK_TEXT, "Which country breaks more rings?")

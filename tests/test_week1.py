@@ -22,6 +22,7 @@ import analytics  # noqa: E402
 import audio  # noqa: E402
 import growth_stats  # noqa: E402
 import main  # noqa: E402
+import match_gl  # noqa: E402
 import render  # noqa: E402
 
 
@@ -119,7 +120,7 @@ class ThemeTests(unittest.TestCase):
                 self.assertNotEqual(x, y, (pattern, i, seq))
 
     def test_cup_keeps_its_rotation_when_there_is_no_clash(self):
-        cups = [t for t in render.THEMES if t != render.FINAL_THEME]
+        cups = list(match_gl.THEMES)
         for posts in range(len(cups)):
             state = {"log": [{"theme": "none-of-these"}], "posts": posts}
             self.assertEqual(main.cup_theme(state), cups[posts % len(cups)])
@@ -141,19 +142,6 @@ class ThemeTests(unittest.TestCase):
         a = main.royale_theme({"log": [{"theme": "x"}] * 3, "posts": 0})
         b = main.royale_theme({"log": [{"theme": "x"}] * 4, "posts": 0})
         self.assertNotEqual(a, b)
-
-
-class OverlapTests(unittest.TestCase):
-    def test_long_name_never_reaches_the_score(self):
-        """'SOUTH KOREA4': a 300 px name ran into the score digits. The widest
-        score ('16', popping to 90 px) must clear the widest allowed name."""
-        f = ImageFont.truetype(render.FONT_BLACK, 90)
-        l, _, r, _ = f.getbbox("16")
-        score_left = render.W / 2 - render.SCORE_DX - (r - l) / 2
-        name_right = render.NAME_X + render.NAME_MAX_W
-        self.assertGreaterEqual(score_left - name_right, 20)
-        f40 = ImageFont.truetype(render.FONT_BLACK, 40)
-        self.assertGreater(f40.getlength("SOUTH KOREA"), render.NAME_MAX_W)  # it does shrink
 
 
 class HookTemplateTests(unittest.TestCase):

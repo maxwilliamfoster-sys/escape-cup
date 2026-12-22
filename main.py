@@ -40,6 +40,7 @@ import director
 import keeper
 import league
 import league_music
+import match_gl
 import music
 import app_events
 import bounce_song
@@ -146,8 +147,8 @@ RUN_BUDGET_S = 35 * 60
 _RUN_START = time.monotonic()
 _SLOWEST = 0.0
 
-RESULT_LINE = {16: "advances to the Round of 16", 8: "reaches the quarter-finals",
-               4: "reaches the semi-finals", 2: "reaches the Final"}
+RESULT_LINE = {16: "Into the Round of 16", 8: "Into the quarter-finals",
+               4: "Into the semi-finals", 2: "Into the final"}
 
 # Caption variety: TikTok lists automation that "sends repetitive content" as
 # spam. First line always names both countries + a niche keyword (TikTok search
@@ -158,7 +159,7 @@ HEADS = [
     "{A} or {B}? Physics decides which country breaks more rings",
     "Country ball escape - {A} vs {B}",
     "{A} vs {B} in the escape rings. Who breaks the most?",
-    "{A} vs {B}: 12 rings, one way out. Physics simulation",
+    "{A} vs {B}: first to break 5 rings wins. Physics simulation",
     "Which country breaks more rings? {A} vs {B} ball escape",
 ]
 FINAL_HEADS = [
@@ -280,9 +281,17 @@ def standings_info(state, size, a, b, winner):
         return {}
     champ = tournament.reigning(state)
     table = tournament.title_race(state)
-    called_out = f"{teams.name(champ).upper()} ARE CHAMPIONS  ·  " if champ in (a, b) else ""
+    called_out = f"{teams.name(champ)} are champions  ·  " if champ in (a, b) else ""
     return {"standing": called_out + table,
             "road": tournament.road_line(size) or tournament.title_race(state, new_champion=winner)}
+
+
+def match_title(a, b, is_final=False):
+    """The big words over a cup match. A hook_text on test in the experiment loop replaces them."""
+    hook = hook_for_match(a, b)
+    if hook != LOOP_DEFAULTS["hook"]:
+        return hook
+    return f"{teams.name(a)} or {teams.name(b)}?" + ("\nThis is the final" if is_final else "")
 
 
 def build_one(state, exclude_seeds=(), tries=None):
@@ -299,25 +308,24 @@ def build_one(state, exclude_seeds=(), tries=None):
 
     if is_final:
         titles = state["titles"].get(winner, 0) + 1
-        result = f"wins Escape Cup #{state['edition']}" + (f" - {_ordinal(titles)} title" if titles > 1 else "")
+        result = f"Escape Cup #{state['edition']} champions" + (f", their {_ordinal(titles)} title" if titles > 1 else "")
     else:
         result = RESULT_LINE[d["size"]]
     preview = tournament.preview_after(state, r, m, winner)
     if preview:
-        next_label = "NEXT MATCH" if preview["round_name"] == d["round_name"] else preview["round_name"].upper()
-        next_line = f"{teams.name(preview['a']).upper()} vs {teams.name(preview['b']).upper()}"
+        next_label = "Next match" if preview["round_name"] == d["round_name"] else preview["round_name"]
+        next_line = f"{teams.name(preview['a'])} v {teams.name(preview['b'])}"
         cta = "Who wins? Comment your pick"
     else:
-        next_label = f"ESCAPE CUP #{state['edition'] + 1}"
-        next_line = "NEW DRAW NEXT"
+        next_label = f"Escape Cup #{state['edition'] + 1}"
+        next_line = "New draw next"
         cta = "Which country is yours?"
 
     # consecutive videos never share a theme; the Final gets its own gold look
-    theme = render.FINAL_THEME if is_final else cup_theme(state)
+    theme = match_gl.FINAL_THEME if is_final else cup_theme(state)
 
-    info = dict(a=a, b=b, header=d["header"], result_line=result, theme=theme,
-                next_label=next_label, next_line=next_line, cta=cta, final=is_final,
-                hook=hook_for_match(a, b), loop=LENGTH_SHORT_ON, **standings_info(state, d["size"], a, b, winner))
+    info = dict(a=a, b=b, title=match_title(a, b, is_final), result_line=result, theme=theme,
+                next_label=next_label, next_line=next_line, cta=cta, loop=LENGTH_SHORT_ON, **standings_info(state, d["size"], a, b, winner))
     fname = f"ec{state['edition']:02d}_r{r}_m{m:02d}_{seed}.mp4"
     caption, cap_fail = _pick_caption(
         lambda g: with_music_credit(make_caption(state, a, b, d, preview, g), seed), seed,
@@ -328,12 +336,12 @@ def build_one(state, exclude_seeds=(), tries=None):
     os.makedirs(OUT, exist_ok=True)
     os.makedirs(WORK, exist_ok=True)
     path = os.path.join(OUT, fname)
-    render.render_match(phys, info, path, WORK)
+    match_gl.render_match(phys, info, path, WORK)
 
     span = quality.SHORT_DURATION_RANGE if LENGTH_SHORT_ON else quality.DURATION_RANGE
-    report, failures = quality.check_video(path, len(phys.frames) / sim.FPS, span)
+    report, failures = quality.check_video(path, len(phys.frames) / sim.FPS, span, hook="toy")
     failures += quality.check_content(a, b, winner, phys.breaks)
-    failures += quality.check_result(phys)            # 6-6 must show the tie-break
+    failures += quality.check_result(phys)
     verdict = gate(path, caption, state, span) if not failures else None
     if verdict:
         failures += verdict["failures"]
@@ -346,12 +354,11 @@ def build_one(state, exclude_seeds=(), tries=None):
 # quality and, when GROQ_API_KEY is set, an AI review of the frames. Runs after
 # quality.py; publish.host_video refuses any file it did not approve.
 GATE_LEDGER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "upload_gate_log.json")
-GATE_CONTEXT = ("Escape Cup: physics simulation. Country flag balls bounce inside rotating rings; a "
-                "ring shatters when a ball escapes through its gap; most rings broken wins, and a 6-6 goes to a "
-                "sudden-death tie-break in one gold ring (first out wins, 7-6). Hook box "
-                "at the top; the end card names the winner and teases the NEXT match or heat "
-                "(different countries by design). No narration, soft sound effects. The physics is "
-                "real; results are not rigged.")
+GATE_CONTEXT = ("Escape Cup: physics simulation drawn as a toy box. Two country flag balls with googly eyes bounce inside "
+                "rotating rings built from painted wooden blocks on a table; a ring tumbles apart when a ball gets through "
+                "its gap, and one of its blocks lands in that country's score tray. First to break 5 rings wins. Title at "
+                "the top; the end card names the winner and teases the NEXT match (different countries by design). No "
+                "narration, soft wooden sound effects. The physics is real; results are not rigged.")
 
 
 def gate_profile(seconds, context=None):
@@ -592,7 +599,7 @@ def cup_theme(state):
     post just before already has that look. Since royale_theme() went by len(log)
     (2026-10-23) a royale could take the cup's next theme, so royale "neon" was followed
     by cup "neon" (queued for 2026-10-24); the old fixed offset had ruled that out."""
-    themes = [t for t in render.THEMES if t != render.FINAL_THEME]
+    themes = list(match_gl.THEMES)
     log = state.get("log", [])
     prev = log[-1].get("theme") if log else None
     t = themes[state.get("posts", 0) % len(themes)]
@@ -1123,10 +1130,9 @@ def build_passing_song(state, attach=None):
 # ends the run and the next home nation starts (homerun.py). Same match, rules and look as
 # the cup. Switch: posting.json "homerun_alternate" (on since 2026-12-21).
 HOMERUN_GATE_CONTEXT = GATE_CONTEXT + (
-    " This is the 'home nation run' series: one home nation (England, Scotland, Wales or "
-    "Ireland) plays every other country in turn. The white hook asks 'CAN <NATION> BEAT EVERY "
-    "COUNTRY?', a gold WIN STREAK line sits under the arena, and the end card says the streak "
-    "or that the run is over, then the next match or the next nation's run.")
+    " This is the 'home nation run' series: one home nation (England, Scotland, Wales or Ireland) plays every other country in "
+    "turn. The title asks 'Can <nation> beat every country?', their win streak sits under the arena, and the end card says the "
+    "streak or that the run is over, then the next match or the next nation's run.")
 
 
 def make_homerun_caption(pos, rng):
@@ -1143,7 +1149,7 @@ def build_homerun(state, exclude_seeds=(), tries=None):
     phys = sim.simulate(seed)
     winner = [a, b][phys.winner]
     theme = cup_theme(state)
-    info = dict(a=a, b=b, theme=theme, final=False, loop=False, road=None, **homerun.screen_lines(pos, winner))
+    info = dict(a=a, b=b, theme=theme, **homerun.screen_lines(pos, winner))
     fname = f"hr{pos['run']:02d}_m{pos['match']:02d}_{a}{b}_{seed}.mp4".replace("-", "")
     fields = dict(seed=seed, file=fname, winner=winner, a=a, b=b, series=homerun.SERIES, run=pos["run"],
                   match=pos["match"], round=f"Home nation run #{pos['run']} match {pos['match']}",
@@ -1155,8 +1161,8 @@ def build_homerun(state, exclude_seeds=(), tries=None):
     os.makedirs(OUT, exist_ok=True)
     os.makedirs(WORK, exist_ok=True)
     path = os.path.join(OUT, fname)
-    render.render_match(phys, info, path, WORK)
-    report, failures = quality.check_video(path, len(phys.frames) / sim.FPS, quality.DURATION_RANGE)
+    match_gl.render_match(phys, info, path, WORK)
+    report, failures = quality.check_video(path, len(phys.frames) / sim.FPS, quality.DURATION_RANGE, hook="toy")
     failures += quality.check_content(a, b, winner, phys.breaks)
     failures += quality.check_result(phys)
     verdict = gate(path, caption, state, quality.DURATION_RANGE, context=HOMERUN_GATE_CONTEXT) if not failures else None

@@ -107,6 +107,7 @@ def _audio_bands(path):
 def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white", audio="taps"):
     """Returns (report, failures). match_seconds = length before the winner card.
     hook: "white" = the cup's white caption box, "gold" = the league's gold ribbon,
+    "toy" = the match videos' cream lettering with a brown edge (match_gl.py),
     "neon" = bounce-song's white hook text on black (its end card is ESCAPED! mid-screen).
     audio: "taps" (soft hits over a music bed), "song" (one of our own clips, see SONG_*) or "attached" (a TikTok song)."""
     rep, fail = {}, []
@@ -154,6 +155,14 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
         rep["hook_px"] = white
         if white < 12000:
             fail.append("hook text not visible on the first frame")
+    elif hook == "toy":
+        def cream(im):
+            return int(((im[..., 0] > 240) & (im[..., 1] > 225) & (im[..., 2] > 190)).sum())
+        band = f0[150:310, 60:1020]
+        brown = int(((band[..., 0] < 100) & (band[..., 1] < 70) & (band[..., 2] < 50)).sum())
+        rep["hook_px"] = cream(band)
+        if rep["hook_px"] < 8000 or brown < 8000:
+            fail.append("title not visible on the first frame")
     elif hook == "gold":
         band = f0[155:240, 60:1020]
         white = int(((band[..., 0] > 225) & (band[..., 1] > 180) & (band[..., 1] < 245)
@@ -161,7 +170,7 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
     else:
         band = f0[190:275, 60:1020]
         white = int(((band[..., 0] > 235) & (band[..., 1] > 235) & (band[..., 2] > 235)).sum())
-    if hook != "neon":
+    if hook not in ("neon", "toy"):
         dark_text = int(((band[..., 0] < 60) & (band[..., 1] < 60) & (band[..., 2] < 60)).sum())
         rep["hook_px"] = white
         if white < 25000 or dark_text < 1500:
@@ -170,7 +179,10 @@ def check_video(path, match_seconds, duration_range=DURATION_RANGE, hook="white"
     mid = _frame(path, match_seconds * 0.5).mean()
     card = _frame(path, min(dur - 0.3, match_seconds + 2.0))
     y0, y1 = (940, 1080) if hook == "neon" else (1150, 1300)
-    if card[y0:y1, :, :].max() < 200 or card.mean() > mid * 0.9:
+    if hook == "toy":                                # the paper sign with the next match
+        if cream(card[1260:1430, 140:940]) < 60000:
+            fail.append("winner card not detected at the end")
+    elif card[y0:y1, :, :].max() < 200 or card.mean() > mid * 0.9:
         fail.append("winner card not detected at the end")
 
     # audio
@@ -214,39 +226,17 @@ def check_content(a, b, winner, breaks):
 
 
 def check_result(match):
-    """The win rule (2026-11-22): most rings wins, and a 6-6 MUST go to the gold-ring
-    tie-break. Max asked that no tied match ever uploads without it, so this blocks the
-    video if the physics, a later edit or an old render ever breaks the rule."""
+    """The win rule (2026-12-22): first to sim.WIN_AT rings, so a match can't end level. Blocks the video if the physics or a
+    later edit ever names a winner who didn't get there."""
     import sim
     if getattr(match, "n_balls", 2) != 2:
         return []
-    fail = []
-    tie_t = sim.tie_time(match)
-    breaks = [e for e in match.events if e.kind == "break"]
-    main = [0, 0]
-    for e in breaks:
-        if e.ring < sim.N_RINGS:
-            main[e.ball] += 1
-    gold = [e for e in breaks if e.ring >= sim.N_RINGS]
     if match.winner not in (0, 1):
-        fail.append("no winner")
-        return fail
-    if sum(main) != sim.N_RINGS:
-        fail.append(f"only {sum(main)} of {sim.N_RINGS} rings broken")
-    if main[0] == main[1]:
-        if tie_t is None or len(gold) != 1:
-            fail.append(f"{main[0]}-{main[1]} without the sudden-death tie-break")
-        elif gold[0].ball != match.winner:
-            fail.append("tie-break winner is not the ball that broke the gold ring")
-        elif match.frames and not any(len(al) > sim.N_RINGS and al[sim.N_RINGS]
-                                      for _, al, _ in match.frames):
-            fail.append("the gold tie-break ring never appears on screen")
-    else:
-        if tie_t is not None or gold:
-            fail.append(f"tie-break played at {main[0]}-{main[1]} (not level)")
-        if main[match.winner] < main[1 - match.winner]:
-            fail.append(f"winner has fewer rings ({main[match.winner]}-{main[1 - match.winner]})")
-    return fail
+        return ["no winner"]
+    got = [sum(e.kind == "break" and e.ball == i for e in match.events) for i in (0, 1)]
+    if got[match.winner] != sim.WIN_AT or got[1 - match.winner] >= sim.WIN_AT:
+        return [f"{got[0]}-{got[1]} is not first to {sim.WIN_AT} rings"]
+    return []
 
 
 def check_caption(caption, a, b, recent_captions, name=None):
