@@ -8334,7 +8334,7 @@
    "theme": "ember",
    "due": "2026-12-22T09:00:00+00:00",
    "buffer_id": "6b2942d58af02cd4f30b5da7",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m01_118470327174.mp4",
    "length": 19.0,
    "loop": {
@@ -8348,7 +8348,8 @@
    "r": 1,
    "m": 1,
    "a": "au",
-   "b": "tr"
+   "b": "tr",
+   "link": "https://tiktok.com/@5lmvill/video/7722051119802813729"
   },
   {
    "edition": 7,
@@ -8357,7 +8358,7 @@
    "theme": "neon",
    "due": "2026-12-22T12:30:00+00:00",
    "buffer_id": "6b29aaeabbee64b456540dc8",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr01_m01_gbengco_137212084129.mp4",
    "length": 29.3,
    "loop": {},
@@ -8370,7 +8371,8 @@
    "run": 1,
    "match": 1,
    "a": "gb-eng",
-   "b": "co"
+   "b": "co",
+   "link": "https://tiktok.com/@5lmvill/video/7722104955833814305"
   },
   {
    "edition": 7,
@@ -8459,10 +8461,6 @@
   "Can Scotland get past every country? Match 1: Scotland vs Japan\nMatch 1 of Scotland's run · one loss and it's over · ball escape physics simulation\nWhich country ends Scotland's run? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #japan"
  ],
  "seen_errors": [],
- "excluded_seeds": {
-  "7-1-1": [
-   118470327132
-  ]
- },
+ "excluded_seeds": {},
  "orphans_alerted": []
 }
