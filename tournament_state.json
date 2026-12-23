@@ -178,11 +178,11 @@
    {
     "a": "it",
     "b": "vn",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "vn",
+    "seed": 246991763018,
+    "melody": "mint",
+    "posted": "2026-12-24T14:30:00+00:00",
+    "buffer_id": "z:6b2c34935d440275d413f3f1"
    },
    {
     "a": "ch",
@@ -233,7 +233,7 @@
    },
    {
     "a": "br",
-    "b": null,
+    "b": "vn",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 205,
+ "posts": 206,
  "log": [
   {
    "edition": 1,
@@ -8451,7 +8451,7 @@
    "theme": "oak",
    "due": "2026-12-23T14:30:00+00:00",
    "buffer_id": "z:6b2ad343d560c5d25e110341",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr02_m02_gbsctuy_73343247020.mp4",
    "length": 21.1,
    "loop": {},
@@ -8465,7 +8465,8 @@
    "run": 2,
    "match": 2,
    "a": "gb-sct",
-   "b": "uy"
+   "b": "uy",
+   "link": "https://www.tiktok.com/@5lmvill/video/7722506969822547233"
   },
   {
    "edition": 7,
@@ -8474,7 +8475,7 @@
    "theme": "song",
    "due": "2026-12-23T16:30:00+00:00",
    "buffer_id": "z:6b2afe7b7ee39f85aece25e3",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_001_gb-sct_1001.mp4",
    "length": 19.1,
    "loop": {},
@@ -8488,13 +8489,81 @@
    "n": 1,
    "a": "gb-sct",
    "song": "The Second Voice - LET ME BE",
-   "notes": 53
+   "notes": 53,
+   "link": "https://www.tiktok.com/@5lmvill/video/7722537914344770849"
+  },
+  {
+   "edition": 7,
+   "winner": "pt",
+   "seed": 28743491093,
+   "theme": "oak",
+   "due": "2026-12-24T12:30:00+00:00",
+   "buffer_id": "z:6b2c3336f348e87120204964",
+   "status": "scheduled",
+   "file": "hr02_m03_gbsctpt_28743491093.mp4",
+   "length": 24.4,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "ae10278711638911b5aa52ebf4edfde898457358e37f4bd91864646ba1a183e8",
+    "checked_at": "2026-12-23T20:45:09+00:00"
+   },
+   "sound": "Shouse & David Guetta - Love Tonight (David Guetta Remix)",
+   "series": "homerun",
+   "run": 2,
+   "match": 3,
+   "a": "gb-sct",
+   "b": "pt"
+  },
+  {
+   "edition": 7,
+   "winner": "vn",
+   "seed": 246991763018,
+   "theme": "mint",
+   "due": "2026-12-24T14:30:00+00:00",
+   "buffer_id": "z:6b2c34935d440275d413f3f1",
+   "status": "scheduled",
+   "file": "ec07_r1_m03_246991763018.mp4",
+   "length": 23.9,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "ee219a11af47f4f013f4079b548cf90f93c259d8b3af747a910fdac3784a6ebe",
+    "checked_at": "2026-12-23T20:50:58+00:00"
+   },
+   "sound": "Baby Jane - Eternal Embrace - Sped Up",
+   "r": 1,
+   "m": 3,
+   "a": "it",
+   "b": "vn"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-wls",
+   "seed": 107537350009,
+   "theme": "walnut",
+   "due": "2026-12-24T16:30:00+00:00",
+   "buffer_id": "z:6b2c35c5d1421c3b96435653",
+   "status": "scheduled",
+   "file": "hr03_m01_gbwlsco_107537350009.mp4",
+   "length": 19.8,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "12cc886444a465811ed86d0208cea03480a0a4b8b9bc67ee7f6f77d6b987be2e",
+    "checked_at": "2026-12-23T20:56:09+00:00"
+   },
+   "sound": "Petit Biscuit - Sunset Lover",
+   "series": "homerun",
+   "run": 3,
+   "match": 1,
+   "a": "gb-wls",
+   "b": "co"
   }
  ],
  "recent_captions": [
-  "Canada 🇨🇦 vs Nigeria 🇳🇬 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nComing next: Australia vs Senegal. Who takes it? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #canada #nigeria",
-  "Bournemouth v Chelsea: first to 3 goals in the Escape League\nEscape League season 2 · matchday 8 of 10 · table at the end\nComing next: Chelsea vs Man Utd. Who takes it? 👇\n#escapeleague #football #simulation #bournemouth #chelsea",
-  "Australia 🇦🇺 or Senegal 🇸🇳? Physics decides which country breaks more rings\nRound of 32 · Escape Cup 7\nComing next: Turkey vs Spain. Who takes it? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #australia #senegal",
   "Escape League: Chelsea vs Man Utd, who scores 3 first?\nEscape League season 2 · matchday 9 of 10 · table at the end\nWhere's your club in the table? 👇\n#escapeleague #football #oddlysatisfying #chelsea #manutd",
   "This ball has to escape before the song can play properly 🎵\n18 restarts before it breaks out · sound on 🔊\nWhich song should be trapped next? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Which country breaks more rings? Turkey 🇹🇷 vs Spain 🇪🇸 ball escape\nRound of 32 of Escape Cup 7 🏆\nNext up: Uruguay vs Brazil - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #turkey #spain",
@@ -8531,9 +8600,11 @@
   "Can Scotland get past every country? Match 1: Scotland vs Japan\nMatch 1 of Scotland's run · one loss and it's over · ball escape physics simulation\nWhich country ends Scotland's run? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #scotland #japan",
   "Brazil 🇧🇷 vs Japan 🇯🇵 - which country breaks the most escape rings?\nRound of 16 of Escape Cup 7 🏆\nNext up: Italy vs Vietnam - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #japan",
   "Home nation run: Scotland vs Uruguay, match 2. How far can Scotland go?\nStreak so far: 1 · one loss and Scotland's run is over · physics simulation\nWales goes next when this run ends. Who gets further? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #uruguay",
-  "Can Scotland hit every note of \"LET ME BE\"? 🏴󠁧󠁢󠁳󠁣󠁴󠁿\n53 notes, one marble, real physics simulation 🔊\nName your country for the next one 👇\n🎵 LET ME BE by The Second Voice\n#marblemusic #physicssimulation #scotland #satisfying"
+  "Can Scotland hit every note of \"LET ME BE\"? 🏴󠁧󠁢󠁳󠁣󠁴󠁿\n53 notes, one marble, real physics simulation 🔊\nName your country for the next one 👇\n🎵 LET ME BE by The Second Voice\n#marblemusic #physicssimulation #scotland #satisfying",
+  "Can Scotland get past every country? Match 3: Scotland vs Portugal\nScotland has won 2 in a row so far · ball escape physics simulation\nWhich country ends Scotland's run? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #portugal",
+  "Italy 🇮🇹 or Vietnam 🇻🇳? Physics decides which country breaks more rings\nEscape Cup 7, Round of 16\nSwitzerland vs USA is next - who are you backing? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #italy #vietnam",
+  "Wales vs Colombia: match 1 of Wales's run against every country\nMatch 1 of Wales's run · one loss and it's over · ball escape physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #colombia"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {}
 }

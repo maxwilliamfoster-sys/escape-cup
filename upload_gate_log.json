@@ -9368,6 +9368,138 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-23T20:45:09+00:00",
+   "platform": "tiktok",
+   "file": "hr02_m03_gbsctpt_28743491093.mp4",
+   "sha256": "ae10278711638911b5aa52ebf4edfde898457358e37f4bd91864646ba1a183e8",
+   "head": "Can Scotland get past every country? Match 3: Scotland vs Portugal",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.928,
+   "report": {
+    "seconds": 24.38,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3562,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7101,
+     "predicted_tokens": 5038,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-23T20:50:58+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r1_m03_246991763018.mp4",
+   "sha256": "ee219a11af47f4f013f4079b548cf90f93c259d8b3af747a910fdac3784a6ebe",
+   "head": "Italy 🇮🇹 or Vietnam 🇻🇳? Physics decides which country breaks more rings",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.855,
+   "report": {
+    "seconds": 23.87,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3498,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7035,
+     "predicted_tokens": 4973,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-23T20:56:09+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m01_gbwlsco_107537350009.mp4",
+   "sha256": "12cc886444a465811ed86d0208cea03480a0a4b8b9bc67ee7f6f77d6b987be2e",
+   "head": "Wales vs Colombia: match 1 of Wales's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.844,
+   "report": {
+    "seconds": 19.75,
+    "lufs": -16.6,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3593,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7114,
+     "predicted_tokens": 5052,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
