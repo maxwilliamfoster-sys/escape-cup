@@ -8426,7 +8426,7 @@
    "theme": "ocean",
    "due": "2026-12-23T12:30:00+00:00",
    "buffer_id": "z:6b2aafd580e3449fc1c8eec1",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m02_233432245003.mp4",
    "length": 16.8,
    "loop": {
@@ -8441,7 +8441,8 @@
    "r": 1,
    "m": 2,
    "a": "br",
-   "b": "jp"
+   "b": "jp",
+   "link": "https://www.tiktok.com/@5lmvill/video/7722476078777814311"
   },
   {
    "edition": 7,
