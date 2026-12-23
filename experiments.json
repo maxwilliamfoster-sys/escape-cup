@@ -99,9 +99,9 @@
    "max_n": 20,
    "metric": "avg % watched at 72h",
    "control_metrics": {
-    "n": 17,
-    "median": 33.5789,
-    "views72": 683.1957
+    "n": 18,
+    "median": 33.4224,
+    "views72": 685.6791
    },
    "variant_metrics": {
     "n": 16,
@@ -109,8 +109,8 @@
     "views72": 729.2572
    },
    "verdict": "keep running",
-   "last_judged": "2026-12-22",
-   "result": "escape-cup-standings-1 · avg % watched at 72h: KEEP RUNNING — treatment 0.96x control (32.1 vs 33.6; 90% CI 0.85–1.06, p=0.505), n=16 vs 17 (min 10, max 20)"
+   "last_judged": "2026-12-23",
+   "result": "escape-cup-standings-1 · avg % watched at 72h: KEEP RUNNING — treatment 0.96x control (32.1 vs 33.4; 90% CI 0.86–1.08, p=0.641), n=16 vs 18 (min 10, max 20)"
   }
  ]
 }
