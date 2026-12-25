@@ -187,11 +187,11 @@
    {
     "a": "ch",
     "b": "us",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "us",
+    "seed": 55373564097,
+    "melody": "walnut",
+    "posted": "2026-12-25T16:30:00+00:00",
+    "buffer_id": "z:6b2dc74f512f6a4e088be395"
    },
    {
     "a": "pl",
@@ -241,7 +241,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "us",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 206,
+ "posts": 207,
  "log": [
   {
    "edition": 1,
@@ -8610,10 +8610,33 @@
    "match": 2,
    "a": "gb-wls",
    "b": "jp"
+  },
+  {
+   "edition": 7,
+   "winner": "us",
+   "seed": 55373564097,
+   "theme": "walnut",
+   "due": "2026-12-25T16:30:00+00:00",
+   "buffer_id": "z:6b2dc74f512f6a4e088be395",
+   "status": "scheduled",
+   "file": "ec07_r1_m04_55373564097.mp4",
+   "length": 22.9,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "3d6ec46f4040077d45916dac7a5571a2a81f2618ec165d2704269364856e7636",
+    "checked_at": "2026-12-25T01:29:09+00:00"
+   },
+   "sound": "Hiatus Kaiyote - Red Room",
+   "r": 1,
+   "m": 4,
+   "a": "ch",
+   "b": "us"
   }
  ],
  "recent_captions": [
-  "Which country breaks more rings? Turkey 🇹🇷 vs Spain 🇪🇸 ball escape\nRound of 32 of Escape Cup 7 🏆\nNext up: Uruguay vs Brazil - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #turkey #spain",
   "Every bounce restarts \"Not Another Progressive House\" until this ball escapes 🎵\nThe song restarted 16 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Uruguay 🇺🇾 vs Brazil 🇧🇷 in the escape rings. Who breaks the most?\nEscape Cup 7, Round of 32\nNext up: Scotland vs Japan - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #uruguay #brazil",
   "Trapped ball vs \"Horizon\": every bounce restarts the song 🎧\nCount the restarts (20) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
@@ -8652,8 +8675,13 @@
   "Italy 🇮🇹 or Vietnam 🇻🇳? Physics decides which country breaks more rings\nEscape Cup 7, Round of 16\nSwitzerland vs USA is next - who are you backing? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #italy #vietnam",
   "Wales vs Colombia: match 1 of Wales's run against every country\nMatch 1 of Wales's run · one loss and it's over · ball escape physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #colombia",
   "🇳🇬 Nigeria marble, 55 notes of \"NOT DONE YET\". Can it hit them all?\n55 notes, one marble, real physics simulation 🔊\nWhich country should go next? 👇\n🎵 NOT DONE YET by Tkandz\n#marblemusic #physicssimulation #nigeria #oddlysatisfying",
-  "Wales vs Japan: match 2 of Wales's run against every country\nStreak so far: 1 · one loss and Wales's run is over · physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #japan"
+  "Wales vs Japan: match 2 of Wales's run against every country\nStreak so far: 1 · one loss and Wales's run is over · physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #japan",
+  "Ball escape simulation: Switzerland 🇨🇭 vs USA 🇺🇸\nRound of 16 of Escape Cup 7 🏆\nComing next: Poland vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #switzerland #usa"
  ],
  "seen_errors": [],
- "excluded_seeds": {}
+ "excluded_seeds": {
+  "7-1-4": [
+   55373564087
+  ]
+ }
 }
