@@ -32,16 +32,29 @@
   },
   "z:6b2d69553740fd39a4a76cd6": {
    "sound": "7715545817507416071",
-   "name": "Tkandz - NOT DONE YET"
+   "name": "Tkandz - NOT DONE YET",
+   "result": "sent"
   },
   "z:6b2d6a9274d8b8842652f86f": {
    "sound": "7646573656474961936",
-   "name": "SIDEPIECE & 95 South - Can I Ride"
+   "name": "SIDEPIECE & 95 South - Can I Ride",
+   "result": "sent"
   },
   "z:6b2dc74f512f6a4e088be395": {
    "sound": "6953565401457149953",
-   "name": "Hiatus Kaiyote - Red Room"
+   "name": "Hiatus Kaiyote - Red Room",
+   "result": "sent"
+  },
+  "z:6b2eba851ecfcf60506c464a": {
+   "sound": "7130656934977341441",
+   "name": "Vance Joy - Riptide"
+  },
+  "z:6b2ebc07d605ee0624b9ed42": {
+   "sound": "7586832819629901825",
+   "name": "Lil Uzi Vert - What You Saying"
   }
  },
- "bad": {}
+ "bad": {
+  "7483181394770675713": "Skabe - S'enfuir par les toits: vocals in French cannot be checked"
+ }
 }

@@ -9628,6 +9628,92 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-25T18:46:54+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m03_gbwlskr_25096217039.mp4",
+   "sha256": "9275b86b1b273542bf27cc8c699f1b4f0ede88f33da8007e5c5a7b45c3da9102",
+   "head": "Wales vs South Korea: match 3 of Wales's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.898,
+   "report": {
+    "seconds": 20.45,
+    "lufs": -16.7,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3586,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7109,
+     "predicted_tokens": 5046,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-25T18:54:46+00:00",
+   "platform": "tiktok",
+   "file": "ms_003_gb-eng_3001.mp4",
+   "sha256": "670a7b64e5b98f6f7bff6c3f70de01003c9e30b45f44665492e4104ff887a78e",
+   "head": "England vs \"What You Saying\": one marble, every note 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.432,
+   "report": {
+    "seconds": 19.11,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3540,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7072,
+     "predicted_tokens": 5010,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }

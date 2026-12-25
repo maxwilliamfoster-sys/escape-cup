@@ -8572,7 +8572,7 @@
    "theme": "song",
    "due": "2026-12-25T12:30:00+00:00",
    "buffer_id": "z:6b2d69553740fd39a4a76cd6",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_002_ng_2001.mp4",
    "length": 19.0,
    "loop": {},
@@ -8586,7 +8586,8 @@
    "n": 2,
    "a": "ng",
    "song": "Tkandz - NOT DONE YET",
-   "notes": 55
+   "notes": 55,
+   "link": "https://www.tiktok.com/@5lmvill/video/7723218314301820199"
   },
   {
    "edition": 7,
@@ -8595,7 +8596,7 @@
    "theme": "mint",
    "due": "2026-12-25T14:30:00+00:00",
    "buffer_id": "z:6b2d6a9274d8b8842652f86f",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m02_gbwlsjp_41584963065.mp4",
    "length": 20.8,
    "loop": {},
@@ -8609,7 +8610,8 @@
    "run": 3,
    "match": 2,
    "a": "gb-wls",
-   "b": "jp"
+   "b": "jp",
+   "link": "https://www.tiktok.com/@5lmvill/video/7723249237714095393"
   },
   {
    "edition": 7,
@@ -8618,7 +8620,7 @@
    "theme": "walnut",
    "due": "2026-12-25T16:30:00+00:00",
    "buffer_id": "z:6b2dc74f512f6a4e088be395",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m04_55373564097.mp4",
    "length": 22.9,
    "loop": {
@@ -8633,12 +8635,57 @@
    "r": 1,
    "m": 4,
    "a": "ch",
-   "b": "us"
+   "b": "us",
+   "link": "https://www.tiktok.com/@5lmvill/video/7723280158328720673"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-wls",
+   "seed": 25096217039,
+   "theme": "sky",
+   "due": "2026-12-26T12:30:00+00:00",
+   "buffer_id": "z:6b2eba851ecfcf60506c464a",
+   "status": "scheduled",
+   "file": "hr03_m03_gbwlskr_25096217039.mp4",
+   "length": 20.4,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "9275b86b1b273542bf27cc8c699f1b4f0ede88f33da8007e5c5a7b45c3da9102",
+    "checked_at": "2026-12-25T18:46:54+00:00"
+   },
+   "sound": "Vance Joy - Riptide",
+   "series": "homerun",
+   "run": 3,
+   "match": 3,
+   "a": "gb-wls",
+   "b": "kr"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-eng",
+   "seed": 3001,
+   "theme": "song",
+   "due": "2026-12-26T14:30:00+00:00",
+   "buffer_id": "z:6b2ebc07d605ee0624b9ed42",
+   "status": "scheduled",
+   "file": "ms_003_gb-eng_3001.mp4",
+   "length": 19.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "670a7b64e5b98f6f7bff6c3f70de01003c9e30b45f44665492e4104ff887a78e",
+    "checked_at": "2026-12-25T18:54:46+00:00"
+   },
+   "sound": "Lil Uzi Vert - What You Saying",
+   "series": "song",
+   "n": 3,
+   "a": "gb-eng",
+   "song": "Lil Uzi Vert - What You Saying",
+   "notes": 52
   }
  ],
  "recent_captions": [
-  "Every bounce restarts \"Not Another Progressive House\" until this ball escapes 🎵\nThe song restarted 16 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Uruguay 🇺🇾 vs Brazil 🇧🇷 in the escape rings. Who breaks the most?\nEscape Cup 7, Round of 32\nNext up: Scotland vs Japan - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #uruguay #brazil",
   "Trapped ball vs \"Horizon\": every bounce restarts the song 🎧\nCount the restarts (20) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵\nRound of 32 of Escape Cup 7 🏆\nNext up: Italy vs Egypt - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #japan",
   "Trapped ball vs \"Realm\": every bounce restarts the song 🎧\nThe song restarted 27 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
@@ -8676,13 +8723,10 @@
   "Wales vs Colombia: match 1 of Wales's run against every country\nMatch 1 of Wales's run · one loss and it's over · ball escape physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #colombia",
   "🇳🇬 Nigeria marble, 55 notes of \"NOT DONE YET\". Can it hit them all?\n55 notes, one marble, real physics simulation 🔊\nWhich country should go next? 👇\n🎵 NOT DONE YET by Tkandz\n#marblemusic #physicssimulation #nigeria #oddlysatisfying",
   "Wales vs Japan: match 2 of Wales's run against every country\nStreak so far: 1 · one loss and Wales's run is over · physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #japan",
-  "Ball escape simulation: Switzerland 🇨🇭 vs USA 🇺🇸\nRound of 16 of Escape Cup 7 🏆\nComing next: Poland vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #switzerland #usa"
+  "Ball escape simulation: Switzerland 🇨🇭 vs USA 🇺🇸\nRound of 16 of Escape Cup 7 🏆\nComing next: Poland vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #switzerland #usa",
+  "Wales vs South Korea: match 3 of Wales's run against every country\nStreak so far: 2 · one loss and Wales's run is over · physics simulation\nHow far will Wales get? Comment your guess 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #southkorea",
+  "England vs \"What You Saying\": one marble, every note 🏴󠁧󠁢󠁥󠁮󠁧󠁿\nEvery bounce is a note, 52 in a row. Physics simulation, sound on 🔊\nWhich country should go next? 👇\n🎵 What You Saying by Lil Uzi Vert\n#marblemusic #physicssimulation #england #oddlysatisfying"
  ],
  "seen_errors": [],
- "excluded_seeds": {
-  "7-1-4": [
-   55373564087
-  ]
- },
- "orphans_alerted": []
+ "excluded_seeds": {}
 }
