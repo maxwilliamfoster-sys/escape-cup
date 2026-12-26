@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25 15:11 UTC",
+ "updated": "2026-12-26 14:26 UTC",
  "summary": {
-  "views": 19463,
-  "retention": 0.3360655737704918,
+  "views": 19927,
+  "retention": 0.3319672131147541,
   "swipe_away": null,
-  "posts": 19,
+  "posts": 20,
   "note": "views = latest totals of posts from the last 7 days; retention = median avg % watched; TikTok gives no swipe-away via Buffer"
  },
  "actions": [
-  "escape-cup: running escape-cup-standings-1 (escape-cup-standings-1 · avg % watched at 72h: KEEP RUNNING — treatment 0.96x control (32.1 vs 33.3; 90% CI 0.87–1.05, p=0.638), n=18 vs 19 (min 10, max 20))"
+  "escape-cup: running escape-cup-standings-1 (escape-cup-standings-1 · avg % watched at 72h: KEEP RUNNING — treatment 0.96x control (32.1 vs 33.4; 90% CI 0.87–1.06, p=0.768), n=19 vs 20 (min 10, max 20))"
  ]
 }
