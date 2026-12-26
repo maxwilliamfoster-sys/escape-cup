@@ -9714,6 +9714,48 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-26T01:13:30+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m04_gbwlsnl_95620028046.mp4",
+   "sha256": "4567ae6e5145d1cfc6c1a6fd55db754ee28b714fa3efb248607c0a371fa40996",
+   "head": "Home nation run: Wales vs Netherlands, match 4. How far can Wales go?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.727,
+   "report": {
+    "seconds": 22.65,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3588,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7108,
+     "predicted_tokens": 5045,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }

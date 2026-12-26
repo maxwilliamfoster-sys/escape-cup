@@ -8683,10 +8683,32 @@
    "a": "gb-eng",
    "song": "Lil Uzi Vert - What You Saying",
    "notes": 52
+  },
+  {
+   "edition": 7,
+   "winner": "gb-wls",
+   "seed": 95620028046,
+   "theme": "walnut",
+   "due": "2026-12-26T16:30:00+00:00",
+   "buffer_id": "z:6b2f151edb808d3476b85906",
+   "status": "scheduled",
+   "file": "hr03_m04_gbwlsnl_95620028046.mp4",
+   "length": 22.6,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "4567ae6e5145d1cfc6c1a6fd55db754ee28b714fa3efb248607c0a371fa40996",
+    "checked_at": "2026-12-26T01:13:30+00:00"
+   },
+   "sound": "Shouse & David Guetta - Love Tonight (David Guetta Remix)",
+   "series": "homerun",
+   "run": 3,
+   "match": 4,
+   "a": "gb-wls",
+   "b": "nl"
   }
  ],
  "recent_captions": [
-  "Trapped ball vs \"Horizon\": every bounce restarts the song 🎧\nCount the restarts (20) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵\nRound of 32 of Escape Cup 7 🏆\nNext up: Italy vs Egypt - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #japan",
   "Trapped ball vs \"Realm\": every bounce restarts the song 🎧\nThe song restarted 27 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
   "Country ball escape - Italy 🇮🇹 vs Egypt 🇪🇬\nEscape Cup 7, Round of 32\nNext up: Belgium vs Vietnam - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #italy #egypt",
@@ -8725,7 +8747,8 @@
   "Wales vs Japan: match 2 of Wales's run against every country\nStreak so far: 1 · one loss and Wales's run is over · physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #japan",
   "Ball escape simulation: Switzerland 🇨🇭 vs USA 🇺🇸\nRound of 16 of Escape Cup 7 🏆\nComing next: Poland vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #switzerland #usa",
   "Wales vs South Korea: match 3 of Wales's run against every country\nStreak so far: 2 · one loss and Wales's run is over · physics simulation\nHow far will Wales get? Comment your guess 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #southkorea",
-  "England vs \"What You Saying\": one marble, every note 🏴󠁧󠁢󠁥󠁮󠁧󠁿\nEvery bounce is a note, 52 in a row. Physics simulation, sound on 🔊\nWhich country should go next? 👇\n🎵 What You Saying by Lil Uzi Vert\n#marblemusic #physicssimulation #england #oddlysatisfying"
+  "England vs \"What You Saying\": one marble, every note 🏴󠁧󠁢󠁥󠁮󠁧󠁿\nEvery bounce is a note, 52 in a row. Physics simulation, sound on 🔊\nWhich country should go next? 👇\n🎵 What You Saying by Lil Uzi Vert\n#marblemusic #physicssimulation #england #oddlysatisfying",
+  "Home nation run: Wales vs Netherlands, match 4. How far can Wales go?\nStreak so far: 3 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #netherlands"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
