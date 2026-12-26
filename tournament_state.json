@@ -196,11 +196,11 @@
    {
     "a": "pl",
     "b": "co",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "co",
+    "seed": 138569434033,
+    "melody": "sky",
+    "posted": "2026-12-27T12:30:00+00:00",
+    "buffer_id": "z:6b2ffd9503b5c988f24aca1d"
    },
    {
     "a": "gb-eng",
@@ -242,7 +242,7 @@
    },
    {
     "a": "us",
-    "b": null,
+    "b": "co",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 207,
+ "posts": 208,
  "log": [
   {
    "edition": 1,
@@ -8645,7 +8645,7 @@
    "theme": "sky",
    "due": "2026-12-26T12:30:00+00:00",
    "buffer_id": "z:6b2eba851ecfcf60506c464a",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m03_gbwlskr_25096217039.mp4",
    "length": 20.4,
    "loop": {},
@@ -8659,7 +8659,8 @@
    "run": 3,
    "match": 3,
    "a": "gb-wls",
-   "b": "kr"
+   "b": "kr",
+   "link": "https://www.tiktok.com/@5lmvill/video/7723589390542392609"
   },
   {
    "edition": 7,
@@ -8668,7 +8669,7 @@
    "theme": "song",
    "due": "2026-12-26T14:30:00+00:00",
    "buffer_id": "z:6b2ebc07d605ee0624b9ed42",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_003_gb-eng_3001.mp4",
    "length": 19.1,
    "loop": {},
@@ -8682,7 +8683,8 @@
    "n": 3,
    "a": "gb-eng",
    "song": "Lil Uzi Vert - What You Saying",
-   "notes": 52
+   "notes": 52,
+   "link": "https://www.tiktok.com/@5lmvill/video/7723620276386270497"
   },
   {
    "edition": 7,
@@ -8691,7 +8693,7 @@
    "theme": "walnut",
    "due": "2026-12-26T16:30:00+00:00",
    "buffer_id": "z:6b2f151edb808d3476b85906",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m04_gbwlsnl_95620028046.mp4",
    "length": 22.6,
    "loop": {},
@@ -8705,11 +8707,35 @@
    "run": 3,
    "match": 4,
    "a": "gb-wls",
-   "b": "nl"
+   "b": "nl",
+   "link": "https://www.tiktok.com/@5lmvill/video/7723651240088980775"
+  },
+  {
+   "edition": 7,
+   "winner": "co",
+   "seed": 138569434033,
+   "theme": "sky",
+   "due": "2026-12-27T12:30:00+00:00",
+   "buffer_id": "z:6b2ffd9503b5c988f24aca1d",
+   "status": "scheduled",
+   "file": "ec07_r1_m05_138569434033.mp4",
+   "length": 22.8,
+   "loop": {
+    "escape-cup-standings-1": "control"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "97a6f917a6a3b3426d41c62d2298c855678efe12c8ab2f353726947f9cb6ea27",
+    "checked_at": "2026-12-26T17:45:10+00:00"
+   },
+   "sound": "Baby Jane - Eternal Embrace - Sped Up",
+   "r": 1,
+   "m": 5,
+   "a": "pl",
+   "b": "co"
   }
  ],
  "recent_captions": [
-  "Country ball escape - Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Japan 🇯🇵\nRound of 32 of Escape Cup 7 🏆\nNext up: Italy vs Egypt - who's your pick? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #scotland #japan",
   "Trapped ball vs \"Realm\": every bounce restarts the song 🎧\nThe song restarted 27 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
   "Country ball escape - Italy 🇮🇹 vs Egypt 🇪🇬\nEscape Cup 7, Round of 32\nNext up: Belgium vs Vietnam - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #italy #egypt",
   "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧\nThe song restarted 20 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
@@ -8748,9 +8774,9 @@
   "Ball escape simulation: Switzerland 🇨🇭 vs USA 🇺🇸\nRound of 16 of Escape Cup 7 🏆\nComing next: Poland vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #switzerland #usa",
   "Wales vs South Korea: match 3 of Wales's run against every country\nStreak so far: 2 · one loss and Wales's run is over · physics simulation\nHow far will Wales get? Comment your guess 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #southkorea",
   "England vs \"What You Saying\": one marble, every note 🏴󠁧󠁢󠁥󠁮󠁧󠁿\nEvery bounce is a note, 52 in a row. Physics simulation, sound on 🔊\nWhich country should go next? 👇\n🎵 What You Saying by Lil Uzi Vert\n#marblemusic #physicssimulation #england #oddlysatisfying",
-  "Home nation run: Wales vs Netherlands, match 4. How far can Wales go?\nStreak so far: 3 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #netherlands"
+  "Home nation run: Wales vs Netherlands, match 4. How far can Wales go?\nStreak so far: 3 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #netherlands",
+  "Ball escape simulation: Poland 🇵🇱 vs Colombia 🇨🇴\nRound of 16 of Escape Cup 7 🏆\nNext up: England vs Ukraine - who's your pick? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #poland #colombia"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {}
 }
