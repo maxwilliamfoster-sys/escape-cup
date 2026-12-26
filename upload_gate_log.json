@@ -9798,6 +9798,84 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-26T21:50:49+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m05_gbwlses_139656356012.mp4",
+   "sha256": "5d039b54ed9a02c6daa0cf6446b7c2b79417c7e78e191533eec8d66d108a1504",
+   "head": "Home nation run: Wales vs Spain, match 5. How far can Wales go?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.887,
+   "report": {
+    "seconds": 16.45,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 9,
+    "quality": 9,
+    "tokens": 3558,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7109,
+     "predicted_tokens": 5046,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-26T21:59:07+00:00",
+   "platform": "tiktok",
+   "file": "ms_004_ar_4001.mp4",
+   "sha256": "88dfeee964eecaa5ba3dbc723fad14d275ea491237e420748beec2eda2bc584e",
+   "head": "One Argentina marble plays \"Extraordinary Moment\" 🇦🇷",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.381,
+   "report": {
+    "seconds": 19.08,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }

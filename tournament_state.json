@@ -8733,11 +8733,55 @@
    "m": 5,
    "a": "pl",
    "b": "co"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-wls",
+   "seed": 139656356012,
+   "theme": "coral",
+   "due": "2026-12-27T14:30:00+00:00",
+   "buffer_id": "z:6b30371fb4c4c0cfcb628927",
+   "status": "scheduled",
+   "file": "hr03_m05_gbwlses_139656356012.mp4",
+   "length": 16.4,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "5d039b54ed9a02c6daa0cf6446b7c2b79417c7e78e191533eec8d66d108a1504",
+    "checked_at": "2026-12-26T21:50:49+00:00"
+   },
+   "sound": "Petit Biscuit - Sunset Lover",
+   "series": "homerun",
+   "run": 3,
+   "match": 5,
+   "a": "gb-wls",
+   "b": "es"
+  },
+  {
+   "edition": 7,
+   "winner": "ar",
+   "seed": 4001,
+   "theme": "song",
+   "due": "2026-12-27T16:30:00+00:00",
+   "buffer_id": "z:6b3038b578dba6a2412fd173",
+   "status": "scheduled",
+   "file": "ms_004_ar_4001.mp4",
+   "length": 19.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "88dfeee964eecaa5ba3dbc723fad14d275ea491237e420748beec2eda2bc584e",
+    "checked_at": "2026-12-26T21:59:07+00:00"
+   },
+   "sound": "Chilløut & D'Michel Leb - Extraordinary Moment",
+   "series": "song",
+   "n": 4,
+   "a": "ar",
+   "song": "Chilløut & D'Michel Leb - Extraordinary Moment",
+   "notes": 60
   }
  ],
  "recent_captions": [
-  "Trapped ball vs \"Realm\": every bounce restarts the song 🎧\nThe song restarted 27 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
-  "Country ball escape - Italy 🇮🇹 vs Egypt 🇪🇬\nEscape Cup 7, Round of 32\nNext up: Belgium vs Vietnam - who's your pick? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #italy #egypt",
   "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧\nThe song restarted 20 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: Belgium 🇧🇪 vs Vietnam 🇻🇳\nRound of 32 of Escape Cup 7 🏆\nNext up: Ireland vs Switzerland - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #belgium #vietnam",
   "Physics simulation: one bounce, one song restart. Can it escape? 🎶\n21 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #oddlysatisfying",
@@ -8775,7 +8819,9 @@
   "Wales vs South Korea: match 3 of Wales's run against every country\nStreak so far: 2 · one loss and Wales's run is over · physics simulation\nHow far will Wales get? Comment your guess 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #southkorea",
   "England vs \"What You Saying\": one marble, every note 🏴󠁧󠁢󠁥󠁮󠁧󠁿\nEvery bounce is a note, 52 in a row. Physics simulation, sound on 🔊\nWhich country should go next? 👇\n🎵 What You Saying by Lil Uzi Vert\n#marblemusic #physicssimulation #england #oddlysatisfying",
   "Home nation run: Wales vs Netherlands, match 4. How far can Wales go?\nStreak so far: 3 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #netherlands",
-  "Ball escape simulation: Poland 🇵🇱 vs Colombia 🇨🇴\nRound of 16 of Escape Cup 7 🏆\nNext up: England vs Ukraine - who's your pick? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #poland #colombia"
+  "Ball escape simulation: Poland 🇵🇱 vs Colombia 🇨🇴\nRound of 16 of Escape Cup 7 🏆\nNext up: England vs Ukraine - who's your pick? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #poland #colombia",
+  "Home nation run: Wales vs Spain, match 5. How far can Wales go?\nStreak so far: 4 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #wales #spain",
+  "One Argentina marble plays \"Extraordinary Moment\" 🇦🇷\nEvery bounce is a note, 60 in a row. Physics simulation, sound on 🔊\nWhich song and country next? 👇\n🎵 Extraordinary Moment by Chilløut & D'Michel Leb\n#marblemusic #physicssimulation #argentina #satisfying"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
