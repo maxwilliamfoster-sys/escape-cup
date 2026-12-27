@@ -9876,6 +9876,212 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-27T19:48:40+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "e6eb31b23e3edef39182d3d9872ff237fc508ddaf53f8475cc6222a69fd34e0a",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.932,
+   "report": {
+    "seconds": 22.52,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 4,
+    "quality": 8,
+    "tokens": 3712,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7110,
+     "predicted_tokens": 5047,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-27T19:51:41+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "16cb87c11203251d3f5b7c4d640a3425b4077329d7446df37a0db2c7723a1126",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.474,
+   "report": {
+    "seconds": 15.27,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 4,
+    "quality": 8,
+    "tokens": 3740,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7114,
+     "predicted_tokens": 5051,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-27T19:55:04+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "44252eb47c34ac0a93e5fa367bd3bf03961ee2a7a8b2681c44da9f1a07d31d8d",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.932,
+   "report": {
+    "seconds": 17.27,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 4,
+    "quality": 8,
+    "tokens": 3821,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7103,
+     "predicted_tokens": 5041,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-27T19:59:29+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m06_gbwlseg_144700676047.mp4",
+   "sha256": "c6612cdae2bbd260be2248cb9ee60116c6b15bceb0176a953c2cb1a98991f01e",
+   "head": "Home nation run: Wales vs Egypt, match 6. How far can Wales go?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.932,
+   "report": {
+    "seconds": 23.05,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-27T20:05:14+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r1_m06_75425206119.mp4",
+   "sha256": "0381f21454df6ee76f716a8c3b2c5383d26525b3bd61f33b71a0aa3f39f513fd",
+   "head": "Country ball escape - England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Ukraine 🇺🇦",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "QC true_peak (…)",
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.582,
+   "report": {
+    "seconds": 23.12,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }

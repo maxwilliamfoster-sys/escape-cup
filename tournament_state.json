@@ -205,11 +205,11 @@
    {
     "a": "gb-eng",
     "b": "ua",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "ua",
+    "seed": 75425206119,
+    "melody": "coral",
+    "posted": "2026-12-28T14:30:00+00:00",
+    "buffer_id": "z:6b316fda1e8e1e6959d0232e"
    },
    {
     "a": "id",
@@ -250,7 +250,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "ua",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 208,
+ "posts": 209,
  "log": [
   {
    "edition": 1,
@@ -8742,7 +8742,7 @@
    "theme": "coral",
    "due": "2026-12-27T14:30:00+00:00",
    "buffer_id": "z:6b30371fb4c4c0cfcb628927",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m05_gbwlses_139656356012.mp4",
    "length": 16.4,
    "loop": {},
@@ -8756,7 +8756,8 @@
    "run": 3,
    "match": 5,
    "a": "gb-wls",
-   "b": "es"
+   "b": "es",
+   "link": "https://www.tiktok.com/@5lmvill/video/7723991372474125601"
   },
   {
    "edition": 7,
@@ -8765,7 +8766,7 @@
    "theme": "song",
    "due": "2026-12-27T16:30:00+00:00",
    "buffer_id": "z:6b3038b578dba6a2412fd173",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_004_ar_4001.mp4",
    "length": 19.1,
    "loop": {},
@@ -8779,12 +8780,58 @@
    "n": 4,
    "a": "ar",
    "song": "Chilløut & D'Michel Leb - Extraordinary Moment",
-   "notes": 60
+   "notes": 60,
+   "link": "https://www.tiktok.com/@5lmvill/video/7724022370473610535"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-wls",
+   "seed": 144700676047,
+   "theme": "sky",
+   "due": "2026-12-28T12:30:00+00:00",
+   "buffer_id": "z:6b316e822b4b655fde67956e",
+   "status": "scheduled",
+   "file": "hr03_m06_gbwlseg_144700676047.mp4",
+   "length": 23.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "c6612cdae2bbd260be2248cb9ee60116c6b15bceb0176a953c2cb1a98991f01e",
+    "checked_at": "2026-12-27T19:59:29+00:00"
+   },
+   "sound": "Temper City - Self Aware",
+   "series": "homerun",
+   "run": 3,
+   "match": 6,
+   "a": "gb-wls",
+   "b": "eg"
+  },
+  {
+   "edition": 7,
+   "winner": "ua",
+   "seed": 75425206119,
+   "theme": "coral",
+   "due": "2026-12-28T14:30:00+00:00",
+   "buffer_id": "z:6b316fda1e8e1e6959d0232e",
+   "status": "scheduled",
+   "file": "ec07_r1_m06_75425206119.mp4",
+   "length": 23.1,
+   "loop": {
+    "escape-cup-standings-1": "variant"
+   },
+   "gate": {
+    "ok": true,
+    "sha256": "0381f21454df6ee76f716a8c3b2c5383d26525b3bd61f33b71a0aa3f39f513fd",
+    "checked_at": "2026-12-27T20:05:14+00:00"
+   },
+   "sound": "Anderson .Paak - Off The Ground",
+   "r": 1,
+   "m": 6,
+   "a": "gb-eng",
+   "b": "ua"
   }
  ],
  "recent_captions": [
-  "Trapped ball vs \"Ibiza\": every bounce restarts the song 🎧\nThe song restarted 20 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Ball escape simulation: Belgium 🇧🇪 vs Vietnam 🇻🇳\nRound of 32 of Escape Cup 7 🏆\nNext up: Ireland vs Switzerland - who's your pick? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #belgium #vietnam",
   "Physics simulation: one bounce, one song restart. Can it escape? 🎶\n21 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #oddlysatisfying",
   "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings\nEscape Cup 7, Round of 32\nNext up: South Korea vs USA - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #switzerland",
   "Trapped ball vs \"Norman Manley\": every bounce restarts the song 🎧\nCount the restarts (43) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
@@ -8822,9 +8869,16 @@
   "Home nation run: Wales vs Netherlands, match 4. How far can Wales go?\nStreak so far: 3 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #netherlands",
   "Ball escape simulation: Poland 🇵🇱 vs Colombia 🇨🇴\nRound of 16 of Escape Cup 7 🏆\nNext up: England vs Ukraine - who's your pick? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #poland #colombia",
   "Home nation run: Wales vs Spain, match 5. How far can Wales go?\nStreak so far: 4 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #wales #spain",
-  "One Argentina marble plays \"Extraordinary Moment\" 🇦🇷\nEvery bounce is a note, 60 in a row. Physics simulation, sound on 🔊\nWhich song and country next? 👇\n🎵 Extraordinary Moment by Chilløut & D'Michel Leb\n#marblemusic #physicssimulation #argentina #satisfying"
+  "One Argentina marble plays \"Extraordinary Moment\" 🇦🇷\nEvery bounce is a note, 60 in a row. Physics simulation, sound on 🔊\nWhich song and country next? 👇\n🎵 Extraordinary Moment by Chilløut & D'Michel Leb\n#marblemusic #physicssimulation #argentina #satisfying",
+  "Home nation run: Wales vs Egypt, match 6. How far can Wales go?\nStreak so far: 5 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #egypt",
+  "Country ball escape - England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Ukraine 🇺🇦\nRound of 16 of Escape Cup 7 🏆\nNext up: Indonesia vs France - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #ukraine"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {
+  "homerun-3-6": [
+   144700676023,
+   144700676031,
+   144700676061
+  ]
+ }
 }
