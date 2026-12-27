@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26 14:26 UTC",
+ "updated": "2026-12-27 14:48 UTC",
  "summary": {
-  "views": 19927,
-  "retention": 0.3319672131147541,
+  "views": 19957,
+  "retention": 0.32984293193717273,
   "swipe_away": null,
-  "posts": 20,
+  "posts": 21,
   "note": "views = latest totals of posts from the last 7 days; retention = median avg % watched; TikTok gives no swipe-away via Buffer"
  },
  "actions": [
