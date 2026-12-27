@@ -8717,7 +8717,7 @@
    "theme": "sky",
    "due": "2026-12-27T12:30:00+00:00",
    "buffer_id": "z:6b2ffd9503b5c988f24aca1d",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m05_138569434033.mp4",
    "length": 22.8,
    "loop": {
@@ -8732,7 +8732,8 @@
    "r": 1,
    "m": 5,
    "a": "pl",
-   "b": "co"
+   "b": "co",
+   "link": "https://www.tiktok.com/@5lmvill/video/7723960486609292577"
   },
   {
    "edition": 7,
