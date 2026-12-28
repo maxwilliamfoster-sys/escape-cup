@@ -4,6 +4,7 @@
  "values": {
   "format": "cup",
   "hook_text": "Which country breaks more rings?",
-  "pacing": "normal"
+  "pacing": "normal",
+  "standings": "off"
  }
 }
