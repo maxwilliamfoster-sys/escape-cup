@@ -10126,6 +10126,161 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-28T22:31:12+00:00",
+   "platform": "tiktok",
+   "file": "ms_005_ie_5001.mp4",
+   "sha256": "207b84cfe418be864ebabc40653789be986d100636e84302423ec56daa6ee9cb",
+   "head": "🇮🇪 Ireland marble, 47 notes of \"smezir 2 (Mega Slowed)\". Can it hit them all?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.351,
+   "report": {
+    "seconds": 19.02,
+    "lufs": -16.0,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3532,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7065,
+     "predicted_tokens": 5004,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-28T22:35:26+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "598906f05c38c542ae4e57f795a914e44381c449c448b22464d889fd80528a88",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.437,
+   "report": {
+    "seconds": 21.67,
+    "lufs": -16.6,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 4,
+    "quality": 8,
+    "tokens": 3760,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7109,
+     "predicted_tokens": 5047,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-28T22:39:55+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m08_gbwlsng_35398937095.mp4",
+   "sha256": "e6f5ee99d473b02891db3fd2caa71c5fdd2d4b12517676b1437bfe82ca0cf112",
+   "head": "Home nation run: Wales vs Nigeria, match 8. How far can Wales go?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.921,
+   "report": {
+    "seconds": 24.28,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
+  },
+  {
+   "checked_at": "2026-12-28T22:45:14+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r1_m07_111272418068.mp4",
+   "sha256": "a384ea8ae7a85b94b17fb516bec5c3492417cf8d5859c5d25fc17f2249d72c0c",
+   "head": "Which country breaks more rings? Indonesia 🇮🇩 vs France 🇫🇷 ball escape",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [cap]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.376,
+   "report": {
+    "seconds": 20.72,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "cap": true,
+    "reason": "cap"
+   }
   }
  ]
 }

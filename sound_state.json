@@ -77,18 +77,34 @@
   },
   "z:6b316e822b4b655fde67956e": {
    "sound": "7600130441848687390",
-   "name": "Temper City - Self Aware"
+   "name": "Temper City - Self Aware",
+   "result": "sent"
   },
   "z:6b316fda1e8e1e6959d0232e": {
    "sound": "6757053905734993922",
-   "name": "Anderson .Paak - Off The Ground"
+   "name": "Anderson .Paak - Off The Ground",
+   "result": "sent"
   },
   "z:6b31b6e88585605c6a6b1f02": {
    "sound": "6953565401457149953",
-   "name": "Hiatus Kaiyote - Red Room"
+   "name": "Hiatus Kaiyote - Red Room",
+   "result": "sent"
+  },
+  "z:6b32e33fa57d898dabc8d266": {
+   "sound": "7494093792338561041",
+   "name": "ilyhiryu - smezir 2 (Mega Slowed)"
+  },
+  "z:6b32e5946cf329a939e35657": {
+   "sound": "7478839760934324240",
+   "name": "Baby Jane - Eternal Embrace - Sped Up"
+  },
+  "z:6b32e6d1ad4dd735195f1555": {
+   "sound": "7473891880482523152",
+   "name": "Petit Biscuit - Sunset Lover"
   }
  },
  "bad": {
-  "7483181394770675713": "Skabe - S'enfuir par les toits: vocals in French cannot be checked"
+  "7483181394770675713": "Skabe - S'enfuir par les toits: vocals in French cannot be checked",
+  "7586832819629901825": "Lil Uzi Vert - What You Saying: vocals in French cannot be checked"
  }
 }

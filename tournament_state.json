@@ -214,11 +214,11 @@
    {
     "a": "id",
     "b": "fr",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "fr",
+    "seed": 111272418068,
+    "melody": "oak",
+    "posted": "2026-12-29T16:30:00+00:00",
+    "buffer_id": "z:6b32e6d1ad4dd735195f1555"
    }
   ],
   [
@@ -251,7 +251,7 @@
    },
    {
     "a": "ua",
-    "b": null,
+    "b": "fr",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 209,
+ "posts": 210,
  "log": [
   {
    "edition": 1,
@@ -8790,7 +8790,7 @@
    "theme": "sky",
    "due": "2026-12-28T12:30:00+00:00",
    "buffer_id": "z:6b316e822b4b655fde67956e",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m06_gbwlseg_144700676047.mp4",
    "length": 23.1,
    "loop": {},
@@ -8804,7 +8804,8 @@
    "run": 3,
    "match": 6,
    "a": "gb-wls",
-   "b": "eg"
+   "b": "eg",
+   "link": "https://www.tiktok.com/@5lmvill/video/7724331571259378977"
   },
   {
    "edition": 7,
@@ -8813,7 +8814,7 @@
    "theme": "coral",
    "due": "2026-12-28T14:30:00+00:00",
    "buffer_id": "z:6b316fda1e8e1e6959d0232e",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m06_75425206119.mp4",
    "length": 23.1,
    "loop": {
@@ -8828,7 +8829,8 @@
    "r": 1,
    "m": 6,
    "a": "gb-eng",
-   "b": "ua"
+   "b": "ua",
+   "link": "https://www.tiktok.com/@5lmvill/video/7724362425612487969"
   },
   {
    "edition": 7,
@@ -8837,7 +8839,7 @@
    "theme": "oak",
    "due": "2026-12-28T16:30:00+00:00",
    "buffer_id": "z:6b31b6e88585605c6a6b1f02",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m07_gbwlspt_115226315100.mp4",
    "length": 24.4,
    "loop": {},
@@ -8851,13 +8853,79 @@
    "run": 3,
    "match": 7,
    "a": "gb-wls",
-   "b": "pt"
+   "b": "pt",
+   "link": "https://www.tiktok.com/@5lmvill/video/7724393424736046369"
+  },
+  {
+   "edition": 7,
+   "winner": "ie",
+   "seed": 5001,
+   "theme": "song",
+   "due": "2026-12-29T12:30:00+00:00",
+   "buffer_id": "z:6b32e33fa57d898dabc8d266",
+   "status": "scheduled",
+   "file": "ms_005_ie_5001.mp4",
+   "length": 19.0,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "207b84cfe418be864ebabc40653789be986d100636e84302423ec56daa6ee9cb",
+    "checked_at": "2026-12-28T22:31:12+00:00"
+   },
+   "sound": "ilyhiryu - smezir 2 (Mega Slowed)",
+   "series": "song",
+   "n": 5,
+   "a": "ie",
+   "song": "ilyhiryu - smezir 2 (Mega Slowed)",
+   "notes": 47
+  },
+  {
+   "edition": 7,
+   "winner": "ng",
+   "seed": 35398937095,
+   "theme": "coral",
+   "due": "2026-12-29T14:30:00+00:00",
+   "buffer_id": "z:6b32e5946cf329a939e35657",
+   "status": "scheduled",
+   "file": "hr03_m08_gbwlsng_35398937095.mp4",
+   "length": 24.3,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "e6f5ee99d473b02891db3fd2caa71c5fdd2d4b12517676b1437bfe82ca0cf112",
+    "checked_at": "2026-12-28T22:39:55+00:00"
+   },
+   "sound": "Baby Jane - Eternal Embrace - Sped Up",
+   "series": "homerun",
+   "run": 3,
+   "match": 8,
+   "a": "gb-wls",
+   "b": "ng"
+  },
+  {
+   "edition": 7,
+   "winner": "fr",
+   "seed": 111272418068,
+   "theme": "oak",
+   "due": "2026-12-29T16:30:00+00:00",
+   "buffer_id": "z:6b32e6d1ad4dd735195f1555",
+   "status": "scheduled",
+   "file": "ec07_r1_m07_111272418068.mp4",
+   "length": 20.7,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "a384ea8ae7a85b94b17fb516bec5c3492417cf8d5859c5d25fc17f2249d72c0c",
+    "checked_at": "2026-12-28T22:45:14+00:00"
+   },
+   "sound": "Petit Biscuit - Sunset Lover",
+   "r": 1,
+   "m": 7,
+   "a": "id",
+   "b": "fr"
   }
  ],
  "recent_captions": [
-  "Ireland 🇮🇪 or Switzerland 🇨🇭? Physics decides which country breaks more rings\nEscape Cup 7, Round of 32\nNext up: South Korea vs USA - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #switzerland",
-  "Trapped ball vs \"Norman Manley\": every bounce restarts the song 🎧\nCount the restarts (43) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Ball escape simulation: South Korea 🇰🇷 vs USA 🇺🇸\nRound of 32 of Escape Cup 7 🏆\nComing next: Netherlands vs Poland. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #southkorea #usa",
   "Every bounce restarts \"Norman Manley\" until this ball escapes 🎵\nCount the restarts (22) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
   "Country ball escape - Netherlands 🇳🇱 vs Poland 🇵🇱\nRound of 32 · Escape Cup 7\nComing next: Colombia vs Philippines. Who takes it? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #netherlands #poland",
   "Every bounce restarts \"Baker's Dozen\" until this ball escapes 🎵\n17 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
@@ -8894,15 +8962,15 @@
   "One Argentina marble plays \"Extraordinary Moment\" 🇦🇷\nEvery bounce is a note, 60 in a row. Physics simulation, sound on 🔊\nWhich song and country next? 👇\n🎵 Extraordinary Moment by Chilløut & D'Michel Leb\n#marblemusic #physicssimulation #argentina #satisfying",
   "Home nation run: Wales vs Egypt, match 6. How far can Wales go?\nStreak so far: 5 · one loss and Wales's run is over · physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #egypt",
   "Country ball escape - England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Ukraine 🇺🇦\nRound of 16 of Escape Cup 7 🏆\nNext up: Indonesia vs France - who's your pick? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #ukraine",
-  "Wales vs Portugal: match 7 of Wales's run against every country\nWales has won 6 in a row so far · ball escape physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #portugal"
+  "Wales vs Portugal: match 7 of Wales's run against every country\nWales has won 6 in a row so far · ball escape physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #portugal",
+  "🇮🇪 Ireland marble, 47 notes of \"smezir 2 (Mega Slowed)\". Can it hit them all?\nPhysics simulation: gravity and 47 bounces, sound on 🔊\nWhich song and country next? 👇\n🎵 smezir 2 (Mega Slowed) by ilyhiryu\n#marblemusic #physicssimulation #ireland #simulation",
+  "Home nation run: Wales vs Nigeria, match 8. How far can Wales go?\nWales has won 7 in a row so far · ball escape physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #wales #nigeria",
+  "Which country breaks more rings? Indonesia 🇮🇩 vs France 🇫🇷 ball escape\nRound of 16 of Escape Cup 7 🏆\nNext up: Canada vs Turkey - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #indonesia #france"
  ],
  "seen_errors": [],
  "excluded_seeds": {
-  "homerun-3-6": [
-   144700676023,
-   144700676031,
-   144700676061
+  "homerun-3-8": [
+   35398937092
   ]
- },
- "orphans_alerted": []
+ }
 }
