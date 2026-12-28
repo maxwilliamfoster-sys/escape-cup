@@ -10082,6 +10082,50 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-28T01:08:16+00:00",
+   "platform": "tiktok",
+   "file": "hr03_m07_gbwlspt_115226315100.mp4",
+   "sha256": "efb4df5d071d74d35299532d116d5b090c31be5a4ae2946469caf21df66c1445",
+   "head": "Wales vs Portugal: match 7 of Wales's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.926,
+   "report": {
+    "seconds": 24.43,
+    "lufs": -16.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3576,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7110,
+     "predicted_tokens": 5048,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
