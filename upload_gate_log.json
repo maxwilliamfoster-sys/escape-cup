@@ -10358,6 +10358,92 @@
     "quota": true,
     "reason": "quota"
    }
+  },
+  {
+   "checked_at": "2026-12-29T23:39:13+00:00",
+   "platform": "tiktok",
+   "file": "ms_006_it_6001.mp4",
+   "sha256": "8af643ea91d26c1711f47a964c69e4b711fdd47b8afa46b07893d63934da1267",
+   "head": "Italy vs \"i love u.\": one marble, every note 🇮🇹",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.427,
+   "report": {
+    "seconds": 19.1,
+    "lufs": -16.1,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 9,
+    "tokens": 3526,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7049,
+     "predicted_tokens": 4988,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-29T23:42:48+00:00",
+   "platform": "tiktok",
+   "file": "hr04_m02_iede_244644140016.mp4",
+   "sha256": "d76698a038eed184551753d2c95b04693c025ee954754f2604bb239726cb5808",
+   "head": "Ireland vs Germany: match 2 of Ireland's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.93,
+   "report": {
+    "seconds": 23.1,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3570,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7107,
+     "predicted_tokens": 5044,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }

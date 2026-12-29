@@ -8949,11 +8949,55 @@
    "match": 1,
    "a": "ie",
    "b": "pl"
+  },
+  {
+   "edition": 7,
+   "winner": "it",
+   "seed": 6001,
+   "theme": "song",
+   "due": "2026-12-30T14:30:00+00:00",
+   "buffer_id": "z:6b3444b0bdbf9f90a74804f9",
+   "status": "scheduled",
+   "file": "ms_006_it_6001.mp4",
+   "length": 19.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "8af643ea91d26c1711f47a964c69e4b711fdd47b8afa46b07893d63934da1267",
+    "checked_at": "2026-12-29T23:39:13+00:00"
+   },
+   "sound": "wiv - i love u.",
+   "series": "song",
+   "n": 6,
+   "a": "it",
+   "song": "wiv - i love u.",
+   "notes": 51
+  },
+  {
+   "edition": 7,
+   "winner": "ie",
+   "seed": 244644140016,
+   "theme": "oak",
+   "due": "2026-12-30T16:30:00+00:00",
+   "buffer_id": "z:6b3445ce63edb8cb53e432f3",
+   "status": "scheduled",
+   "file": "hr04_m02_iede_244644140016.mp4",
+   "length": 23.1,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "d76698a038eed184551753d2c95b04693c025ee954754f2604bb239726cb5808",
+    "checked_at": "2026-12-29T23:42:48+00:00"
+   },
+   "sound": "Anderson .Paak - Off The Ground",
+   "series": "homerun",
+   "run": 4,
+   "match": 2,
+   "a": "ie",
+   "b": "de"
   }
  ],
  "recent_captions": [
-  "Country ball escape - Netherlands 🇳🇱 vs Poland 🇵🇱\nRound of 32 · Escape Cup 7\nComing next: Colombia vs Philippines. Who takes it? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #netherlands #poland",
-  "Every bounce restarts \"Baker's Dozen\" until this ball escapes 🎵\n17 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: Colombia 🇨🇴 vs Philippines 🇵🇭\nRound of 32 · Escape Cup 7\nNext up: England vs Portugal - who's your pick? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #colombia #philippines",
   "Trapped ball vs \"That's Alright\": every bounce restarts the song 🎧\nThe song restarted 22 times. Sound on for the escape 🔊\nDid you count the restarts? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #oddlysatisfying",
   "Which country breaks more rings? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Portugal 🇵🇹 ball escape\nRound of 32 · Escape Cup 7\nComing next: Germany vs Ukraine. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #england #portugal",
@@ -8991,7 +9035,9 @@
   "🇮🇪 Ireland marble, 47 notes of \"smezir 2 (Mega Slowed)\". Can it hit them all?\nPhysics simulation: gravity and 47 bounces, sound on 🔊\nWhich song and country next? 👇\n🎵 smezir 2 (Mega Slowed) by ilyhiryu\n#marblemusic #physicssimulation #ireland #simulation",
   "Home nation run: Wales vs Nigeria, match 8. How far can Wales go?\nWales has won 7 in a row so far · ball escape physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #wales #nigeria",
   "Which country breaks more rings? Indonesia 🇮🇩 vs France 🇫🇷 ball escape\nRound of 16 of Escape Cup 7 🏆\nNext up: Canada vs Turkey - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #indonesia #france",
-  "Ireland vs Poland: match 1 of Ireland's run against every country\nMatch 1 of Ireland's run · one loss and it's over · ball escape physics simulation\nHow far will Ireland get? Comment your guess 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #poland"
+  "Ireland vs Poland: match 1 of Ireland's run against every country\nMatch 1 of Ireland's run · one loss and it's over · ball escape physics simulation\nHow far will Ireland get? Comment your guess 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #poland",
+  "Italy vs \"i love u.\": one marble, every note 🇮🇹\nEvery bounce is a note, 51 in a row. Physics simulation, sound on 🔊\nName your country for the next one 👇\n🎵 i love u. by wiv\n#marblemusic #physicssimulation #italy #simulation",
+  "Ireland vs Germany: match 2 of Ireland's run against every country\nIreland has won 1 in a row so far · ball escape physics simulation\nEngland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #ireland #germany"
  ],
  "seen_errors": [],
  "excluded_seeds": {
