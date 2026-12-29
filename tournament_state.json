@@ -8863,7 +8863,7 @@
    "theme": "song",
    "due": "2026-12-29T12:30:00+00:00",
    "buffer_id": "z:6b32e33fa57d898dabc8d266",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_005_ie_5001.mp4",
    "length": 19.0,
    "loop": {},
@@ -8877,7 +8877,8 @@
    "n": 5,
    "a": "ie",
    "song": "ilyhiryu - smezir 2 (Mega Slowed)",
-   "notes": 47
+   "notes": 47,
+   "link": "https://www.tiktok.com/@5lmvill/video/7724702634170420513"
   },
   {
    "edition": 7,
@@ -8886,7 +8887,7 @@
    "theme": "coral",
    "due": "2026-12-29T14:30:00+00:00",
    "buffer_id": "z:6b32e5946cf329a939e35657",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr03_m08_gbwlsng_35398937095.mp4",
    "length": 24.3,
    "loop": {},
@@ -8900,7 +8901,8 @@
    "run": 3,
    "match": 8,
    "a": "gb-wls",
-   "b": "ng"
+   "b": "ng",
+   "link": "https://www.tiktok.com/@5lmvill/video/7724733613329239329"
   },
   {
    "edition": 7,
@@ -8909,7 +8911,7 @@
    "theme": "oak",
    "due": "2026-12-29T16:30:00+00:00",
    "buffer_id": "z:6b32e6d1ad4dd735195f1555",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r1_m07_111272418068.mp4",
    "length": 20.7,
    "loop": {},
@@ -8922,11 +8924,34 @@
    "r": 1,
    "m": 7,
    "a": "id",
-   "b": "fr"
+   "b": "fr",
+   "link": "https://www.tiktok.com/@5lmvill/video/7724764371334745377"
+  },
+  {
+   "edition": 7,
+   "winner": "ie",
+   "seed": 63460131036,
+   "theme": "mint",
+   "due": "2026-12-30T12:30:00+00:00",
+   "buffer_id": "z:6b33ed754c8c1e95d8a82763",
+   "status": "scheduled",
+   "file": "hr04_m01_iepl_63460131036.mp4",
+   "length": 20.9,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "fedabafcfb1a8f4fec4e2cac69f3b02d56b76db5364a668d6729ed25cbefddcf",
+    "checked_at": "2026-12-29T17:25:49+00:00"
+   },
+   "sound": "PINKY SMASH - ECLIPSER",
+   "series": "homerun",
+   "run": 4,
+   "match": 1,
+   "a": "ie",
+   "b": "pl"
   }
  ],
  "recent_captions": [
-  "Every bounce restarts \"Norman Manley\" until this ball escapes 🎵\nCount the restarts (22) and wait for the loud part 🔊\nDrop a song for the next one 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
   "Country ball escape - Netherlands 🇳🇱 vs Poland 🇵🇱\nRound of 32 · Escape Cup 7\nComing next: Colombia vs Philippines. Who takes it? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #netherlands #poland",
   "Every bounce restarts \"Baker's Dozen\" until this ball escapes 🎵\n17 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: Colombia 🇨🇴 vs Philippines 🇵🇭\nRound of 32 · Escape Cup 7\nNext up: England vs Portugal - who's your pick? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #colombia #philippines",
@@ -8965,13 +8990,13 @@
   "Wales vs Portugal: match 7 of Wales's run against every country\nWales has won 6 in a row so far · ball escape physics simulation\nIreland goes next when this run ends. Who gets further? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #wales #portugal",
   "🇮🇪 Ireland marble, 47 notes of \"smezir 2 (Mega Slowed)\". Can it hit them all?\nPhysics simulation: gravity and 47 bounces, sound on 🔊\nWhich song and country next? 👇\n🎵 smezir 2 (Mega Slowed) by ilyhiryu\n#marblemusic #physicssimulation #ireland #simulation",
   "Home nation run: Wales vs Nigeria, match 8. How far can Wales go?\nWales has won 7 in a row so far · ball escape physics simulation\nWhich country ends Wales's run? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #wales #nigeria",
-  "Which country breaks more rings? Indonesia 🇮🇩 vs France 🇫🇷 ball escape\nRound of 16 of Escape Cup 7 🏆\nNext up: Canada vs Turkey - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #indonesia #france"
+  "Which country breaks more rings? Indonesia 🇮🇩 vs France 🇫🇷 ball escape\nRound of 16 of Escape Cup 7 🏆\nNext up: Canada vs Turkey - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #indonesia #france",
+  "Ireland vs Poland: match 1 of Ireland's run against every country\nMatch 1 of Ireland's run · one loss and it's over · ball escape physics simulation\nHow far will Ireland get? Comment your guess 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #poland"
  ],
  "seen_errors": [],
  "excluded_seeds": {
-  "homerun-3-8": [
-   35398937092
+  "homerun-4-1": [
+   63460131034
   ]
- },
- "orphans_alerted": []
+ }
 }

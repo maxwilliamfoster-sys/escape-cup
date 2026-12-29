@@ -92,19 +92,27 @@
   },
   "z:6b32e33fa57d898dabc8d266": {
    "sound": "7494093792338561041",
-   "name": "ilyhiryu - smezir 2 (Mega Slowed)"
+   "name": "ilyhiryu - smezir 2 (Mega Slowed)",
+   "result": "sent"
   },
   "z:6b32e5946cf329a939e35657": {
    "sound": "7478839760934324240",
-   "name": "Baby Jane - Eternal Embrace - Sped Up"
+   "name": "Baby Jane - Eternal Embrace - Sped Up",
+   "result": "sent"
   },
   "z:6b32e6d1ad4dd735195f1555": {
    "sound": "7473891880482523152",
-   "name": "Petit Biscuit - Sunset Lover"
+   "name": "Petit Biscuit - Sunset Lover",
+   "result": "sent"
+  },
+  "z:6b33ed754c8c1e95d8a82763": {
+   "sound": "7547406617487607809",
+   "name": "PINKY SMASH - ECLIPSER"
   }
  },
  "bad": {
   "7483181394770675713": "Skabe - S'enfuir par les toits: vocals in French cannot be checked",
-  "7586832819629901825": "Lil Uzi Vert - What You Saying: vocals in French cannot be checked"
+  "7586832819629901825": "Lil Uzi Vert - What You Saying: vocals in French cannot be checked",
+  "7504874892463900689": "Nakama & Mc Staff - MENTE MÁ: vocals in Portuguese cannot be checked"
  }
 }

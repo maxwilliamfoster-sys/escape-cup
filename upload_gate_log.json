@@ -10281,6 +10281,83 @@
     "cap": true,
     "reason": "cap"
    }
+  },
+  {
+   "checked_at": "2026-12-29T17:20:22+00:00",
+   "platform": "tiktok",
+   "file": null,
+   "sha256": "15f0e72b9143b2f6d3ab9577cbdcf747947e326e9c65d4537a0aabb911949d99",
+   "head": null,
+   "ok": false,
+   "failures": [
+    "AI review: [ai_block] withheld from the public log"
+   ],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.778,
+   "report": {
+    "seconds": 23.98,
+    "lufs": -16.7,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": false,
+    "coherence": 4,
+    "quality": 8,
+    "tokens": 3720,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_block] withheld from the public log",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7108,
+     "predicted_tokens": 5046,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-29T17:25:49+00:00",
+   "platform": "tiktok",
+   "file": "hr04_m01_iepl_63460131036.mp4",
+   "sha256": "fedabafcfb1a8f4fec4e2cac69f3b02d56b76db5364a668d6729ed25cbefddcf",
+   "head": "Ireland vs Poland: match 1 of Ireland's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.778,
+   "report": {
+    "seconds": 20.92,
+    "lufs": -16.2,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
   }
  ]
 }
