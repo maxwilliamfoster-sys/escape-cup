@@ -225,11 +225,11 @@
    {
     "a": "ca",
     "b": "tr",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "tr",
+    "seed": 235568637026,
+    "melody": "mint",
+    "posted": "2026-12-31T12:30:00+00:00",
+    "buffer_id": "z:6b3539e017d6965bc25296f3"
    },
    {
     "a": "br",
@@ -261,7 +261,7 @@
   ],
   [
    {
-    "a": null,
+    "a": "tr",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 210,
+ "posts": 211,
  "log": [
   {
    "edition": 1,
@@ -8934,7 +8934,7 @@
    "theme": "mint",
    "due": "2026-12-30T12:30:00+00:00",
    "buffer_id": "z:6b33ed754c8c1e95d8a82763",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr04_m01_iepl_63460131036.mp4",
    "length": 20.9,
    "loop": {},
@@ -8948,7 +8948,8 @@
    "run": 4,
    "match": 1,
    "a": "ie",
-   "b": "pl"
+   "b": "pl",
+   "link": "https://www.tiktok.com/@5lmvill/video/7725073822772153633"
   },
   {
    "edition": 7,
@@ -8957,7 +8958,7 @@
    "theme": "song",
    "due": "2026-12-30T14:30:00+00:00",
    "buffer_id": "z:6b3444b0bdbf9f90a74804f9",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_006_it_6001.mp4",
    "length": 19.1,
    "loop": {},
@@ -8971,7 +8972,8 @@
    "n": 6,
    "a": "it",
    "song": "wiv - i love u.",
-   "notes": 51
+   "notes": 51,
+   "link": "https://www.tiktok.com/@5lmvill/video/7725104755793480999"
   },
   {
    "edition": 7,
@@ -8980,7 +8982,7 @@
    "theme": "oak",
    "due": "2026-12-30T16:30:00+00:00",
    "buffer_id": "z:6b3445ce63edb8cb53e432f3",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr04_m02_iede_244644140016.mp4",
    "length": 23.1,
    "loop": {},
@@ -8994,11 +8996,33 @@
    "run": 4,
    "match": 2,
    "a": "ie",
-   "b": "de"
+   "b": "de",
+   "link": "https://www.tiktok.com/@5lmvill/video/7725135535521451303"
+  },
+  {
+   "edition": 7,
+   "winner": "tr",
+   "seed": 235568637026,
+   "theme": "mint",
+   "due": "2026-12-31T12:30:00+00:00",
+   "buffer_id": "z:6b3539e017d6965bc25296f3",
+   "status": "scheduled",
+   "file": "ec07_r2_m00_235568637026.mp4",
+   "length": 24.0,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "dd0fdec25dc4f395a303ad5a55da0552c4684ec4f60f4a8a73dee20a840ab9d5",
+    "checked_at": "2026-12-30T17:03:57+00:00"
+   },
+   "sound": "Hiatus Kaiyote - Red Room",
+   "r": 2,
+   "m": 0,
+   "a": "ca",
+   "b": "tr"
   }
  ],
  "recent_captions": [
-  "Ball escape simulation: Colombia 🇨🇴 vs Philippines 🇵🇭\nRound of 32 · Escape Cup 7\nNext up: England vs Portugal - who's your pick? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #colombia #philippines",
   "Trapped ball vs \"That's Alright\": every bounce restarts the song 🎧\nThe song restarted 22 times. Sound on for the escape 🔊\nDid you count the restarts? 👇\nMusic: \"That's Alright\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #oddlysatisfying",
   "Which country breaks more rings? England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Portugal 🇵🇹 ball escape\nRound of 32 · Escape Cup 7\nComing next: Germany vs Ukraine. Who takes it? 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #england #portugal",
   "Ball escape with \"Not Another Progressive House\": the song restarts on every bounce 🔊\n16 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
@@ -9037,13 +9061,9 @@
   "Which country breaks more rings? Indonesia 🇮🇩 vs France 🇫🇷 ball escape\nRound of 16 of Escape Cup 7 🏆\nNext up: Canada vs Turkey - who's your pick? 👇\nMusic: \"Norman Manley\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #indonesia #france",
   "Ireland vs Poland: match 1 of Ireland's run against every country\nMatch 1 of Ireland's run · one loss and it's over · ball escape physics simulation\nHow far will Ireland get? Comment your guess 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #poland",
   "Italy vs \"i love u.\": one marble, every note 🇮🇹\nEvery bounce is a note, 51 in a row. Physics simulation, sound on 🔊\nName your country for the next one 👇\n🎵 i love u. by wiv\n#marblemusic #physicssimulation #italy #simulation",
-  "Ireland vs Germany: match 2 of Ireland's run against every country\nIreland has won 1 in a row so far · ball escape physics simulation\nEngland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #ireland #germany"
+  "Ireland vs Germany: match 2 of Ireland's run against every country\nIreland has won 1 in a row so far · ball escape physics simulation\nEngland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #ireland #germany",
+  "Canada 🇨🇦 vs Turkey 🇹🇷 in the escape rings. Who breaks the most?\nQuarter-final · Escape Cup 7\nBrazil vs Vietnam is next - who are you backing? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #canada #turkey"
  ],
  "seen_errors": [],
- "excluded_seeds": {
-  "homerun-4-1": [
-   63460131034
-  ]
- },
- "orphans_alerted": []
+ "excluded_seeds": {}
 }

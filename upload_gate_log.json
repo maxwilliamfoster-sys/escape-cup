@@ -10444,6 +10444,48 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-30T17:03:57+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r2_m00_235568637026.mp4",
+   "sha256": "dd0fdec25dc4f395a303ad5a55da0552c4684ec4f60f4a8a73dee20a840ab9d5",
+   "head": "Canada 🇨🇦 vs Turkey 🇹🇷 in the escape rings. Who breaks the most?",
+   "ok": true,
+   "failures": [],
+   "warnings": [],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.383,
+   "report": {
+    "seconds": 23.98,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3492,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7037,
+     "predicted_tokens": 4973,
+     "stage": "fewer frames"
+    }
+   }
   }
  ]
 }
