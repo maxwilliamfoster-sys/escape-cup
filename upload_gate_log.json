@@ -10486,6 +10486,73 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2026-12-30T23:40:15+00:00",
+   "platform": "tiktok",
+   "file": "hr04_m03_ienl_96309962100.mp4",
+   "sha256": "26eca6a7327c03f23b8ec2204fb87e0bcfff1f3f6a99ad735802699ad6d40b4f",
+   "head": "Ireland vs Netherlands: match 3 of Ireland's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.932,
+   "report": {
+    "seconds": 19.35,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
+  },
+  {
+   "checked_at": "2026-12-30T23:46:18+00:00",
+   "platform": "tiktok",
+   "file": "ms_007_gb-wls_7001.mp4",
+   "sha256": "65f32ed9fd36a672a0223e84176d4b0b2103b90b15e6306597dc0ce51560cfd2",
+   "head": "Can Wales hit every note of \"Way down We Go\"? 🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.395,
+   "report": {
+    "seconds": 19.12,
+    "lufs": -15.9,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
   }
  ]
 }

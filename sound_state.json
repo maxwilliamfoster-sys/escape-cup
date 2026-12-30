@@ -123,11 +123,20 @@
   "z:6b3539e017d6965bc25296f3": {
    "sound": "6953565401457149953",
    "name": "Hiatus Kaiyote - Red Room"
+  },
+  "z:6b3596bb01aef3b563e9ce54": {
+   "sound": "7646573656474961936",
+   "name": "SIDEPIECE & 95 South - Can I Ride"
+  },
+  "z:6b3597d51db1325e90d2f16c": {
+   "sound": "6704985044194166786",
+   "name": "KALEO - Way down We Go"
   }
  },
  "bad": {
   "7483181394770675713": "Skabe - S'enfuir par les toits: vocals in French cannot be checked",
   "7586832819629901825": "Lil Uzi Vert - What You Saying: vocals in French cannot be checked",
-  "7504874892463900689": "Nakama & Mc Staff - MENTE MÁ: vocals in Portuguese cannot be checked"
+  "7504874892463900689": "Nakama & Mc Staff - MENTE MÁ: vocals in Portuguese cannot be checked",
+  "7375355776225282064": "NCTS - NEXT!: vocals in Portuguese cannot be checked"
  }
 }
