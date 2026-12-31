@@ -9006,7 +9006,7 @@
    "theme": "mint",
    "due": "2026-12-31T12:30:00+00:00",
    "buffer_id": "z:6b3539e017d6965bc25296f3",
-   "status": "scheduled",
+   "status": "published",
    "file": "ec07_r2_m00_235568637026.mp4",
    "length": 24.0,
    "loop": {},
@@ -9019,7 +9019,8 @@
    "r": 2,
    "m": 0,
    "a": "ca",
-   "b": "tr"
+   "b": "tr",
+   "link": "https://www.tiktok.com/@5lmvill/video/7725444867974794529"
   },
   {
    "edition": 7,
@@ -9028,7 +9029,7 @@
    "theme": "walnut",
    "due": "2026-12-31T14:30:00+00:00",
    "buffer_id": "z:6b3596bb01aef3b563e9ce54",
-   "status": "scheduled",
+   "status": "published",
    "file": "hr04_m03_ienl_96309962100.mp4",
    "length": 19.4,
    "loop": {},
@@ -9042,7 +9043,8 @@
    "run": 4,
    "match": 3,
    "a": "ie",
-   "b": "nl"
+   "b": "nl",
+   "link": "https://www.tiktok.com/@5lmvill/video/7725475608704208167"
   },
   {
    "edition": 7,
