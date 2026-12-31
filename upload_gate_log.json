@@ -10553,6 +10553,117 @@
     "quota": true,
     "reason": "quota"
    }
+  },
+  {
+   "checked_at": "2026-12-31T21:34:03+00:00",
+   "platform": "tiktok",
+   "file": "hr05_m01_gbengde_70736195001.mp4",
+   "sha256": "94d87637500f469a3775390dcbb96d62ce4130f5380ece5ed87bc98a40ab4398",
+   "head": "England vs Germany: match 1 of England's run against every country",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.938,
+   "report": {
+    "seconds": 18.82,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3572,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7109,
+     "predicted_tokens": 5045,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2026-12-31T21:41:09+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r2_m01_117858818004.mp4",
+   "sha256": "ed2606574b93485df1347630fd3bd559879ab945ee92ea016b269881c3be131f",
+   "head": "Which country breaks more rings? Brazil 🇧🇷 vs Vietnam 🇻🇳 ball escape",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.806,
+   "report": {
+    "seconds": 22.27,
+    "lufs": -16.4,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
+  },
+  {
+   "checked_at": "2026-12-31T21:47:02+00:00",
+   "platform": "tiktok",
+   "file": "hr05_m02_gbengfr_129014719029.mp4",
+   "sha256": "c1287b9118bb7627b8c5ba4e5232e5e565377109aa832980949f4df596d677cb",
+   "head": "Home nation run: England vs France, match 2. How far can England go?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.768,
+   "report": {
+    "seconds": 17.73,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
   }
  ]
 }

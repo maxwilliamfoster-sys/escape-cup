@@ -234,11 +234,11 @@
    {
     "a": "br",
     "b": "vn",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "vn",
+    "seed": 117858818004,
+    "melody": "walnut",
+    "posted": "2027-01-01T14:30:00+00:00",
+    "buffer_id": "z:6b36cc50a7a6d43859ad7fd9"
    },
    {
     "a": "us",
@@ -262,7 +262,7 @@
   [
    {
     "a": "tr",
-    "b": null,
+    "b": "vn",
     "winner": null,
     "seed": null,
     "melody": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 211,
+ "posts": 212,
  "log": [
   {
    "edition": 1,
@@ -9053,7 +9053,7 @@
    "theme": "song",
    "due": "2026-12-31T16:30:00+00:00",
    "buffer_id": "z:6b3597d51db1325e90d2f16c",
-   "status": "scheduled",
+   "status": "published",
    "file": "ms_007_gb-wls_7001.mp4",
    "length": 19.1,
    "loop": {},
@@ -9067,13 +9067,79 @@
    "n": 7,
    "a": "gb-wls",
    "song": "KALEO - Way down We Go",
-   "notes": 47
+   "notes": 47,
+   "link": "https://www.tiktok.com/@5lmvill/video/7725506697585823015"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-eng",
+   "seed": 70736195001,
+   "theme": "mint",
+   "due": "2027-01-01T12:30:00+00:00",
+   "buffer_id": "z:6b36caa835fdea7893b35c61",
+   "status": "scheduled",
+   "file": "hr05_m01_gbengde_70736195001.mp4",
+   "length": 18.8,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "94d87637500f469a3775390dcbb96d62ce4130f5380ece5ed87bc98a40ab4398",
+    "checked_at": "2026-12-31T21:34:03+00:00"
+   },
+   "sound": "Petit Biscuit - Sunset Lover",
+   "series": "homerun",
+   "run": 5,
+   "match": 1,
+   "a": "gb-eng",
+   "b": "de"
+  },
+  {
+   "edition": 7,
+   "winner": "vn",
+   "seed": 117858818004,
+   "theme": "walnut",
+   "due": "2027-01-01T14:30:00+00:00",
+   "buffer_id": "z:6b36cc50a7a6d43859ad7fd9",
+   "status": "scheduled",
+   "file": "ec07_r2_m01_117858818004.mp4",
+   "length": 22.3,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "ed2606574b93485df1347630fd3bd559879ab945ee92ea016b269881c3be131f",
+    "checked_at": "2026-12-31T21:41:09+00:00"
+   },
+   "sound": "Kirala - Back To You",
+   "r": 2,
+   "m": 1,
+   "a": "br",
+   "b": "vn"
+  },
+  {
+   "edition": 7,
+   "winner": "gb-eng",
+   "seed": 129014719029,
+   "theme": "sky",
+   "due": "2027-01-01T16:30:00+00:00",
+   "buffer_id": "z:6b36cdae851d6b153fff41e1",
+   "status": "scheduled",
+   "file": "hr05_m02_gbengfr_129014719029.mp4",
+   "length": 17.7,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "c1287b9118bb7627b8c5ba4e5232e5e565377109aa832980949f4df596d677cb",
+    "checked_at": "2026-12-31T21:47:02+00:00"
+   },
+   "sound": "Soul Heads - All Day, All Week (Extended Mix)",
+   "series": "homerun",
+   "run": 5,
+   "match": 2,
+   "a": "gb-eng",
+   "b": "fr"
   }
  ],
  "recent_captions": [
-  "Ball escape with \"Not Another Progressive House\": the song restarts on every bounce 🔊\n16 restarts before it breaks out · sound on 🔊\nDid you count the restarts? 👇\nMusic: \"Not Another Progressive House\" by Brenticus on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Germany 🇩🇪 vs Ukraine 🇺🇦: 12 rings, one way out. Physics simulation\nRound of 32 · Escape Cup 7\nComing next: Morocco vs Indonesia. Who takes it? 👇\nMusic: \"Autumn\" by Imperss on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #germany #ukraine",
-  "Ball escape with \"Baker's Dozen\": the song restarts on every bounce 🔊\nThe song restarted 16 times. Sound on for the escape 🔊\nDid you count the restarts? 👇\nMusic: \"Baker's Dozen\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Morocco 🇲🇦 vs Indonesia 🇮🇩 in the escape rings. Who breaks the most?\nRound of 32 of Escape Cup 7 🏆\nFrance vs Mexico is next - who are you backing? 👇\nMusic: \"Ma Ya Hi\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #morocco #indonesia",
   "\"Ibiza\" restarts on every bounce. Can this ball escape? 🎶\nCount the restarts (24) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Ball escape simulation: France 🇫🇷 vs Mexico 🇲🇽\nRound of 32 of Escape Cup 7 🏆\nArgentina vs Canada is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #france #mexico",
@@ -9110,9 +9176,11 @@
   "Ireland vs Germany: match 2 of Ireland's run against every country\nIreland has won 1 in a row so far · ball escape physics simulation\nEngland goes next when this run ends. Who gets further? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #ireland #germany",
   "Canada 🇨🇦 vs Turkey 🇹🇷 in the escape rings. Who breaks the most?\nQuarter-final · Escape Cup 7\nBrazil vs Vietnam is next - who are you backing? 👇\nMusic: \"Jackin House Tool\" by KIBOU on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #canada #turkey",
   "Ireland vs Netherlands: match 3 of Ireland's run against every country\nIreland has won 2 in a row so far · ball escape physics simulation\nHow far will Ireland get? Comment your guess 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #ireland #netherlands",
-  "Can Wales hit every note of \"Way down We Go\"? 🏴󠁧󠁢󠁷󠁬󠁳󠁿\nEvery bounce is a note, 47 in a row. Physics simulation, sound on 🔊\nName your country for the next one 👇\n🎵 Way down We Go by KALEO\n#marblemusic #physicssimulation #wales #oddlysatisfying"
+  "Can Wales hit every note of \"Way down We Go\"? 🏴󠁧󠁢󠁷󠁬󠁳󠁿\nEvery bounce is a note, 47 in a row. Physics simulation, sound on 🔊\nName your country for the next one 👇\n🎵 Way down We Go by KALEO\n#marblemusic #physicssimulation #wales #oddlysatisfying",
+  "England vs Germany: match 1 of England's run against every country\nMatch 1 of England's run · one loss and it's over · ball escape physics simulation\nHow far will England get? Comment your guess 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #germany",
+  "Which country breaks more rings? Brazil 🇧🇷 vs Vietnam 🇻🇳 ball escape\nEscape Cup 7, Quarter-final\nComing next: USA vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #vietnam",
+  "Home nation run: England vs France, match 2. How far can England go?\nStreak so far: 1 · one loss and England's run is over · physics simulation\nScotland goes next when this run ends. Who gets further? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #france"
  ],
  "seen_errors": [],
- "excluded_seeds": {},
- "orphans_alerted": []
+ "excluded_seeds": {}
 }
