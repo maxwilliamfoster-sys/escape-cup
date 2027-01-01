@@ -10706,6 +10706,84 @@
      "stage": "fewer frames"
     }
    }
+  },
+  {
+   "checked_at": "2027-01-01T23:38:02+00:00",
+   "platform": "tiktok",
+   "file": "hr05_m03_gbengid_94468898052.mp4",
+   "sha256": "fb6abbdb5c790b7e939115fef706be81bd9ce380c3b62a5c2f8a4f98916b2278",
+   "head": "Home nation run: England vs Indonesia, match 3. How far can England go?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.916,
+   "report": {
+    "seconds": 21.03,
+    "lufs": -16.5,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": true,
+    "ok": true,
+    "coherence": 10,
+    "quality": 10,
+    "tokens": 3573,
+    "retryable": false,
+    "reason": null,
+    "model": "qwen/qwen3.8-27b",
+    "summary": "[ai_pass]",
+    "shrunk": {
+     "images": 2,
+     "limit": 7000,
+     "requested": 7106,
+     "predicted_tokens": 5043,
+     "stage": "fewer frames"
+    }
+   }
+  },
+  {
+   "checked_at": "2027-01-01T23:42:43+00:00",
+   "platform": "tiktok",
+   "file": "ec07_r2_m02_16372951041.mp4",
+   "sha256": "418dfe06bdcb1c4240ad75dd0b9354ab7ecbfbec9a4cebca90d18bd69a6e5a1b",
+   "head": "USA 🇺🇸 vs Colombia 🇨🇴 in the escape rings. Who breaks the most?",
+   "ok": true,
+   "failures": [],
+   "warnings": [
+    "near-duplicate first caption line (…)",
+    "AI review unavailable: [quota]"
+   ],
+   "gate_version": "2026-12-11",
+   "head_similarity": 0.811,
+   "report": {
+    "seconds": 21.45,
+    "lufs": -16.3,
+    "speech_match": null,
+    "longest_freeze": 0.0,
+    "true_peak": null,
+    "qc_flash_est": null,
+    "qc_sample_rate": null,
+    "qc_audio_short": null,
+    "qc_clipped_runs": null,
+    "qc_seconds": null
+   },
+   "ai": {
+    "available": false,
+    "ok": false,
+    "retryable": false,
+    "quota": true,
+    "reason": "quota"
+   }
   }
  ]
 }

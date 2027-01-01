@@ -243,11 +243,11 @@
    {
     "a": "us",
     "b": "co",
-    "winner": null,
-    "seed": null,
-    "melody": null,
-    "posted": null,
-    "buffer_id": null
+    "winner": "us",
+    "seed": 16372951041,
+    "melody": "sky",
+    "posted": "2027-01-02T16:30:00+00:00",
+    "buffer_id": "z:6b383a4904569cf19806919b"
    },
    {
     "a": "ua",
@@ -270,7 +270,7 @@
     "buffer_id": null
    },
    {
-    "a": null,
+    "a": "us",
     "b": null,
     "winner": null,
     "seed": null,
@@ -298,7 +298,7 @@
   "ph": 1,
   "nl": 1
  },
- "posts": 212,
+ "posts": 213,
  "log": [
   {
    "edition": 1,
@@ -9163,11 +9163,54 @@
    "a": "ph",
    "song": "The Second Voice - LET ME BE",
    "notes": 53
+  },
+  {
+   "edition": 7,
+   "winner": "gb-eng",
+   "seed": 94468898052,
+   "theme": "walnut",
+   "due": "2027-01-02T14:30:00+00:00",
+   "buffer_id": "z:6b3839313d7a74e3064c53ee",
+   "status": "scheduled",
+   "file": "hr05_m03_gbengid_94468898052.mp4",
+   "length": 21.0,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "fb6abbdb5c790b7e939115fef706be81bd9ce380c3b62a5c2f8a4f98916b2278",
+    "checked_at": "2027-01-01T23:38:02+00:00"
+   },
+   "sound": "Hiatus Kaiyote - Red Room",
+   "series": "homerun",
+   "run": 5,
+   "match": 3,
+   "a": "gb-eng",
+   "b": "id"
+  },
+  {
+   "edition": 7,
+   "winner": "us",
+   "seed": 16372951041,
+   "theme": "sky",
+   "due": "2027-01-02T16:30:00+00:00",
+   "buffer_id": "z:6b383a4904569cf19806919b",
+   "status": "scheduled",
+   "file": "ec07_r2_m02_16372951041.mp4",
+   "length": 21.4,
+   "loop": {},
+   "gate": {
+    "ok": true,
+    "sha256": "418dfe06bdcb1c4240ad75dd0b9354ab7ecbfbec9a4cebca90d18bd69a6e5a1b",
+    "checked_at": "2027-01-01T23:42:43+00:00"
+   },
+   "sound": "SIDEPIECE & 95 South - Can I Ride",
+   "r": 2,
+   "m": 2,
+   "a": "us",
+   "b": "co"
   }
  ],
  "recent_captions": [
-  "\"Ibiza\" restarts on every bounce. Can this ball escape? 🎶\nCount the restarts (24) and wait for the loud part 🔊\nDid you count the restarts? 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
-  "Ball escape simulation: France 🇫🇷 vs Mexico 🇲🇽\nRound of 32 of Escape Cup 7 🏆\nArgentina vs Canada is next - who are you backing? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #france #mexico",
   "The song restarts on every bounce. Wait for the escape 🔊\nThe song restarted 15 times. Sound on for the escape 🔊\nDrop a song for the next one 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #simulation",
   "Which country breaks more rings? Argentina 🇦🇷 vs Canada 🇨🇦 ball escape\nRound of 16 of Escape Cup 7 🏆\nComing next: Australia vs Turkey. Who takes it? 👇\nMusic: \"Area 51\" by DJ Zakente on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #simulation #argentina #canada",
   "Ball escape with \"Realm\": the song restarts on every bounce 🔊\n20 restarts before it breaks out · sound on 🔊\nDrop a song for the next one 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #music #satisfying",
@@ -9205,7 +9248,9 @@
   "England vs Germany: match 1 of England's run against every country\nMatch 1 of England's run · one loss and it's over · ball escape physics simulation\nHow far will England get? Comment your guess 👇\nMusic: \"Ibiza\" by Peyruis on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #germany",
   "Which country breaks more rings? Brazil 🇧🇷 vs Vietnam 🇻🇳 ball escape\nEscape Cup 7, Quarter-final\nComing next: USA vs Colombia. Who takes it? 👇\nMusic: \"Praise The Sun\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #brazil #vietnam",
   "Home nation run: England vs France, match 2. How far can England go?\nStreak so far: 1 · one loss and England's run is over · physics simulation\nScotland goes next when this run ends. Who gets further? 👇\nMusic: \"Realm\" by CyberSDF on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #oddlysatisfying #england #france",
-  "🇵🇭 Philippines marble, 53 notes of \"LET ME BE\". Can it hit them all?\nEvery bounce is a note, 53 in a row. Physics simulation, sound on 🔊\nWhich song and country next? 👇\n🎵 LET ME BE by The Second Voice\n#marblemusic #physicssimulation #philippines #simulation"
+  "🇵🇭 Philippines marble, 53 notes of \"LET ME BE\". Can it hit them all?\nEvery bounce is a note, 53 in a row. Physics simulation, sound on 🔊\nWhich song and country next? 👇\n🎵 LET ME BE by The Second Voice\n#marblemusic #physicssimulation #philippines #simulation",
+  "Home nation run: England vs Indonesia, match 3. How far can England go?\nEngland has won 2 in a row so far · ball escape physics simulation\nHow far will England get? Comment your guess 👇\nMusic: \"Short Money\" by Cupcakes on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #england #indonesia",
+  "USA 🇺🇸 vs Colombia 🇨🇴 in the escape rings. Who breaks the most?\nQuarter-final of Escape Cup 7 🏆\nUkraine vs France is next - who are you backing? 👇\nMusic: \"Horizon\" by Archie on SoundCloud, CC BY 3.0\n#ballescape #physicssimulation #satisfying #usa #colombia"
  ],
  "seen_errors": [],
  "excluded_seeds": {}
