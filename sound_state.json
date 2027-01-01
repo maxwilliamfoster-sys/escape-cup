@@ -137,21 +137,29 @@
   },
   "z:6b36caa835fdea7893b35c61": {
    "sound": "7473891880482523152",
-   "name": "Petit Biscuit - Sunset Lover"
+   "name": "Petit Biscuit - Sunset Lover",
+   "result": "sent"
   },
   "z:6b36cc50a7a6d43859ad7fd9": {
    "sound": "7490292860253259792",
-   "name": "Kirala - Back To You"
+   "name": "Kirala - Back To You",
+   "result": "sent"
   },
   "z:6b36cdae851d6b153fff41e1": {
    "sound": "7658496660813350929",
-   "name": "Soul Heads - All Day, All Week (Extended Mix)"
+   "name": "Soul Heads - All Day, All Week (Extended Mix)",
+   "result": "sent"
+  },
+  "z:6b37e23ae93209fcfb99d516": {
+   "sound": "7609016454654708502",
+   "name": "The Second Voice - LET ME BE"
   }
  },
  "bad": {
   "7483181394770675713": "Skabe - S'enfuir par les toits: vocals in French cannot be checked",
   "7586832819629901825": "Lil Uzi Vert - What You Saying: vocals in French cannot be checked",
   "7504874892463900689": "Nakama & Mc Staff - MENTE MÁ: vocals in Portuguese cannot be checked",
-  "7375355776225282064": "NCTS - NEXT!: vocals in Portuguese cannot be checked"
+  "7375355776225282064": "NCTS - NEXT!: vocals in Portuguese cannot be checked",
+  "7551063377700653072": "Ariis - GOZALO: vocals in Spanish cannot be checked"
  }
 }
